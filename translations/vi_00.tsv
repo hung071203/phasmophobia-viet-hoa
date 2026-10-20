@@ -1,0 +1,420 @@
+Splash_Headphones	Để có trải nghiệm tốt nhất và nhập vai nhất, vui lòng dùng tai nghe và trò chuyện thoại trong game.
+Splash_VoiceRecognition	Phasmophobia sử dụng nhận diện giọng nói. Vui lòng đặt micro mặc định của Windows thành micro bạn muốn dùng.
+Splash_AnyKey	Nhấn phím bất kỳ để tiếp tục
+SplashSignIn_OfflineModeAreYouSure	Tiếp tục ở chế độ ngoại tuyến?
+SplashSignIn_StayOffline	Ở lại chế độ ngoại tuyến
+SplashSignIn_YouAreNotOnlinePSN	Hiện bạn chưa đăng nhập tài khoản hoặc kết nối với PlayStation™Network.
+
+ Các tính năng trực tuyến sẽ bị tắt nếu bạn tiếp tục.
+SplashSignIn_YouAreNotOnlineXBL	Hiện bạn chưa đăng nhập tài khoản hoặc kết nối với Xbox Network.
+
+ Các tính năng trực tuyến sẽ bị tắt nếu bạn tiếp tục.
+Splash_AnyKey_PS5	Nhấn [KeyInput-icon] để tiếp tục
+Splash_AnyKey_Xbox	Nhấn [KeyInput-icon] để tiếp tục
+Splash_Xbox_GamePreviewTitle	Phasmophobia hiện đang trong giai đoạn Game Preview
+Splash_Xbox_GamePreviewDescription	Game hiện đang trong giai đoạn Game Preview. Một số tính năng có thể không hoạt động đúng và có thể xảy ra lỗi hoặc vấn đề về hiệu năng.
+
+ Để được hỗ trợ, vui lòng truy cập https://kineticgames.co.uk/
+Dialog_Retry	Thử lại
+Menu_Multiplayer	Nhiều người chơi
+Menu_Singleplayer	Một người chơi
+Menu_Connecting	Đang kết nối
+Menu_ServerLobby	Chơi
+Menu_Tutorial	Huấn luyện
+Menu_Store	Cửa hàng vật phẩm
+Menu_Options	Tùy chọn
+Menu_Credits	Thành viên
+Menu_QuitGame	Thoát
+Menu_Experience	EXP cần thêm
+Menu_Stats	Thống kê
+Menu_DailyChallenges	Nhiệm vụ hằng ngày
+Menu_WeeklyChallenges	Nhiệm vụ hằng tuần
+Menu_Daily	Hằng ngày
+Menu_Weekly	Hằng tuần
+Menu_Days	Ngày
+Menu_Money	Tiền
+Menu_LanguageTitle	Chọn ngôn ngữ
+LegalText_PhotoSensitivityWarningTitle	Cảnh báo nhạy cảm với ánh sáng
+LegalText_PhotoSensitivityWarningMessage	Game này có chứa đèn nhấp nháy.
+
+ Một tỷ lệ rất nhỏ người có thể bị co giật khi tiếp xúc với một số hình ảnh, bao gồm đèn nhấp nháy hoặc các họa tiết có thể xuất hiện trong trò chơi điện tử. Ngay cả những người chưa từng có tiền sử co giật hoặc động kinh cũng có thể mắc một tình trạng chưa được chẩn đoán gây ra các “cơn co giật động kinh do nhạy cảm với ánh sáng” khi chơi game.
+
+ Hãy ngừng chơi ngay lập tức và hỏi ý kiến bác sĩ nếu bạn có bất kỳ triệu chứng nào.
+LegalText_SonyEULAExtension	©2024 Sony Interactive Entertainment LLC. "PlayStation Family Mark", "PlayStation", "PS5 logo", "PS5", "PS4 logo", "PS4", "PlayStation Shapes Logo" và "Play Has No Limits" là nhãn hiệu đã đăng ký hoặc nhãn hiệu của Sony Interactive Entertainment Inc.
+LegalText_EULATitle	Thỏa thuận cấp phép người dùng cuối (EULA)
+Menu_VoiceMessage1	Để thiết lập nhận diện giọng nói, vui lòng vào Speech Settings trên Windows và đảm bảo đã cài gói giọng nói tiếng Anh.
+Menu_VoiceMessage2	Cũng vui lòng đặt micro mặc định của Windows thành micro bạn đang dùng.
+Menu_Accept	Đồng ý
+Menu_Reject	Từ chối
+Menu_Error	Thông báo
+Menu_SystemWarning	Cảnh báo: Hệ thống của bạn có thể không đạt cấu hình tối thiểu. Vui lòng xem trang cửa hàng để biết thêm thông tin.
+Menu_EnterCode	Nhập mã phòng riêng
+Menu_Next	Tiếp
+Menu_Join	Tham gia
+Menu_Paste	Dán
+Menu_Back	Quay lại
+Menu_Skip	Bỏ qua
+Menu_Edit	Chỉnh sửa
+Menu_Success	Thành công
+Menu_Locked	Đã khóa
+Menu_Quantity	Số lượng
+Menu_ResetSave	Đặt lại tệp lưu
+Menu_ResetSaveDescription	CẢNH BÁO: Thao tác này sẽ đặt lại vĩnh viễn toàn bộ tùy chọn, cấp độ, trang bị và tiến trình của bạn. Không nên làm trừ khi bạn muốn bắt đầu lại. Bạn có chắc không?
+Menu_Filters	Bộ lọc
+Menu_Key	Chìa khóa:
+Menu_KeyNotAdded	Chưa thêm trang bị
+Menu_KeyYouAdded	Trang bị bạn đã thêm
+Menu_MultiplayerInOfflineMode	Nhiều người chơi không khả dụng ở chế độ ngoại tuyến
+Menu_OfflineMode	Chế độ ngoại tuyến
+Menu_CannotEnableCrossplay	Không thể bật Chơi chéo do giới hạn của nền tảng
+Menu_GoOnline	Kết nối trực tuyến
+Prestige_AreYouSure	Bạn sẽ không thể hoàn tác hành động này.
+
+ Bạn có chắc không?
+Prestige_Title	Thăng hạng
+Prestige_Description	Bạn có thể tiến xa hơn trên tài khoản bằng cách Thăng hạng. Việc này sẽ mở khóa một huy hiệu mới và thẻ ID theo chủ đề để bạn sử dụng.
+
+ CẢNH BÁO:
+
+ Thao tác này sẽ đặt lại toàn bộ tiền, trang bị và nâng cấp của bạn, và bạn sẽ phải tiến lại qua hệ thống cấp độ.
+Legacy_Title	Tiến trình 2.0
+Legacy_desc	Chào mừng bạn quay lại!
+
+ Do hệ thống tiến trình đã được thay thế hoàn toàn, cấp độ cũ (legacy) và giá trị trang bị của bạn đã được đặt về 0.
+
+ Bạn đã được nâng lên trước một cấp Thăng hạng, để tiếp tục chơi với tất cả bản đồ và độ khó đã được mở khóa.
+
+ Khi sẵn sàng, hãy sang màn hình tiếp theo để tùy chỉnh huy hiệu mới dựa trên cấp độ cũ của bạn, sẽ hiển thị trên cánh tay mô hình nhân vật.
+
+ Khi bạn đã lưu huy hiệu, vậy là xong. Không thể thay đổi nữa, nên hãy chọn cẩn thận!
+Legacy_desc2	Chúc mừng! Bạn đã mở khóa các tùy chọn tùy chỉnh sau:
+Legacy_Colours	Màu sắc
+Legacy_BG	Nền
+Legacy_Accent	Điểm nhấn
+Legacy_Save	Lưu
+Legacy_Title2	Lưu huy hiệu vĩnh viễn
+Legacy_Desc3	Sau khi lưu, huy hiệu của bạn không bao giờ có thể thay đổi.
+
+ Bạn có chắc không?
+Legacy_BadgeTitle	Tùy chỉnh huy hiệu cũ
+ID_Customise_Prestige	Huy hiệu Thăng hạng
+ID_Customise_Special	Huy hiệu đặc biệt
+ID_Customise_Theme	Chủ đề thẻ ID
+ID_Intern	Thực tập sinh
+ID_Recruit	Tân binh
+ID_Investigator	Điều tra viên
+ID_PrivateInvestigator	Điều tra viên tư
+ID_Detective	Thám tử
+ID_Technician	Kỹ thuật viên
+ID_Specialist	Chuyên gia
+ID_Analyst	Phân tích viên
+ID_Agent	Đặc vụ
+ID_Operator	Điều hành viên
+ID_Commissioner	Ủy viên
+ID_Officer	Sĩ quan
+ID_Reporter	Phóng viên
+ID_Director	Giám đốc
+ID_Name	Tên
+ID_Status	Trạng thái
+ID_Funds	Quỹ
+ID_Rank	Cấp bậc
+ID_VIP	VIP
+ID_Medium	Đồng cốt
+ID_Artist	Nghệ sĩ
+ID_Holiday22	Người săn ma ngày lễ
+ID_Easter23	Thợ săn trứng
+ID_Halloween23	Phù thủy nhà nghỉ
+ID_Holiday23	Kẻ diệt người tuyết
+ID_Easter24	Linh hồn rừng
+ID_Keeper	Người gác hải đăng
+ID_Ferryman	Người lái đò của kẻ chết đuối
+ID_Apoc1	Tín đồ ngày tận thế
+ID_Apoc2	Bậc thầy ngày tận thế
+ID_Apoc3	Huyền thoại ngày tận thế
+ID_Campsites	Kiểm lâm
+ID_Asylum	Bệnh nhân
+ID_Achievement	Người hoàn thiện
+ID_Halloween24	Triệu hồi sư
+ID_Holiday24	Người bảo trợ mùa đông
+Error_ItemError	Trang bị của bạn đã được trả lại.
+Error_GameDoesNotExistNew	Không tìm thấy game. Vui lòng kiểm tra: khu vực máy chủ, mã mời, cài đặt chơi chéo hoặc bản cập nhật game
+Error_NoCode	Không có mã trong bộ nhớ tạm
+Error_UGS	Không thể kết nối với Unity Gaming Services. Hãy thử khởi động lại game, cho phép game qua tường lửa hoặc dùng VPN. Lỗi:
+Error_FailedToUnlockBadge	Lỗi máy chủ: Không thể mở khóa huy hiệu, vui lòng chơi một hợp đồng khác
+Error_SteamExpiredToken	Mã xác thực Steam đã hết hạn. Vui lòng kiểm tra đồng hồ hệ thống của bạn có đúng không.
+Error_SuccessfullyRevertedToBackup	Đã khôi phục thành công từ bản sao lưu đám mây
+Error_FailedToConnectToVoiceServer	Không thể kết nối với máy chủ thoại
+Error_FailedToCreateRoom	Không thể tạo phòng:
+Error_BlockedFromRoom	Bạn đã bị chặn khỏi phòng này. Vui lòng tham gia phòng khác.
+Error_KickedFromRoom	Bạn đã bị đuổi khỏi phòng.
+Error_ViveportAuthentication	Viveport xác thực thất bại. Đang khởi động ở chế độ ngoại tuyến.
+Error_HackedLevelDetected	Phát hiện cấp độ của bạn bị can thiệp. Tiến trình đã bị xóa. Vui lòng đọc quy tắc ứng xử để tránh bị cấm trong tương lai.
+Error_RoleBadgeRemoved	Đã gỡ huy hiệu vai trò vì chưa được mở khóa.
+Error_ConnectionFailureOfflinePSN	Bạn chưa đăng nhập vào PlayStation™Network.
+Error_ConnectionFailureOfflineXBL	Bạn chưa đăng nhập vào Xbox Network.
+Error_UGSConsole	Không thể kết nối với Unity Gaming Services. Hãy thử khởi động lại game, hoặc cho phép game qua tường lửa.
+Error_ConnectionFailureGameRequiresUpdate	Có bản cập nhật game. Vui lòng cập nhật Phasmophobia để dùng dịch vụ trực tuyến.
+Error_ConnectionFailureSystemRequiresUpdate	Có bản cập nhật hệ thống. Vui lòng cập nhật phần mềm hệ thống để dùng dịch vụ trực tuyến.
+Error_ConnectionFailureGeneric	Đã xảy ra lỗi không xác định khi kết nối dịch vụ trực tuyến.
+Error_ConnectionServiceUnreachablePSN	Đã xảy ra lỗi khi kết nối với PlayStation™Network.
+Error_ConnectionServiceUnreachableXBL	Đã xảy ra lỗi khi kết nối với Xbox Network.
+Error_MultiplayerNeedsPremiumPSN	Cần đăng ký PlayStation®Plus để dùng tính năng nhiều người chơi.
+Error_MultiplayerDeniedPSN	Bạn không thể truy cập PlayStation™Network.
+Error_MultiplayerNeedsPremiumXBL	Cần có tư cách thành viên Xbox Game Pass Core để dùng tính năng nhiều người chơi.
+Error_MultiplayerDeniedXBL	Bạn không thể truy cập Xbox Network
+Error_ServiceDisconnection	Đã xảy ra lỗi dịch vụ trực tuyến và game đã chuyển sang chế độ ngoại tuyến.
+
+ Để kết nối lại, hãy dùng nút Kết nối trực tuyến ở Menu chính.
+Error_JoinRoom_Failed	Không thể tham gia game, vui lòng thử lại
+Error_FriendInvite_RoomFull	Game bạn cố tham gia đã đầy
+Error_FriendInvite_Generic	Lời mời vào game thất bại, vui lòng thử lại.
+Error_FriendInvite_GameAlreadyStarted	Không thể tham gia game, có lẽ game đã bắt đầu
+Error_FailedToConnect	Không thể kết nối với máy chủ
+Error_Generic_TryAgain	Đã xảy ra lỗi, vui lòng thử lại
+Error_MustAcceptEula	Vui lòng đồng ý Thỏa thuận cấp phép người dùng cuối (EULA) trước khi chơi.
+Error_BlockedPlayer_Inside	Không thể vào phòng: Đã có người chơi bị chặn bên trong
+Error_PlayerSession_Generic	Đã xảy ra lỗi bất ngờ: không thể tham gia phiên người chơi
+Error_GamePreviewTrialExpired	Bản dùng thử Xbox Game của bạn đã hết hạn, vui lòng mua game để tiếp tục chơi
+Error_GamePreviewTrialUserMismatch	Bản dùng thử Xbox Game này được bắt đầu bởi người dùng khác, vui lòng đổi người dùng và thử lại
+Error_GamePreviewTrialLockedFeature	Tính năng này không có trong bản dùng thử Xbox Game, vui lòng mua game để tiếp tục
+Lobby_Title	Danh sách phòng
+Lobby_Refresh	Làm mới
+Lobby_Create	Tạo phòng công khai
+Lobby_CreateLobby	Tạo phòng
+Lobby_Population	Số người
+Lobby_Rooms	Phòng
+Lobby_ServerName	Tên phòng
+Lobby_ChoosePreset	Chọn độ khó:
+Lobby_CopySettings	Sao chép cài đặt từ:
+Lobby_ChooseRegion	Chọn khu vực
+Lobby_ChooseContract	Chọn hợp đồng
+Lobby_ContractVoteDesc	Bỏ phiếu chọn hợp đồng bằng bảng bên trái. Nếu số phiếu bằng nhau, hợp đồng sẽ được chọn ngẫu nhiên trong số những hợp đồng được bỏ phiếu.
+Lobby_ContractVote	Bỏ phiếu chọn hợp đồng
+Lobby_Random	Ngẫu nhiên
+Lobby_Any	Bất kỳ
+Server_ReadyUp	Sẵn sàng
+Server_LeaveGame	Rời đi
+Server_Change	Đổi
+Server_Start	Bắt đầu
+Server_Contract	Hợp đồng: Chưa chọn hợp đồng
+Server_AddEquipment	Đi đến cửa hàng và nhặt bảng kẹp để thêm trang bị!
+Server_EquipmentList	Danh sách trang bị
+Server_Difficulty	Độ khó:
+Server_TitleMultiplayer	Nhiều người chơi
+Server_TitleSingleplayer	Một người chơi
+Server_SelectJob	Chọn nghề
+Server_Ready	Sẵn sàng
+Server_Unready	Hủy sẵn sàng
+Server_MapTitle	Chọn hợp đồng
+Server_Select	Chọn
+Server_Add	Thêm
+Server_Buy	Mua
+Server_Total	Tổng vật phẩm
+Server_AddItems	Thêm trang bị vào danh sách trang bị
+Server_Inventory	Kho đồ người chơi
+Server_Public	Công khai
+Server_Private	Riêng tư
+Server_MaxPlayers	Số người chơi tối đa
+Server_PreferredLanguage	Ngôn ngữ ưa thích
+CrossPlay_Title	Chơi chéo
+CrossPlay_Warning	Cảnh báo - Chơi chéo với các nền tảng khác hiện đang bật
+Server_All	Tất cả
+Server_MainEquipment	Trang bị chính
+Server_OptionalEquipment	Trang bị tùy chọn
+Map_LocationSizeSmall	Kích thước địa điểm: Nhỏ
+Map_LocationSizeMedium	Kích thước địa điểm: Vừa
+Map_LocationSizeLarge	Kích thước địa điểm: Lớn
+Map_TanglewoodDescription	Nơi mọi chuyện bắt đầu; những báo cáo đầu tiên về hiện tượng huyền bí đến từ đây. Tuy nhỏ, nhưng nơi này giấu nhiều bí mật hơn bạn tưởng.
+Map_EdgefieldDescription	Ngôi nhà ấm cúng này đã trở thành thứ gì đó hơn nhiều so với nơi ở của người sống.
+Map_RidgeviewDescription	Tòa nhà này có lịch sử chết chóc thật sự. Ai đã bán tòa nhà để đòi lấy những nạn nhân tiếp theo?
+Map_BleasdaleDescription	Một ngôi nhà truyền thống xinh đẹp giữa rừng. Thật tiếc là không ai ở gần để nghe cư dân chạy trốn để giữ mạng.
+Map_GraftonDescription	Một trang trại bỏ hoang từ lâu, nằm giữa chốn hoang vu. Ai biết điều gì vẫn còn ẩn nấp bên trong.
+Map_AsylumDescription	Trại tâm thần rộng lớn này chứa nhiều thứ hơn mạng nhện và đống đổ nát. Có người nói bạn vẫn có thể nghe thấy tiếng hét.
+Map_SchoolDescription	Đóng cửa vì những cái chết bất thường, ngôi trường biệt lập này đã bị bỏ hoang nhiều thập kỷ.
+Map_PrisonDescription	Mới đóng cửa vì một số cái chết không giải thích được, cơ sở này hiện giam giữ những thứ siêu nhiên.
+Map_WillowDescription	Một ngôi nhà mới xây ở khu dân cư đã ổn định. Các báo cáo cho biết nó được xây trên một thứ phi thường.
+Map_MapleDescription	Khu nghỉ dưỡng ngoài trời này đã được sơ tán vì những câu chuyện quanh lửa trại bỗng trở thành sự thật.
+Map_PointHopeDescription	Một gia đình trẻ vừa chuyển vào ngọn hải đăng đã lâu không hoạt động, nhưng nơi này vốn đã là nhà của thứ khác.
+Map_TrainingDescription	Chúng tôi đã tạo một nhà kho để bạn luyện kỹ năng săn ma.
+Map_TeamSize	Số người nên có trong đội:
+Map_RecommendedItem	Vật phẩm đề xuất:
+Map_None	Không có
+Map_SecondDescription1	Gần đây chúng tôi nhận được thông tin về khả năng có hiện tượng ma ám tại địa điểm này.
+Map_SecondDescription2	Chúng tôi vừa xác nhận khả năng có bóng ma xuất hiện ở đây.
+Map_SecondDescription3	Một đội khác vừa đến đây và thất bại, giờ là lúc bạn hoàn thành nhiệm vụ.
+Map_SecondDescription4	Chủ nhà đã gọi sáng nay. Theo lời bà ấy, có vẻ như một con ma nguy hiểm đang ám khu vực này.
+Map_SecondDescription5	Một người bạn vừa gửi email. Anh ấy nói chắc chắn có hiện tượng huyền bí nào đó ở đây.
+Map_ThirdDescription1	Bạn sẽ được cử đến để thu thập càng nhiều bằng chứng càng tốt, để đội xử lý ma có thể giải quyết sau đó. Sẽ có thêm thông tin khi bạn đến nơi.
+Map_ThirdDescription2	Đến đó và thu thập càng nhiều bằng chứng càng tốt, để đội xử lý ma có thể hoàn thành nhiệm vụ sau khi bạn rời đi. Sẽ có thêm thông tin khi bạn đến nơi.
+Map_ThirdDescription3	Hãy đến đó càng sớm càng tốt và thu thập bằng chứng cho đội xử lý ma. Chúng tôi sẽ có thêm thông tin khi bạn đến nơi.
+Map_ThirdDescription4	Hãy quan sát kỹ xung quanh và thu thập càng nhiều bằng chứng càng tốt cho đội xử lý ma. Sẽ có thêm thông tin khi bạn đến nơi.
+Map_ThirdDescription5	Vụ này có vẻ nguy hiểm, nên bạn phải cẩn thận. Thu thập bằng chứng và rời đi càng sớm càng tốt. Sẽ có thêm thông tin khi bạn đến nơi.
+Map_Contract	Hợp đồng
+Contract_Title	Chọn độ khó
+Contract_Amateur	Nghiệp dư
+Contract_Intermediate	Trung cấp
+Contract_Professional	Chuyên nghiệp
+Contract_Nightmare	Ác mộng
+Contract_Insanity	Điên loạn
+Contract_Apocalypse	Ngày tận thế
+Contract_Challenge	Chế độ thử thách
+Contract_Custom	Tùy chỉnh
+Difficulty_AmateurDescription	Dành cho thợ săn ma mới!
+
+ - Thời gian chuẩn bị dài
+ - Thời gian ân hạn săn trước dài
+ - Thời gian săn ngắn
+ - Viên thuốc an thần hồi phục nhiều tinh thần
+ - Hồi lại một nửa giá trị trang bị đã mất nếu bạn chết
+Difficulty_IntermediateDescription	Trải nghiệm săn ma tiêu chuẩn
+
+ - Thời gian chuẩn bị trung bình
+ - Thời gian ân hạn săn trước trung bình
+ - Thời gian săn trung bình
+ - Viên thuốc an thần hồi phục một ít tinh thần
+ - Hộp cầu chì bắt đầu ở trạng thái tắt
+ - Ít chỗ ẩn nấp hơn
+ - Hồi lại một phần giá trị trang bị đã mất nếu bạn chết
+Difficulty_ProfessionalDescription	Dành cho thợ săn ma có kinh nghiệm
+
+ - Phòng của bóng ma hiếm khi thay đổi
+ - Không có thời gian chuẩn bị
+ - Thời gian ân hạn săn trước ngắn
+ - Thời gian săn dài
+ - Viên thuốc an thần hồi rất ít tinh thần
+ - Hộp cầu chì bắt đầu ở trạng thái tắt
+ - Chỗ ẩn nấp ít hơn nhiều
+Difficulty_NightmareDescription	Thử thách dành cho những người giỏi nhất
+
+ - Bóng ma sẽ giấu một loại bằng chứng
+ - Phòng của bóng ma đôi khi thay đổi
+ - Không có thời gian chuẩn bị
+ - Thời gian ân hạn săn trước ngắn
+ - Thời gian săn dài
+ - Mỗi lần giết làm tăng thời gian săn
+ - Viên thuốc an thần hồi phục ít tinh thần hơn nhiều
+ - Hộp cầu chì bắt đầu ở trạng thái tắt
+ - Gần như không có chỗ ẩn nấp
+Difficulty_InsanityDescription	Dám không? Những con ma này không đùa đâu...
+
+ - Bóng ma sẽ giấu hai loại bằng chứng
+ - Không có Vật ám bị nguyền
+ - Phòng của bóng ma sẽ thay đổi thường xuyên hơn
+ - Không có thời gian chuẩn bị và tinh thần ban đầu thấp hơn
+ - Thời gian ân hạn săn trước và thời gian lấy dấu vân tay ngắn
+ - Thời gian săn dài và mỗi lần giết làm tăng thời gian
+ - Viên thuốc an thần hồi phục còn ít tinh thần hơn nữa
+ - Hộp cầu chì bắt đầu ở trạng thái tắt
+ - Gần như không có chỗ ẩn nấp
+Options_Title	Tùy chọn
+Options_Audio	Âm thanh
+Options_Controls	Điều khiển
+Options_Graphics	Đồ họa
+Options_PCSettings	Cài đặt PC
+Options_VRSettings	Cài đặt VR
+Options_Apply	Áp dụng
+Options_MasterVolume	Âm lượng tổng
+Options_VoiceVolume	Âm lượng giọng nói
+Options_Microphone	Micro
+Options_VoiceChatDevice	Thiết bị phát trò chuyện thoại
+Options_VoiceRecognition	Nhận diện giọng nói
+Options_VoiceSensitivity	Ngưỡng giọng nói
+Options_VoiceInputMode	Chế độ nhập giọng nói
+Options_VoiceInputVosk	Giọng nói
+Options_VoiceInputText	Văn bản
+Options_VoiceInputWindows	Giọng hệ thống
+Options_CurrentMicrophoneInput	Đầu vào micro hiện tại
+Options_VoiceDetectorSensitivity	Độ nhạy kích hoạt giọng nói
+Options_NoiseSuppression	Khử tiếng ồn
+Options_PushToTalk	Nhấn để nói
+Options_VoiceActivation	Kích hoạt bằng giọng nói
+Options_Toggle	Bật/tắt
+Options_Say	Nói
+Options_Listening	Đang nghe
+Options_Heard	Chúng tôi đã nghe thấy bạn!
+Options_Test	Kiểm tra
+Voice_Correct	Ngôn ngữ giọng nói của bạn được hỗ trợ
+Voice_NotCorrect	Lỗi: Ngôn ngữ giọng nói của bạn chưa được hỗ trợ
+Options_VoiceWarning	Vui lòng đặt micro mặc định của Windows thành micro bạn muốn dùng.
+Options_Other	Khác
+Options_Accessibility	Trợ năng
+Accessibility_ChangeColors	Đổi màu
+Accessibility_Player1Color	Màu người chơi 1
+Accessibility_Player2Color	Màu người chơi 2
+Accessibility_Player3Color	Màu người chơi 3
+Accessibility_Player4Color	Màu người chơi 4
+Accessibility_CursorColor	Màu con trỏ
+Accessibility_DeafultCursor	Con trỏ mặc định
+Accessibility_DeafultOpacity	Độ mờ con trỏ mặc định
+Accessibility_HighlightCursor	Con trỏ làm nổi bật
+Accessibility_HighlightOpacity	Độ mờ con trỏ làm nổi bật
+Accessibility_DeafultSize	Kích thước con trỏ
+Accessibility_ColorReset	Đặt lại màu
+Other_Language	Ngôn ngữ
+Other_TextLang	Văn bản
+Other_VoiceLang	Giọng nói
+Other_VoiceLanguage	Nhận diện giọng nói
+Other_VoiceRecognitionMode	Chế độ nhận diện giọng nói
+Other_DataPrivacyTitle	Chính sách quyền riêng tư của Unity
+Other_AnalyticsTitle	Phân tích
+Other_OpenDataPrivacy	Mở
+Other_OptOut	Từ chối
+Other_AlternativePorts	Cổng thay thế
+Other_EULA_Title	EULA
+Other_Language_Name	Tên của ngôn ngữ hiện tại
+Graphics_Title	Đồ họa
+Graphics_SkyLight	Ánh sáng bầu trời
+Graphics_FogQuality	Chất lượng sương mù
+Graphics_Sharpness	Ghi đè độ sắc nét
+Graphics_SharpnessAmount	Mức độ sắc nét
+Graphics_Shadows	Bóng đổ
+Graphics_ShadowResolution	Độ phân giải bóng
+Graphics_TextureResolution	Độ phân giải kết cấu
+Graphics_Anisotropic	Lọc dị hướng
+Graphics_PostProcessing	Hậu xử lý
+Graphics_UltraQuality	Chất lượng cực cao
+Graphics_Quality	Chất lượng
+Graphics_Balanced	Cân bằng
+Graphics_Performance	Hiệu năng
+Graphics_Off	Tắt
+Graphics_On	Bật
+Graphics_Hard	Cứng
+Graphics_Soft	Mềm
+Graphics_VeryLow	Rất thấp
+Graphics_Low	Thấp
+Graphics_Medium	Trung bình
+Graphics_High	Cao
+Graphics_VeryHigh	Rất cao
+Graphics_Half	Một nửa
+Graphics_Full	Đầy đủ
+Graphics_Quarter	Một phần tư
+Graphics_Eighth	Một phần tám
+Graphics_AmbientOcclusion	Che khuất môi trường
+Graphics_Bloom	Hào quang
+Graphics_AntiAliasing	Khử răng cưa
+Graphics_MSAAQuality	Chất lượng MSAA
+Graphics_SMAAQuality	Chất lượng SMAA
+Graphics_TAAQuality	Chất lượng TAA
+Graphics_NotCompatible	GPU không tương thích
+Graphics_ImmersionMode	Chế độ nhập vai
+Graphics_EyeAdaption	Thích nghi thị giác
+Graphics_RealtimeGI	Chiếu sáng phản xạ không gian màn hình
+Graphics_RealtimeReflections	Phản xạ thời gian thực
+PC_Resolution	Độ phân giải
+PC_FullscreenMode	Chế độ toàn màn hình
+PC_VolumetricLighting	Ánh sáng thể tích
+PC_VolumetricLightingDesc	Thêm hiệu ứng ánh sáng rõ khi trời sương mù hoặc ở khu vực có sương
+PC_FOV	Góc nhìn
+PC_Vsync	VSync
+PC_Brightness	Độ sáng
+PC_Windowed	Cửa sổ
+PC_Fullscreen	Toàn màn hình
+PC_MouseSensitivity	Độ nhạy ngắm
+PC_ScreenSpaceReflection	Phản xạ không gian màn hình
+PC_CursorBrightness	Độ sáng con trỏ
+PC_InvertedLookX	Đảo trục X
+PC_InvertedLookY	Đảo trục Y
+PC_HeadBob	Lắc đầu khi đi
+PC_Grain	Hạt phim
+PC_ChromaticAberration	Quang sai màu
+PC_CameraBlur	Làm mờ camera

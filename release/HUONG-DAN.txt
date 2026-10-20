@@ -1,0 +1,9 @@
+Cách cài đặt Việt hóa Phasmophobia
+Giữ CaiDat-VietHoa-Phasmophobia.exe và thư mục speech\Catalan cùng nhau.
+File resources.assets đã Việt hóa được đọc từ thư mục tool: out\resources.assets.
+1. Mở CaiDat-VietHoa-Phasmophobia.exe, kiểm tra đường dẫn game, bấm "Cài đặt Việt hóa".
+   Trình cài đặt sao lưu resources.assets gốc (resources.assets.orig) và thư mục Catalan gốc (Catalan.orig) trước khi thay.
+2. Trong game: Options > Other > Language > chọn Catalan (Text cũng chọn Catalan nếu có).
+3. Tên hiển thị có thể vẫn là "Catalan". Khởi động lại game sau khi cài.
+Nhận diện giọng nói: dùng model Vosk tiếng Việt (thay cho model Catalan). Cần micro và đặt đúng micro mặc định của Windows.
+Khôi phục: mở trình cài đặt và bấm "Khôi phục bản gốc" (trả về cả resources.assets và thư mục Catalan).

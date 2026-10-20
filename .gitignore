@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Build output (regenerable)
+/build/
+/installer/build/
+/installer/dist/
+
+# Game-derived data: never commit files taken from or generated from the game
+/out/
+/extracted/
+/batches/
+/tools/il2cpp/
+/tools/il2cpp.zip
+*.assets
+*.orig
+
+# Speech model source downloads (release/speech holds the copy used by the installer)
+/speech/
+
+# Temporary
+/fontscan.out
