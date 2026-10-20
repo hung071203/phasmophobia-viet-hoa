@@ -1,45 +1,45 @@
-# Phasmophobia Vietnamese localisation tool
+# Công cụ Việt hóa Phasmophobia
 
-Works on `Phasmophobia_Data\resources.assets` of the game at
+Làm việc trên `Phasmophobia_Data\resources.assets` của game nằm tại
 `D:\Games\Phasmophobia v0.19.0.0 Online`.
 
-## Findings
+## Phát hiện
 
-- UI text lives in the TextAsset `localisation` (path_id 3672) in `resources.assets`.
-- It is a CSV: 2433 keys, one column per language.
-- Language slots are fixed by the enum `LocalisationSystem.<lang>` (IL2CPP dump, `tools/il2cpp/dump.cs`):
-  English=0 ... Catalan=26 (column `ca`), LATAMSpanish=27 (column `mx`). There is no Vietnamese slot.
-- Decision: the **Catalan slot (`ca`) is replaced by Vietnamese**.
+- Chữ trên giao diện nằm trong TextAsset `localisation` (path_id 3672) của `resources.assets`.
+- Đó là file CSV: 2433 khóa, mỗi ngôn ngữ một cột.
+- Các slot ngôn ngữ được cố định bởi enum `LocalisationSystem.<lang>` (IL2CPP dump, `tools/il2cpp/dump.cs`):
+  English=0 ... Catalan=26 (cột `ca`), LATAMSpanish=27 (cột `mx`). Không có slot tiếng Việt.
+- Quyết định: **slot tiếng Catalan (`ca`) được thay bằng tiếng Việt**.
 
-## Pipeline
+## Quy trình
 
-1. `extract.py` writes the localisation asset to `extracted/localisation.bin`.
-2. `gen_batches.py` writes English batches to `batches/` (translation source).
-3. Translations live in `translations/vi_00.tsv` ... `vi_06.tsv` (`ID<TAB>Vietnamese`, `\n` = newline).
-4. `build_csv.py` maps translations to the `ca` column by ID (k-th occurrence to k-th row, since some keys are repeated), checks that newline counts match the source, verifies that no other column changed, and writes `out/localisation_vi.csv`.
-5. `repack.py out/localisation_vi.csv` writes `out/resources.assets`.
-6. `install.ps1` backs up the original and copies `out/resources.assets` into the game. `install.ps1 -Restore` puts the original back. **Not run yet.**
+1. `extract.py` ghi asset localisation ra `extracted/localisation.bin`.
+2. `gen_batches.py` ghi các lô văn bản tiếng Anh vào `batches/` (nguồn dịch).
+3. Bản dịch nằm trong `translations/vi_00.tsv` ... `vi_06.tsv` (`ID<TAB>Tiếng Việt`, `\n` = xuống dòng).
+4. `build_csv.py` ánh xạ bản dịch vào cột `ca` theo ID (lần xuất hiện thứ k ứng với dòng thứ k, vì một số khóa bị lặp), kiểm tra số dấu xuống dòng khớp với bản gốc, kiểm tra không có cột nào khác bị thay đổi, rồi ghi `out/localisation_vi.csv`.
+5. `repack.py out/localisation_vi.csv` ghi ra `out/resources.assets`.
+6. `install.ps1` sao lưu file gốc và copy `out/resources.assets` vào game. `install.ps1 -Restore` khôi phục file gốc. **Chưa chạy.**
 
-## Status
+## Trạng thái
 
-- All 2433 strings translated and applied. 0 newline mismatches. 0 unexpected cell changes.
-- Round-trip check on `out/resources.assets`: Vietnamese text reads back correctly from the `ca` column.
+- Đã dịch và áp dụng đủ 2433 chuỗi. 0 lỗi lệch số dòng. 0 ô bị thay đổi ngoài ý muốn.
+- Kiểm tra đọc lại `out/resources.assets`: chữ tiếng Việt đọc đúng từ cột `ca`.
 
-## Known limits / not verified
+## Hạn chế và chưa kiểm chứng
 
-- **Font**: Vietnamese glyphs (ơ ư đ ạ ế ụ ...) must exist in the TextMeshPro font used by this language. Not verified: the font assets could not be parsed (IL2CPP build, no typetree). Check in game. If boxes appear, the font must be replaced.
-- **Language name in menu**: the name shown for this slot is likely hard-coded in code, so it may still read "Catalan". Not verified.
-- **Voice recognition**: the speech model in `release/speech/Catalan/` is the Vietnamese Vosk model `vosk-model-small-vn-0.4`, placed in the Catalan slot (see `release/speech/NOTICE.md`). Accuracy is limited (WER about 15.7% on the model's test set). Voice phrase texts are translated but may not all be recognised.
-- **Poems in Alan Wake doll puzzle** (`AlanWake_DollPuzzle_Poem1-3`) are kept in English to keep the puzzle clues intact.
-- Game updates will overwrite `resources.assets`; re-run `repack.py` after an update.
-- This copy uses an OnlineFix / fake app id setup. Editing game files may cause online issues.
+- **Font**: các ký tự tiếng Việt (ơ ư đ ạ ế ụ ...) phải có trong font TextMeshPro mà ngôn ngữ này dùng. Chưa kiểm chứng: không đọc được font asset (bản build IL2CPP, không có typetree). Cần kiểm tra trong game. Nếu hiện ô vuông thì phải thay font.
+- **Tên ngôn ngữ trong menu**: tên hiển thị của slot này có thể được ghi cứng trong code, nên vẫn có thể hiện "Catalan". Chưa kiểm chứng.
+- **Nhận diện giọng nói**: model trong `release/speech/Catalan/` là model Vosk tiếng Việt `vosk-model-small-vn-0.4`, được đặt vào slot Catalan (xem `release/speech/NOTICE.md`). Độ chính xác còn hạn chế (WER khoảng 15.7% trên bộ test của model). Các câu thoại giọng nói đã được dịch nhưng có thể không nhận diện hết.
+- **Các bài thơ trong câu đố búp bê Alan Wake** (`AlanWake_DollPuzzle_Poem1-3`) được giữ nguyên tiếng Anh để không làm sai manh mối.
+- Khi game cập nhật, `resources.assets` sẽ bị ghi đè. Hãy chạy lại `repack.py` sau mỗi lần cập nhật.
+- Bản này dùng cách OnlineFix / app id giả. Sửa file game có thể gây lỗi khi chơi online.
 
-## Requirements
+## Yêu cầu
 
-This repository does not contain any game files. To build `out/resources.assets`, you need your own legal copy of Phasmophobia. Run the pipeline above to generate the file locally.
+Repo này không chứa file nào của game. Để tạo `out/resources.assets`, bạn cần có bản Phasmophobia hợp lệ của riêng mình. Chạy quy trình ở trên để tạo file đó trên máy bạn.
 
-## License
+## Giấy phép
 
-- The code and translations in this repository: [MIT License](LICENSE).
-- The speech model in `release/speech/Catalan/`: Apache License 2.0, see [release/speech/NOTICE.md](release/speech/NOTICE.md).
-- Phasmophobia and its assets belong to their respective owners and are not covered by this license.
+- Code và bản dịch trong repo này: [Giấy phép MIT](LICENSE).
+- Model giọng nói trong `release/speech/Catalan/`: Apache License 2.0, xem [release/speech/NOTICE.md](release/speech/NOTICE.md).
+- Phasmophobia và các tài sản của game thuộc về chủ sở hữu tương ứng và không nằm trong giấy phép của repo này.
