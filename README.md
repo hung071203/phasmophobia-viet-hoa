@@ -6,14 +6,14 @@ Bản việt hóa cho Phasmophobia, thay slot ngôn ngữ Catalan bằng tiếng
 
 - Windows.
 - Bản Phasmophobia hợp lệ của bạn. Repo này không chứa file nào của game.
-- File `resources.assets` đã việt hóa, đặt tại `out\resources.assets` cạnh trình cài đặt.
+- Khoảng 1.2 GB dung lượng trống tạm thời khi cài.
 - Micro được đặt làm thiết bị mặc định của Windows nếu muốn dùng nhận diện giọng nói.
 
 ## Cài đặt
 
-1. Giữ `CaiDat-VietHoa-Phasmophobia.exe` và thư mục `speech\Catalan` ở cùng một chỗ.
+1. Giữ `CaiDat-VietHoa-Phasmophobia.exe`, thư mục `translations\` và thư mục `speech\Catalan` ở cùng một chỗ.
 2. Mở `CaiDat-VietHoa-Phasmophobia.exe`, kiểm tra đường dẫn game, rồi bấm **Cài đặt Việt hóa**.
-   Trình cài đặt sao lưu `resources.assets` gốc thành `resources.assets.orig` và thư mục `Catalan` gốc thành `Catalan.orig` trước khi thay.
+   Trình cài đặt tự tạo bản việt hóa từ `resources.assets` gốc, sao lưu file gốc thành `resources.assets.orig` và thư mục `Catalan` gốc thành `Catalan.orig` trước khi thay.
 3. Trong game, vào **Options > Other > Language** và chọn **Catalan**. Nếu có mục **Text**, chọn Catalan ở đó nữa.
 4. Khởi động lại game.
 
@@ -29,7 +29,6 @@ Mở trình cài đặt và bấm **Khôi phục bản gốc**. Trình cài đ�
 - **Giọng nói**: model là Vosk `vosk-model-small-vn-0.4`, độ chính xác còn hạn chế (WER khoảng 15.7% trên bộ test của model). Các câu thoại giọng nói đã được dịch nhưng có thể không nhận diện hết.
 - **Câu đố búp bê Alan Wake** (`AlanWake_DollPuzzle_Poem1-3`) được giữ nguyên tiếng Anh để không làm sai manh mối.
 - **Khi game cập nhật**, file `resources.assets` sẽ bị ghi đè. Sau khi cập nhật, chạy lại trình cài đặt hoặc khôi phục bản gốc trước khi cài lại.
-- **Online**: bản này dùng cách OnlineFix / app id giả. Sửa file game có thể gây lỗi khi chơi online. Hãy tự cân nhắc trước khi dùng.
 
 ## Giấy phép
 

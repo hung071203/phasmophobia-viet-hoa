@@ -1,0 +1,350 @@
+PC_SprintMode	Chế độ chạy nhanh
+VR_SeatedMode	Chế độ ngồi
+VR_LeftHandedMode	Chế độ thuận tay trái
+VR_Locomotion	Di chuyển
+VR_TurningMode	Chế độ xoay
+VR_TurningSpeed	Tốc độ xoay
+VR_Smooth	Mượt
+VR_Teleport	Dịch chuyển
+VR_Snap	Xoay từng bước
+VR_BeltOffset	Độ lệch thắt lưng
+VR_ControllerXRotation	Xoay tay cầm trục X
+VR_ControllerYRotation	Xoay tay cầm trục Y
+VR_ControllerZRotation	Xoay tay cầm trục Z
+VR_Height_Calibration	Hiệu chỉnh chiều cao
+VR_Calibrate	Hiệu chỉnh
+VR_Height_Calibration_Desc	Hiệu chỉnh chiều cao giúp mô hình nhân vật khớp với cơ thể thật của bạn. Chỉ người chơi khác trong game nhiều người mới thấy điều này.\n \n Vui lòng đứng thẳng và nhấn nút 'Hiệu chỉnh' bên dưới.
+VR_Tool_Placement_Title	Vị trí dụng cụ
+VR_Tool_Placement_Shoulder	Vai
+VR_Tool_Placement_Belt	Thắt lưng
+GameSettings_EnableFSR	Bật Foveated Rendering
+Error_Disconnected	Đã ngắt kết nối:
+Loading_Initializing	Đang khởi tạo
+Loading_MapTitle	Đang di chuyển đến...
+Loading_Hint	Mẹo:
+Loading_Hint1	Đừng ở trong bóng tối quá lâu
+Loading_Hint2	Hãy lắng nghe những âm thanh từ xa
+Loading_Hint3	Giữ tinh thần ổn định bằng cách ở trong ánh sáng
+Loading_Hint4	Dùng trang bị để tìm bóng ma và thu thập bằng chứng
+Loading_Hint5	Đọc Nhật ký để biết thêm thông tin
+Loading_Hint6	Dùng màn hình trên xe tải để giúp tìm bóng ma
+Loading_Hint7	Chạy không phải lúc nào cũng là lựa chọn tốt nhất
+Loading_Hint8	Hãy cẩn thận với bóng tối, bóng ma có thể cảm nhận được bạn
+Loading_Hint9	Người ta từng thấy bóng ma rình rập nạn nhân trong bóng tối
+Loading_Hint10	Người ta từng thấy bóng ma nhắm vào những ai ở trong ánh sáng quá lâu
+Loading_Hint11	Hãy cẩn thận lời nói, bóng ma đang lắng nghe
+Reward_DebriefingTitle	Báo cáo sau nhiệm vụ
+Reward_Title	Tiền thưởng hợp đồng
+Reward_Objective1	Mục tiêu 1
+Reward_Objective2	Mục tiêu 2
+Reward_Objective3	Mục tiêu 3
+Reward_Objective4	Mục tiêu 4
+Reward_DNAEvidence	Bằng chứng xương
+Reward_InvestigationBonus	Thưởng điều tra
+Reward_PerfectInvestigation	Thưởng điều tra hoàn hảo
+Reward_Photos	Ảnh
+Reward_CustomGame	Game tùy chỉnh
+Reward_Insurance	Bảo hiểm
+Experience_None	Không nhận được kinh nghiệm
+Reward_Total2	Tổng
+Reward_Total	Tổng x hệ số độ khó
+Reward_Resume	Tiếp tục
+Reward_CorrectGhost	Tìm đúng loại bóng ma
+Store_Title	Cửa hàng trang bị
+Store_Cost	Giá
+Store_Owned	Đã sở hữu
+Store_Amount	Số lượng
+Store_Enable	Bật
+Store_Add	Thêm
+Store_Remove	Gỡ
+Store_Upgrade	Nâng cấp
+Store_Upgrades	Nâng cấp
+Store_Downgrade	Hạ cấp
+Store_Shop	Cửa hàng / Kho
+Store_NewShop	Cửa hàng
+Store_ShopDescription	Chào mừng đến Cửa hàng phân phối Săn ma! Tại đây bạn có thể mua trang bị, sẽ được gửi ngay đến Quản lý trang bị để thêm vào xe tải.\n Chọn một trang bị bên dưới để xem thêm thông tin, mua, bán hoặc nâng cấp.
+Store_Loadouts	Bộ trang bị
+Store_Loadout	Bộ trang bị
+Store_QuickLoadouts	Bộ trang bị nhanh
+Store_QuickLoadoutsDescription	Chào mừng đến Bộ trang bị nhanh! Tại đây bạn có thể tạo bộ trang bị bằng cách chọn một bộ ở bên trái và dùng nút ‘ + ’ và ‘ - ’ để thêm và gỡ trang bị. Nhấn ‘Bật bộ trang bị’ để tự động mua trang bị còn thiếu và thêm bộ này vào xe tải mỗi lần chơi. Mọi thay đổi với bộ trang bị sẽ được lưu tự động.
+Store_EquipmentManager	Quản lý trang bị
+Store_EquipmentManagerDescription	Chào mừng đến Quản lý trang bị! Bạn có thể thêm và gỡ trang bị khỏi xe tải bằng nút ‘ + ’ và ‘ - ’ bên dưới.\n Để đổi cấp trang bị đang dùng, chỉ cần chọn một món khác trong hàng của trang bị đó.
+Store_ClothingStore	Cửa hàng quần áo
+Store_Properties	Thuộc tính
+Store_NotInLobbyDescription	Bắt đầu hoặc tham gia một phòng để xem trang bị trong xe tải
+Store_Truck	Xe tải
+Store_EnableLoadout	Bật bộ trang bị
+Store_DisableLoadout	Tắt bộ trang bị
+Store_ResetLoadout	Đặt lại bộ trang bị
+Store_EquipLoadoutDescription	Bật bộ trang bị này sẽ mua mọi trang bị còn thiếu và tự động thêm vào xe tải. Việc này diễn ra khi bạn vào phòng hoặc trở về từ hợp đồng.
+Store_ConsumablesCost	Chi phí bổ sung vật tiêu hao
+Store_FullRestockCost	Chi phí bổ sung toàn bộ
+Store_AutoAdd	Tự động thêm
+Store_AutoBuy	Tự động mua
+Store_SaveLoadout	Lưu bộ trang bị
+Store_ItemInfo	Thông tin vật phẩm
+Store_AddedContract	Đã thêm vào hợp đồng:
+Store_ContractEquipment	Trang bị hợp đồng
+Store_QTY	SL
+Store_Name	Tên
+Store_Tier	Cấp
+Store_Requirements	Yêu cầu
+Store_Selected	Đã chọn
+Store_UpgradeAvailable	Có thể nâng cấp
+Store_GoToShop	Đến cửa hàng
+Store_Locked	Đã khóa
+Store_RequirementsTitle	Yêu cầu:
+Shop_InsufficientFunds	Không đủ tiền để mua bộ trang bị
+Shop_TierLocked	đã bị khóa
+Store_Tutorial_ShopTier	Nhấn vào nút cấp của một trang bị để mua, bán và xem thêm thông tin ở bảng bên phải
+Store_Price	Giá
+Store_Tutorial_Price	Giá để mua trang bị này
+Store_Storage	Kho
+Store_Tutorial_Storage	Tại đây bạn có thể xem số lượng từng trang bị đang có.\n \n Bạn không cần mua lại trang bị khi đổi cấp.
+Store_Summary	Tóm tắt
+Store_Tutorial_Summary	Tên, cấp, giá và số lượng đang sở hữu của trang bị đang chọn
+Store_AdditionalInformation	Thông tin thêm
+Store_Tutorial_AdditionalInformation	Mô tả ngắn về câu chuyện và công dụng của trang bị, kèm theo chi tiết về cách dùng hiệu quả trong game.
+Store_Tutorial_Properties	Mỗi trang bị được xác định bởi các thuộc tính: màu vàng là đặc điểm tích cực, màu đen là đặc điểm tiêu cực.
+Store_Tutorial_BuyOrSell	Mua hoặc bán
+Store_MovingToTruck	Chuyển trang bị lên xe tải
+Store_Tutorial_MovingToTruck	Để chuyển trang bị giữa kho và xe tải, dùng nút cộng và trừ. Nút cộng chuyển vật phẩm lên xe tải, nút trừ đưa chúng trở lại kho.
+Store_TruckSlots	Ô trên xe tải
+Store_Tutorial_TruckSlots	Trang bị của mỗi người chơi được thể hiện bằng một màu khác nhau, bạn có thể tùy chỉnh trong cài đặt.\n \n Một số trang bị được miễn phí và đã có sẵn trong xe tải. Các ô này được hiển thị màu trắng.
+Store_ChangingTiers	Đổi cấp
+Store_Tutorial_ChangingTiers	Để đổi cấp của một trang bị, nhấn một trong ba nút cấp bên phải.\n \n Việc này sẽ đổi cấp của trang bị khởi đầu miễn phí nếu bạn chơi một mình hoặc tạo phòng nhiều người. Nó cũng đổi cấp của mọi trang bị đã có trong xe tải.\n \n Bạn chỉ có thể mang theo một cấp của mỗi trang bị.
+Shop_LoadoutCustomization	Tùy chỉnh bộ trang bị
+Shop_Tutorial_LoadoutCustomization	Để tùy chỉnh bộ trang bị, làm theo các bước sau:\n \n 1. Chọn một bộ trang bị trong danh sách.\n 2. Nhấn nút chỉnh sửa bên trái tên bộ trang bị.\n 3. Nhập tên mới cho bộ trang bị và nhấn dấu tích.
+Shop_Notifications	Thông báo
+Shop_Tutorial_Notifications	Bạn có thể biết bộ trang bị nào đang dùng nhờ biểu tượng dấu tích bên cạnh.\n \n Nếu bạn thấy biểu tượng cảnh báo bên cạnh một bộ trang bị, nghĩa là có vấn đề cần được giải quyết trước khi dùng lại.\n \n Việc này có thể xảy ra nếu bạn vừa Thăng hạng và mất quyền truy cập một số trang bị hoặc cấp, hoặc không đủ tiền để trả chi phí bộ trang bị.
+Shop_LoadoutEquipment	Trang bị trong bộ
+Shop_Tutorial_LoadoutEquipment	Với mỗi trang bị trong bộ, bạn có thể đặt cấp và số lượng bằng nút + và - để thêm hoặc bớt một món. Bạn cũng có thể xem số lượng đang sở hữu.
+Shop_TheTruck	Xe tải
+Shop_Tutorial_TheTruck	Một số trang bị được miễn phí và đã có sẵn trong xe tải. Các ô này được hiển thị màu trắng.\n \n Khi bạn điều chỉnh bộ trang bị, kho của xe tải sẽ hiện thay đổi ngay lập tức.\n \n Hãy chắc chắn bạn có đủ mọi thứ cần thiết trước khi bắt đầu hợp đồng.
+Shop_EnableLoadout	Bật bộ trang bị
+Shop_Tutorial_EnableLoadout	Để hoàn tất thiết lập bộ trang bị, nhấn bật.\n \n Bật bộ trang bị sẽ tự động mua mọi trang bị còn thiếu và thêm vào xe tải, mỗi lần bạn vào phòng hoặc trở về từ hợp đồng.\n \n Mọi thay đổi bạn thực hiện sẽ được lưu tự động.\n \n Lưu ý: Khi điều chỉnh một bộ trang bị đã bật, mọi trang bị còn thiếu sẽ được mua tự động.\n \n Nếu muốn tắt bộ trang bị, nhấn tắt.
+Shop_BatchTitle	Điều chỉnh hàng loạt
+Shop_BatchDesc	Dùng các nút bên dưới để điều chỉnh toàn bộ trang bị cùng lúc.\n \n Nhóm nút đầu tiên cho phép tăng hoặc giảm cấp đang chọn của tất cả trang bị.\n \n Nhóm nút thứ hai cho phép tăng hoặc giảm số lượng của tất cả trang bị đi một.
+Brightness_Adjust	Chỉnh độ sáng
+Brightness_SubTitle	Điều chỉnh độ sáng cho đến khi Ngôi nhà gần như không còn nhìn thấy.
+Brightness_Confirm	Xác nhận
+Equipment_EMFReader	Máy đo EMF
+Equipment_Flashlight	Đèn pin
+Equipment_PhotoCamera	Máy ảnh
+Equipment_Lighter	Bật lửa
+Equipment_Candle	Nến
+Equipment_UVLight	Đèn UV
+Equipment_Crucifix	Thánh giá
+Equipment_VideoCamera	Máy quay
+Equipment_SpiritBox	Hộp linh hồn
+Equipment_Salt	Muối
+Equipment_Sage	Que xông cỏ xô thơm
+Equipment_Tripod	Chân máy
+Equipment_StrongFlashlight	Đèn pin mạnh
+Equipment_MotionSensor	Cảm biến chuyển động
+Equipment_SoundRecorder	Máy ghi âm
+Equipment_SoundSensor	Cảm biến âm thanh
+Equipment_Thermometer	Nhiệt kế
+Equipment_SanityPills	Viên an thần
+Equipment_GhostWritingBook	Sổ viết của bóng ma
+Equipment_DOTSProjector	Máy chiếu D.O.T.S.
+Equipment_ParabolicMicrophone	Micro parabol
+Equipment_Glowstick	Que phát sáng
+Equipment_HeadMountedCamera	Camera gắn đầu
+Equipment_Igniter	Dụng cụ đánh lửa
+Equipment_Firelight	Đèn lửa
+Equipment_SanityMedication	Thuốc an thần
+Equipment_Repellent	Nhang
+Equipment_HeadGear	Thiết bị đội đầu
+CrucifixLore1	Chỉ là hai thanh gỗ buộc vào nhau. Chỉ riêng hình dạng cũng đủ để xua đuổi một số thực thể siêu nhiên.
+CrucifixDescription1	Thánh giá này có thể được cầm hoặc đặt để ngăn bóng ma phát động một đòn tấn công. \n Hãy đặt nó gần bất kỳ hoạt động nào bạn tìm thấy.
+CrucifixLore2	Được nâng cấp từ gỗ lên gang, cây thánh giá này mang lại khả năng phòng thủ đáng tin cậy hơn nhiều.
+CrucifixDescription2	Thánh giá bằng kim loại có thể chặn hai đòn tấn công, với tầm xa hơn. \n Nhớ giữ nó gần bất kỳ hoạt động nào bạn gặp phải.
+CrucifixLore3	Thánh giá được trang trí tinh xảo này được viền vàng và bạc. Các hoa văn phức tạp này đã được chứng minh là tăng khả năng phòng thủ trước các thực thể siêu nhiên.
+CrucifixDescription3	Thánh giá này có tầm xa còn lớn hơn phiên bản trước. Ngoài ra, một thánh giá chưa dùng có thể ngăn một cuộc săn bị nguyền, tiêu hao cả hai lần dùng.
+DOTSLore1	Một chiếc bút laser nhỏ chiếu các chùm sáng nhỏ vào môi trường.
+DOTSDescription1	Máy chiếu cầm tay có thể dùng khi di chuyển.\n Dùng gần hoạt động của bóng ma và quét để tìm hình thể vật lý có thể xuất hiện!
+DOTSLore2	Cảm biến chuyển động hồng ngoại này được cải tiến mạnh để chiếu sáng. Nó nhỏ gọn và có thể dán vào hầu hết các bề mặt.
+DOTSDescription2	Máy chiếu nhỏ này phát ra một quả cầu ánh sáng cỡ vừa. Đặt nó trên sàn để phủ sóng tốt nhất cho các phòng nhỏ đến vừa.
+DOTSLore3	Máy chiếu có động cơ với ba thấu kính để phủ sáng rộng.
+DOTSDescription3	Để phủ sóng tốt nhất, đặt máy chiếu này lên tường hoặc bề mặt thẳng đứng, đứng gần và xem nó quét khu vực.\n Để tăng độ phủ hơn nữa, đặt hai máy chiếu đối diện nhau để lấp đầy toàn bộ căn phòng bằng ánh sáng hồng ngoại!
+EMFLore1	Một máy đo EMF với nhiều chế độ để kiểm tra các nhiễu khác nhau trong không khí. Đáng tiếc là nó đã cũ và chỉ một chế độ còn hoạt động, may là đó chính là chế độ ta cần để đọc tín hiệu siêu nhiên!
+EMFDescription1	Bật máy đo EMF này và quét mọi thứ có chuyển động để xem có chỉ số không. \n Nếu kim bắt đầu dao động nhanh trên mức 5, bạn đã tìm được bằng chứng!
+EMFLore2	K2 đáng tin cậy, đã được các nhà điều tra siêu nhiên trên khắp thế giới sử dụng với kết quả ổn định.
+EMFDescription2	Máy K2 có phạm vi đo rộng hơn và năm đèn LED để hiển thị chỉ số EMF, cùng một loa phụ. \n Một đèn sẽ sáng khi bật thiết bị, hai đến bốn đèn phát sáng khi có tương tác thông thường, và cả năm đèn sẽ sáng khi tìm thấy bằng chứng!
+EMFLore3	Thiết bị tùy chỉnh của Ghost Huntin’ Distribution. Có khả năng làm được nhiều hơn là chỉ hiển thị giá trị EMF trên màn hình lớn.
+EMFDescription3	Máy đo EMF này có thể theo dõi tối đa ba điểm EMF cùng lúc. Với mỗi điểm, máy hiển thị phạm vi, chỉ thị hướng và cường độ. \n Khi một điểm EMF tắt, các chỉ số còn lại sẽ đẩy lên trong danh sách trên màn hình, để chỉ số mới nhất luôn ở dưới cùng. \n Mỗi chỉ số EMF cũng sẽ phát tiếng bíp định kỳ, âm càng cao thì cường độ EMF càng lớn!
+FirelightLore1	Một giá nến cũ, rỉ sét đỡ một cây nến nhỏ. Hy vọng nó đủ lâu nếu không có nguồn sáng nào khác. Đừng quên thứ để châm lửa!
+FirelightDescription1	Cây nến nhỏ này cho ánh sáng và giúp giảm mất tinh thần, nhưng chỉ trong một thời gian ngắn vì sáp cháy khá nhanh!
+FirelightLore2	Một chân nến ba nhánh với ba cây nến cao. Phần kim loại chạm trổ và sáp nến chất lượng cao giúp nó trở thành vật cứu tinh tinh thần đáng tin cậy hơn nhiều!
+FirelightDescription2	Với ba cây nến thay vì một, ánh sáng sẽ sáng hơn, tầm xa hơn và kéo dài lâu hơn. \n Ngoài ra, Đèn lửa này không cần cầm để có hiệu quả, nên bạn có thể đặt xuống và đứng gần để vẫn nhận được lợi ích tinh thần!
+FirelightLore3	Trông có vẻ cũ, nhưng chiếc đèn lồng dùng xăng này là đèn lửa đáng tin nhất chúng tôi từng tìm được, có thể cháy hàng giờ liền.
+FirelightDescription3	Chiếc đèn lồng này sẽ cháy suốt cả hợp đồng, nên không lo nó tắt đúng lúc bạn cần nhất. Giống phiên bản trước, bạn có thể đứng gần để nhận hiệu quả. \n Cuối cùng, nó chống nước nên vẫn hoạt động khi trời mưa!
+FlashlightLore1	Được truyền qua nhiều thế hệ, chúng tôi ngạc nhiên là nó vẫn còn hoạt động.
+FlashlightDescription1	Một chiếc đèn pin kim loại kiểu cổ, cho ánh sáng nhỏ, đủ để đi lại.
+FlashlightLore2	Nó gọn nhẹ, có nút phía sau để cầm chắc hơn trong tình huống chiến thuật.
+FlashlightDescription2	Đèn pin này phát ra chùm sáng sáng hơn nhiều.
+FlashlightLore3	Một chiếc đèn pin lớn hơn nhiều, thậm chí còn có tay cầm!
+FlashlightDescription3	Phát ra một chùm sáng hình nón rộng hơn nhiều, đèn pin này rất phù hợp cho các phòng lớn và không gian mở.
+WritingLore1	Có thể không phải thứ hào nhoáng nhất trên đời, nhưng nó làm việc hiệu quả.
+WritingDescription1	Tập giấy ghi chú này có thể đặt gần bóng ma để khuyến khích việc viết tay siêu nhiên. Hãy đặt nó gần bất kỳ hoạt động nào bạn thấy. \n Một số bóng ma có thể không để ý đến tập giấy nhỏ và bút chì, nên có thể mất một thời gian trước khi có chuyện gì xảy ra.
+WritingLore2	Các trang giấy da được bảo vệ bởi một bìa da. Giữ bí mật của bạn an toàn hơn bằng cách buộc dây ở bên ngoài.
+WritingDescription2	Với các trang đẹp hơn và một cây bút, bóng ma dường như để ý cuốn sách này thường xuyên hơn phiên bản trước, khiến thời gian chờ bằng chứng xuất hiện ngắn hơn một chút.
+WritingLore3	Một cuốn ma đạo thư, có vẻ có nhiều lịch sử. Các chi tiết kim loại làm cuốn sách nặng này thanh lịch hơn nhiều.
+WritingDescription3	Với kích thước lớn, sự kết hợp các vật liệu chất lượng cao và cây bút chạm trổ, cuốn sách này có khả năng cao nhất được bóng ma viết vào. Nó có tầm xa lớn hơn hai cấp trước, nên việc đặt sách trong phạm vi tương tác của bóng ma dễ dàng hơn nhiều.
+HeadLore1	Một camera GhostPro được gắn vào dây đeo đầu. Không phải kiểu thời trang nhất, nhưng hữu ích.
+HeadDescription1	Gắn camera nhỏ này lên đầu cho phép đồng đội xem luồng video trực tiếp từ góc nhìn của bạn ở an toàn trong xe tải, rất tốt để làm nhiều việc cùng lúc và bắt những thứ bạn có thể bỏ sót!\n \n Để bật hoặc tắt thiết bị, giữ phím Special vài giây.
+HeadLore2	Dây đeo chắc hơn, và camera đã được thay bằng một đèn pin LED nhỏ.
+HeadDescription2	Một đèn pin nhỏ gắn đầu không chiếm ô trong kho. Nhược điểm duy nhất là ánh sáng không quá sáng hay quá rộng. \n Bạn có thể bật hoặc tắt bằng cách giữ phím Special trong một thời gian ngắn.
+HeadLore3	Được quân đội sử dụng, chiếc kính này dùng điện để phản xạ ánh sáng hồng ngoại nhằm khuếch đại các hình ảnh tối.
+HeadDescription3	Một cặp kính nhìn đêm, cho phép bạn nhìn trong bóng tối mà không cần đèn pin. \n Tuy nhiên, hãy cẩn thận, tầm nhìn của bạn có thể bị méo nếu ở gần một bóng ma đang hoạt động, khiến kính trở nên vô dụng.\n \n Để bật hoặc tắt thiết bị, giữ phím Special vài giây.
+IgniterLore1	Hộp diêm riêng của Ghost Huntin’ Distribution, kèm theo một chú ma nhỏ làm linh vật. Dễ thương quá!
+IgniterDescription1	Những que diêm này rất phù hợp để thắp Đèn lửa và Nhang, nhưng nhớ rằng chỉ có mười lần dùng, bạn sẽ hết rất nhanh! \n Chúng cũng có thể dùng làm nguồn sáng nhỏ, chỉ cần đừng để cháy tay.
+IgniterLore2	Một chiếc bật lửa BiK nhỏ gọn và tiện dụng!
+IgniterDescription2	Bật lửa ga. Cho nhiều ánh sáng hơn diêm và dùng được lâu hơn nhiều. \n Bạn có thể thấy chất lỏng bên trong cạn dần khi dùng, hãy chắc còn đủ khi cần gấp!
+IgniterLore3	Kể từ khi ra mắt, bật lửa Zippy đã trở thành vật dụng quen thuộc của quân đội, và giờ là của những nhà điều tra siêu nhiên.
+IgniterDescription3	Chiếc bật lửa này có thể dùng suốt cả hợp đồng, miễn là bạn không lãng phí! \n Với ngọn lửa lớn hơn, ánh sáng nó cho ra sáng hơn và tầm xa hơn, rất phù hợp cho những lần trốn thoát trong bóng tối khi bị tấn công.
+MotionLore1	Trước đây là một camera quan sát động vật hoang dã, cảm biến đã được sửa đổi để theo dõi các thực thể siêu nhiên di chuyển trước nó.
+MotionDescription1	Đặt cảm biến chuyển động này lên tường hoặc sàn, nó sẽ nhấp nháy mỗi khi có thứ gì di chuyển trước mặt, kể cả những thứ bạn không nhìn thấy.
+MotionLore2	Từ những gì học được khi sửa đổi phiên bản trước, chúng tôi đã cải tiến thành một camera tiên tiến hơn cho nhu cầu theo dõi siêu nhiên.
+MotionDescription2	Với hai chế độ khác nhau, tầm xa hơn và chỉ báo âm thanh, cảm biến này rất phù hợp để theo dõi siêu nhiên. \n Bạn có thể đổi hình dạng tia laser bằng cách Tương tác với cảm biến sau khi đã đặt.
+MotionLore3	Một camera an ninh được tháo ra và lắp lại từ đầu, giúp nó nhìn thấy được thế giới siêu nhiên.
+MotionDescription3	Đặt camera cảm biến chuyển động này trên sàn gần bất kỳ hoạt động nào của bóng ma. Khi kích hoạt, nó sẽ xoay và nhấp nháy đèn sáng mỗi khi bóng ma đi vào hoặc rời khỏi phạm vi phát hiện.
+ParamicLore1	Chiếc micro parabol 8X21 có thể khuếch đại âm thanh xa hơn nhiều so với tai người nghe được.
+ParamicDescription1	Khi dùng Micro parabol cùng tai nghe kèm theo, bạn có thể nghe các âm thanh ở xa hơn bình thường, tùy thuộc vào hướng bạn nhắm micro.
+ParamicLore2	Được nâng cấp và cải tiến, micro parabol này rất phù hợp để nghe lén những cuộc trò chuyện siêu nhiên!
+ParamicDescription2	Chúng tôi đã cải tiến micro parabol này với một số nâng cấp: cảm biến tốt hơn và một màn hình nhỏ. \n Bật lên sẽ cho phép bạn nghe các âm thanh xa, đồng thời xem được chỉ số trực quan về độ lớn của âm thanh đó.
+ParamicLore3	Một micro chất lượng cao đi kèm màn hình với giao diện tùy chỉnh.
+ParamicDescription3	Micro parabol này được cải tiến với chỉ báo âm thanh trực quan. \n Mỗi khi phát hiện âm thanh trong phạm vi micro, một chỉ báo sẽ hiện trên màn hình, bao gồm khoảng cách, âm lượng và việc âm thanh ở trên hay dưới một tầng so với bạn, giúp bạn dễ dàng theo dõi nguồn âm thanh.
+PhotoCamLore1	Một chiếc máy ảnh Polteroid cũ, hơi bụi và xước. Bạn phải đợi ảnh in xong trước khi chụp tấm tiếp theo.
+PhotoCamDescription1	Bạn có thể dùng máy ảnh này để chụp ảnh bất kỳ bằng chứng nào tìm được. Nó chỉ gây nhiễu cho bóng ma trong lúc chụp ảnh, nên hãy cẩn thận khi quyết định bấm máy.\n Để biết thêm cách chụp ảnh, xem mục ‘Ảnh’ trong Nhật ký của bạn.
+PhotoCamLore2	Bony GhostShot là một máy ảnh kỹ thuật số nhỏ gọn, dễ dùng, rất phù hợp cho những bức ảnh bóng ma hoảng loạn trong bóng tối.
+PhotoCamDescription2	Với máy ảnh kỹ thuật số này, bạn có thể chụp ảnh bằng chứng và thực thể siêu nhiên nhanh hơn nhiều so với cấp trước.
+PhotoCamLore3	Một trong những máy ảnh SLR tốt nhất của Bony, với ống kính rộng hơn, chất lượng ảnh cao hơn và khả năng xử lý nhanh.
+PhotoCamDescription3	Máy ảnh cao cấp này có thời gian chờ giữa các lần chụp thấp nhất, giúp thu thập bằng chứng nhanh chóng. \n Ngoài ra, nó đã được sửa đổi để ít bị ảnh hưởng bởi các thực thể siêu nhiên gây nhiễu màn hình khi hiển hiện.
+IncenseLore1	Một bó nhỏ cỏ xô thơm đen, dường như hầu hết lá đã rụng hết, hy vọng nó vẫn còn dùng được.
+IncenseDescription1	Bạn có thể thắp Nhang bằng bất kỳ dụng cụ đánh lửa nào để ngăn bóng ma bắt đầu một cuộc săn trong thời gian dài. Ngoài ra, bạn có thể dùng nó trong lúc săn khi ở gần bóng ma để làm nó mất phương hướng vài giây.
+IncenseLore2	Một bó cỏ xô thơm trắng lớn, buộc gọn gàng bằng dây để cháy nhỏ gọn và hiệu quả khi được đốt. Mùi thơm ngọt và hơi đắng.
+IncenseDescription2	Nhiều cỏ xô thơm hơn đã được dùng để làm bó nhang này, cho thời gian cháy lâu hơn, giúp bạn an toàn hơn trong các đợt tấn công. Ngoài ra, nó sẽ làm chậm chuyển động của bóng ma trong một phần thời gian hiệu lực.
+IncenseLore3	Một lư hương thánh được đổ đầy hỗn hợp đặc chế nhằm xua đuổi các thực thể siêu nhiên. Vung lư khi đang cháy sẽ tỏa ra lượng khói xua đuổi rất lớn.
+IncenseDescription3	Với tầm xa lớn hơn nhiều và thời gian cháy lâu hơn, bạn có thể xua đuổi bóng ma an toàn hơn khi bị tấn công. Khi bóng ma bị đẩy lui lần đầu, nó sẽ bị choáng, tạm dừng mọi chuyển động trong một khoảng thời gian ngắn.
+SaltLore1	Thương hiệu muối riêng của Ghost Huntin’ Distribution có lẽ không ngon lắm, nhưng bóng ma thì rất thích.
+SaltDescription1	Khi cầm hộp này, bạn có thể đặt những đống muối xuống sàn với hy vọng theo dõi bóng ma. Chúng tôi khuyên đặt ở ngưỡng cửa và gần các góc rẽ trong hành lang hoặc phòng để có khả năng phản ứng cao nhất.
+SaltLore2	Chúng tôi phát hiện muối hồng Himalaya nghiền mịn rất tốt để làm lộ những dấu chân phiền phức đó.
+SaltDescription2	Hộp lớn này chứa nhiều muối hơn bản trước, cho phép bạn đặt những đường muối dài để dễ dàng chặn các lối đi rộng hơn.
+SaltLore3	Một chai thủy tinh đựng muối đen được ban phước, đã được trộn với các khoáng chất khác để tăng hiệu quả thanh tẩy. Trông cũng đẹp hơn, lấp lánh!
+SaltDescription3	Loại muối này mạnh đến mức có thể ảnh hưởng đến khả năng di chuyển của bóng ma theo hai cách. \n Khi bóng ma đang ở trạng thái bị động, các đường muối sẽ hoạt động như một rào chắn, buộc bóng ma quay đầu khi bước vào. Rất hữu ích để nhốt những bóng ma đang lang thang trong phòng để bạn tìm bằng chứng.\n Nếu đang trong đợt tấn công, bóng ma sẽ bị làm chậm, giúp bạn có thêm thời gian để thoát thân.
+SanityLore1	Chúng tôi không chắc công thức Insane Away này an toàn đến đâu, nhưng nó dường như giúp ích trong những buổi săn ma hoảng loạn.
+SanityDescription1	Uống chai dầu rắn cổ điển này để phục hồi một phần tinh thần. Quá trình phục hồi mất vài giây, và lượng phục hồi phụ thuộc vào độ khó bạn đang chơi.
+SanityLore2	Một sản phẩm được kiểm soát và sản xuất hàng loạt hơn nhiều. Ghost Huntin' Distribution hẳn đã thuê một số chuyên gia cho cái này.
+SanityDescription2	Uống những viên thuốc này sẽ phục hồi tinh thần nhanh hơn. Bạn có thể dùng nhiều hũ để tăng lượng tinh thần được hồi phục trong suốt thời gian tác dụng.
+SanityLore3	Một công thức mới được tạo ra bởi các chuyên gia trên khắp thế giới.
+SanityDescription3	Thuốc này sẽ phục hồi tinh thần nhanh hơn nhiều so với hai phiên bản trước, ngoài ra bạn sẽ không mất thể lực chạy trong suốt thời gian tác dụng.
+SoundRecorderDescription1	Dùng Máy ghi âm này để tìm và ghi lại các âm thanh siêu nhiên trong quá trình điều tra. Những bản ghi thành công sẽ được thưởng thêm tiền khi kết thúc hợp đồng. Bạn thậm chí có thể nghe lại âm thanh đã ghi trong Nhật ký!
+SoundRecorderLore1	Cũ kỹ, móp méo và được quấn băng dính. Chiếc máy ghi âm dây paracord cũ này đã từng tốt hơn nhiều, may là nó vẫn còn hoạt động...
+SoundRecorderDescription2	Máy ghi âm này đã được nâng cấp với độ chính xác cao hơn, phạm vi tốt hơn và giao diện hiện đại. Nó sẽ giúp việc tìm các âm thanh siêu nhiên dễ dàng hơn!
+SoundRecorderLore2	Máy ghi âm riêng của Ghost Huntin' Distribution. Hiệu quả hơn phiên bản trước, màn hình số và giao diện mới giúp việc săn các âm thanh rùng rợn dễ hơn.
+SoundRecorderDescription3	Khi được bật, máy ghi âm này cung cấp thêm thông tin về các âm thanh siêu nhiên. Các chỉ báo hướng và phạm vi bổ sung giúp việc tìm và ghi âm siêu nhiên hiệu quả và thú vị hơn!
+SoundRecorderLore3	Thiết bị ghi âm mới nhất của BONY. Thiết bị này được trang bị nhiều tính năng để việc săn âm thanh trở nên dễ dàng nhất có thể. Cấu hình hai micro giúp theo dõi dễ hơn nhiều, và ghi nhanh ngay cả những âm thanh gần như không nghe thấy.
+SoundSensorLore1	Một micro nhỏ gắn trên chân máy mini, rẻ và hiệu quả.
+SoundSensorDescription1	Đặt các cảm biến âm thanh này ở những nơi bạn muốn theo dõi bất kỳ tương tác âm thanh nào.\n Sau khi đặt, quay lại Xe tải, bạn có thể nghe phát lại từ xa trong khi kiểm tra màn hình Cảm biến âm thanh để xem có cảm biến nào ghi nhận được gì không.
+SoundSensorLore2	Hai micro chất lượng cao hơn được gắn cùng nhau trên một giá đỡ chân máy tùy chỉnh. Họ đã bỏ thêm thời gian và tiền bạc để làm cái này.
+SoundSensorDescription2	Cảm biến âm thanh này được cải tiến với ba mức kích thước khác nhau, có thể chuyển đổi bằng nút kích thước trên màn hình Cảm biến âm thanh trong xe tải.
+SoundSensorLore3	Micro súng ngắn đắt tiền được gắn vào một bộ thu nhỏ, cho phép truyền luồng âm thanh chất lượng cao về Xe tải.
+SoundSensorDescription3	Chân máy có các khớp xoay, cho phép bạn Tương tác với nó để thay đổi hình dạng của Cảm biến âm thanh. \n Mỗi hình dạng được thể hiện bằng hướng các micro đang đối diện: \n Phía trước: Hình nón / Hướng ra ngoài: Hai bên / Hướng vào trong: Hình cầu
+SpiritBoxLore1	Một chiếc radio FM/AM cũ. Nhỏ gọn, nhưng loa không quá tốt.
+SpiritBoxDescription1	Khi bật Hộp linh hồn này, nó sẽ bắt đầu quét qua các tần số radio khác nhau. Hãy đứng gần bất kỳ hoạt động siêu nhiên nào, tắt đèn trong phòng đó và đặt câu hỏi với hy vọng nhận được phản hồi. \n Nếu câu hỏi đã được nghe thấy, đèn đỏ sẽ nhấp nháy trên Hộp linh hồn; nếu nhấp nháy màu trắng, bạn đã có phản hồi. \n Thử hỏi “Bạn ở đâu?” hoặc “Bạn có thân thiện không?”. Cảnh báo, bạn có thể không thích câu trả lời mình nhận được.
+SpiritBoxLore2	Hộp linh hồn P-SB7T được chế tạo chỉ để trò chuyện với những điều chưa biết. Màn hình có đèn nền giúp việc điều tra trong bóng tối dễ hơn.
+SpiritBoxDescription2	Hộp linh hồn hiện đại hơn này có loa chất lượng cao hơn và quét tần số hiệu quả hơn nhiều, giúp việc giải mã phản hồi siêu nhiên dễ hơn. \n Nếu một câu hỏi đã được nghe thấy, một chữ X đen sẽ nhấp nháy trên màn hình; nếu bạn nhận được phản hồi, biểu tượng bóng ma nhỏ sẽ nhấp nháy thay thế.
+SpiritBoxLore3	SB11-Z là một Hộp linh hồn lớn hơn nhiều, có khả năng quét đồng thời hai kênh tần số.
+SpiritBoxDescription3	Khi bật, Hộp linh hồn này quét cả hai tần số radio cùng lúc, làm tăng khả năng bắt được phản hồi siêu nhiên khi bạn đặt câu hỏi. Nó cũng có bộ lọc nhiễu tích hợp để giảm tiếng rè giữa các lần tương tác. \n Nếu câu hỏi được nghe thấy nhưng không có phản hồi, đèn RESPONSE sẽ nhấp nháy màu đỏ. Nếu có phản hồi, đèn sẽ nhấp nháy màu trắng theo nhịp âm thanh.
+ThermoLore1	Một nhiệt kế treo tường kiểu cổ, thường dùng để đo nhiệt độ phòng quanh năm bằng cách treo trên tường. Cầm theo khi di chuyển cũng vẫn hoạt động tốt!
+ThermoDescription1	Khi di chuyển qua các địa điểm, bóng ma sẽ làm giảm nhiệt độ của căn phòng chúng đang ở. Mang một trong các nhiệt kế này vào phòng mà bạn nghĩ bóng ma có thể đang ở và xem chỉ số.
+ThermoLore2	Thường được các chuyên gia y tế dùng để đo nhiệt độ nhanh, nhiệt kế hồng ngoại này rất tốt cho các lần đo nhanh khi cần gấp. Tuy nhiên có vẻ đo hơi thiếu chính xác, có lẽ do nó đã cũ.
+ThermoDescription2	Nhiệt kế kỹ thuật số này đo nhiệt độ nhanh hơn nhiều. \n Chỉ cần cầm, giữ nút Dùng và đợi nó quét nhiệt độ của căn phòng bạn đang đứng.
+ThermoLore3	Hiện đại hơn, kỹ thuật hơn và chính xác hơn. Không gì sánh được.
+ThermoDescription3	Một nhiệt kế không khí có thể quét nhiệt độ nhanh hơn nhiều so với bản trước. \n Cách hoạt động giống phiên bản trước, chỉ cần Cầm lên và giữ nút Dùng để quét và nhận chỉ số.
+TripodLore1	Rẻ và đơn giản, nó chỉ đủ đứng vững. Nhớ coi chừng nó đổ.
+TripodDescription1	Gắn Máy quay lên chân máy này bằng cách đặt nó lên trên. Sau đó bạn có thể mang chân máy và đặt ở những nơi không có bề mặt tốt để quan sát hoạt động siêu nhiên. \n Bóng ma có thể can thiệp vào các camera đã đặt và cố làm chúng đổ, hãy đảm bảo dựng lại chúng nếu bị đẩy xuống sàn.
+TripodLore2	Trông hiện đại, gọn gàng và chắc chắn hơn nhiều. Thậm chí còn có một động cơ điện gắn kèm!
+TripodDescription2	Chân máy này đã được nâng cấp với một động cơ xoay. Khi xem góc nhìn của Máy quay từ xe tải, bạn có thể dùng điều khiển trên màn hình để xoay động cơ chân máy và có góc nhìn mới.
+TripodLore3	Chân kim loại gia cố với các chân kéo dài được, rất phù hợp để mang theo các camera có kích thước lớn hơn.
+TripodDescription3	Giống các phiên bản trước, chân máy này tương tự nhưng chắc chắn hơn nhiều, những con ma phiền phức sẽ ít làm nó đổ hơn.
+UVLore1	Một que phát sáng nhỏ chứa chất lỏng dầu trong suốt trộn với thuốc nhuộm huỳnh quang. Bẻ que sẽ kích hoạt phản ứng làm sáng khu vực xung quanh với màu rực rỡ.
+UVDescription1	Dùng Que phát sáng này để tạo một vùng sáng mờ dần theo thời gian. Khi ánh sáng đã yếu, lắc lại để bổ sung một phần ánh sáng. \n Trong một số tình huống, bóng ma có thể để lại dấu vân tay và dấu chân, hãy dùng đèn UV để làm lộ ra. Chiếu đèn UV lên chúng sẽ nạp năng lượng trong vài giây. Khi đã nạp, bạn có thể bỏ đèn UV đi và vẫn nhìn thấy dấu, rất phù hợp để chụp ảnh.
+UVLore2	Một đèn UV cầm tay nhỏ gọn, có kẹp gắn thắt lưng tiện lợi.
+UVDescription2	Đèn UV này có chùm sáng hẹp tầm xa, rất phù hợp để nhanh chóng tìm dấu vân tay và dấu chân mà không phải di chuyển xa. \n Nó cũng nạp dấu nhanh hơn nhiều so với Que phát sáng.
+UVLore3	Đèn pin UV Light Pro có gần 80 bóng đèn riêng biệt, chiếu sáng những khu vực rộng lớn.
+UVDescription3	Với công suất phát sáng rộng hơn và nguồn sáng mạnh hơn, đèn pin này sẽ cho phép nạp và tìm dấu vân tay hoặc dấu chân UV nhanh hơn nữa.
+VideoLore1	Chúng tôi tìm thấy một đống máy quay cũ này trong một hộp ở văn phòng cũ, hy vọng chúng làm việc đủ tốt.
+VideoDescription1	Chiếc máy quay cổ điển này tuy cũ nhưng rất phù hợp để săn Quả cầu ma. \n Cầm lên, vào địa điểm và bắt đầu tìm kiếm một điểm sáng nhỏ nhảy múa trong phòng. Nhớ bật chế độ nhìn đêm trước!
+VideoLore2	Parasonic đã phát hành máy quay này với hy vọng thay thế mọi máy quay Bony, và có vẻ đã thành công phần lớn.
+VideoDescription2	Máy quay với màn hình chất lượng cao hơn, khả năng nhìn đêm tốt hơn và khả năng chống nhiễu siêu nhiên tốt hơn. Nó sẽ giúp việc tìm những Quả cầu ma lén lút dễ hơn một chút.
+VideoLore3	Bony đã trở lại với một camera hiện đại, được sửa đổi đặc biệt dành cho những người săn ma. Nó cũng sẽ là một máy quay phim tuyệt vời.
+VideoDescription3	Một máy quay video cỡ lớn chuẩn điện ảnh, đeo vai và nặng, nhưng đáng giá vì khả năng quan sát được nâng cao.
+EquipmentFeature_Title	Tính năng chính
+EquipmentFeature_AudioQuality	Chất lượng âm thanh
+EquipmentFeature_ResponseRate	Tốc độ phản hồi
+EquipmentFeature_Electronic	Điện tử
+EquipmentFeature_DisplayScreen	Màn hình hiển thị
+EquipmentFeature_Placeable	Có thể đặt
+EquipmentFeature_Interaction	Tốc độ tương tác
+EquipmentFeature_Range	Tầm xa (m)
+EquipmentFeature_Ranges	Các tầm xa (m)
+EquipmentFeature_PhotoTime	Thời gian giữa các ảnh
+EquipmentFeature_ImageQuality	Chất lượng hình ảnh
+EquipmentFeature_Interference	Nhiễu siêu nhiên
+EquipmentFeature_Accuracy	Độ chính xác
+EquipmentFeature_AudioIndicator	Chỉ báo âm thanh
+EquipmentFeature_DistanceIndicator	Chỉ báo khoảng cách
+EquipmentFeature_DirectionalIndicator	Chỉ báo hướng
+EquipmentFeature_LightIndicator	Chỉ báo ánh sáng
+EquipmentFeature_UVChargeTime	Thời gian nạp UV
+EquipmentFeature_AreaLight	Đèn chiếu khu vực
+EquipmentFeature_Spotlight	Đèn rọi
+EquipmentFeature_FOV_Narrow	Hẹp
+EquipmentFeature_FOV_Wide	Rộng
+EquipmentFeature_Intensity	Cường độ
+EquipmentFeature_Handheld	Cầm tay
+EquipmentFeature_Scanning	Quét
+EquipmentFeature_Uses	Số lần dùng
+EquipmentFeature_Duration_Seconds	Thời lượng (s)
+EquipmentFeature_Duration_Minutes	Thời lượng (phút)
+EquipmentFeature_Waterproof	Chống nước
+EquipmentFeature_SensorShape	Hình dạng cảm biến
+EquipmentFeature_SensorShapes	Hình dạng cảm biến
+EquipmentFeature_Line	Đường thẳng
+EquipmentFeature_Cone	Hình nón
+EquipmentFeature_Circle	Hình tròn
+EquipmentFeature_Sides	Hai bên
+EquipmentFeature_StopCursedHunt	Ngăn một cuộc săn bị nguyền
+EquipmentFeature_SanityDrain	Giảm mất tinh thần (%)
+EquipmentFeature_SampleSpeed	Tốc độ lấy mẫu
+EquipmentFeature_SanityRestoreSpeed	Tốc độ phục hồi tinh thần (s)
+EquipmentFeature_SprintBoost	Tăng tốc chạy (s)
+EquipmentFeature_SlowsGhost	Làm chậm bóng ma khi săn (s)
+EquipmentFeature_StopsGhost	Dừng bóng ma khi săn (s)
+EquipmentFeature_RotationControl	Điều khiển xoay
+EquipmentFeature_KnockDownChance	Tỷ lệ làm ngã
+EquipmentFeature_HeadSlot	Ô đầu
+EquipmentFeature_Nightvision	Nhìn đêm
+EquipmentFeature_Consumable	Vật tiêu hao
+EquipmentFeature_Stability	Độ ổn định
+EquipmentFeature_ParanormalResistance	Kháng siêu nhiên
+EquipmentFeature_BlindGhost	Làm mù bóng ma khi săn (s)
+EquipmentFeature_SpotlightNarrow	Đèn rọi: hẹp
+EquipmentFeature_SpotlightWide	Đèn rọi: rộng
+EquipmentFeature_ShapeFull	Hình dạng cảm biến: đầy đủ
+EquipmentFeature_ShapeWide	Hình dạng cảm biến: rộng
+EquipmentFeature_ShapeSides	Hình dạng cảm biến: hai bên
+EquipmentFeature_ShapeLine	Hình dạng cảm biến: đường thẳng
+EquipmentFeature_ShapeNarrow	Hình dạng cảm biến: hẹp
+WhiteBoard_Objectives	Mục tiêu tùy chọn
+WhiteBoard_Warning	MỘT SỐ MỤC TIÊU CHỈ HOÀN THÀNH KHI BẠN RỜI ĐI
+WhiteBoard_Objective	Mục tiêu
+WhiteBoard_FirstSentence	Tôi đã điều tra thêm cho bạn. Có vẻ tên của bóng ma là
+WhiteBoard_GhostResponse1	Bóng ma này dường như cũng phản hồi với mọi người.
+WhiteBoard_GhostResponse2	Bóng ma này dường như chỉ phản hồi với những người ở một mình.
+WhiteBoard_GhostResponse3	Chúng tôi không chắc bóng ma phản hồi khi ở một mình hay theo nhóm, bạn sẽ phải tự khám phá.
+WhiteBoard_SecondSentence	Bạn có thể dùng tên của nó để chọc giận và tạo ra hoạt động siêu nhiên.
+WhiteBoard_ThirdSentence	Nhớ tham khảo Nhật ký và ghi lại mọi bằng chứng bạn tìm thấy.

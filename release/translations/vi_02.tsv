@@ -1,0 +1,350 @@
+Mission_MotionSensor	Phát hiện sự hiện diện của bóng ma bằng Cảm biến chuyển động
+Mission_EMFEvidence	Tìm bằng chứng siêu nhiên bằng Máy đo EMF
+Mission_CapturePhoto	Chụp ảnh bóng ma
+Mission_BurnSage	Thanh tẩy khu vực gần bóng ma bằng Nhang
+Mission_CrucifixName	Ngăn bóng ma săn bằng Thánh giá
+Mission_GhostEventName	Để một thành viên trong đội chứng kiến sự kiện của bóng ma
+Mission_GhostType	Khám phá loại bóng ma chúng ta đang đối mặt
+Mission_Candle	Khiến bóng ma thổi tắt Đèn lửa
+Mission_Parabolic	Phát hiện âm thanh siêu nhiên bằng Micro parabol
+Mission_EscapeGhost	Để một thành viên trong đội thoát khỏi bóng ma trong lúc săn
+Mission_HuntSmudge	Đẩy lùi bóng ma bằng Nhang khi nó đang đuổi theo ai đó
+Mission_AverageSanity	Đưa tinh thần trung bình xuống dưới 25%
+Monitor_MotionSensors	Cảm biến chuyển động
+Monitor_Sensor1	Cảm biến 1
+Monitor_Sensor2	Cảm biến 2
+Monitor_Sensor3	Cảm biến 3
+Monitor_Sensor4	Cảm biến 4
+Monitor_Strength	Cường độ
+Monitor_SoundSensors	Cảm biến âm thanh
+Monitor_HeartRates	Nhịp tim
+Monitor_EMFDetection	Tổng hoạt động
+Monitor_Time	Thời gian (giây)
+Monitor_Controls1	Bàn phím: Bật/tắt nhìn đêm
+Monitor_Controls2	Chuột: Đổi camera
+Monitor_Controls3	Xoay camera
+Journal_SpiritTitle	Linh hồn
+Journal_WraithTitle	Quỷ hồn
+Journal_PhantomTitle	Bóng ma
+Journal_PoltergeistTitle	Poltergeist
+Journal_BansheeTitle	Banshee
+Journal_JinnTitle	Jinn
+Journal_MareTitle	Mare
+Journal_RevenantTitle	Revenant
+Journal_ShadeTitle	Shade
+Journal_DemonTitle	Quỷ
+Journal_YureiTitle	Yurei
+Journal_OniTitle	Oni
+Journal_YokaiTitle	Yokai
+Journal_HantuTitle	Hantu
+Journal_GoryoTitle	Goryo
+Journal_MylingTitle	Myling
+Journal_OnryoTitle	Onryo
+Journal_TheTwinsTitle	Cặp song sinh
+Journal_RaijuTitle	Raiju
+Journal_ObakeTitle	Obake
+Journal_MimicTitle	Kẻ bắt chước
+Journal_MoroiTitle	Moroi
+Journal_DeogenTitle	Deogen
+Journal_ThayeTitle	Thaye
+Journal_EMFEvidence	Mức EMF 5
+Journal_SpiritBoxEvidence	Hộp linh hồn
+Journal_FingerprintsEvidence	Tia cực tím
+Journal_GhostOrbEvidence	Quả cầu ma
+Journal_GhostWritingEvidence	Chữ viết của ma
+Journal_FreezingEvidence	Nhiệt độ đóng băng
+Journal_NoGhostType	Chưa khám phá
+Evidence_Interaction	Tương tác
+Evidence_OuijaBoard	Bảng Ouija
+Evidence_MusicBox	Hộp nhạc
+Evidence_TarotCards	Bài Tarot
+Evidence_SummoningCircle	Vòng triệu hồi
+Evidence_HauntedMirror	Gương ma ám
+Evidence_VoodooDoll	Búp bê Voodoo
+Evidence_MonkeyPaw	Bàn tay khỉ
+Evidence_Fingerprints	Dấu vân tay
+Evidence_Footstep	Dấu chân
+Evidence_DisturbedSalt	Muối bị xáo trộn
+Evidence_DNA	Xương
+Evidence_Ghost	Bóng ma
+Evidence_DeadBody	Xác chết
+Evidence_DirtyWater	Nước bẩn
+Evidence_DOTS	Bóng ma D.O.T.S.
+Evidence_Crucifix	Thánh giá bị cháy
+Evidence_EMFReading	Chỉ số EMF
+Key_Garage	Chìa khóa nhà xe
+Key_Main	Chìa khóa cửa chính
+Key_Basement	Chìa khóa tầng hầm
+Key_Car	Chìa khóa xe
+Reward_Ghost	Loại bóng ma:
+VR_TurningAngle	Góc xoay
+Menu_Purchase	Mua
+Menu_Sell	Bán
+VR_MovementDirection	Hướng di chuyển
+VR_MovementHead	Đầu
+VR_MovementController	Tay cầm
+Pause_Title	Menu
+Pause_Leave	Rời game
+Pause_Yes	Có
+Pause_No	Không
+Pause_AreYouSure	Bạn có chắc không?
+Pause_Ok	OK
+VR_Hold	Giữ
+VR_Toggle	Bật/tắt
+VR_DoorGrabType	Kiểu nắm cửa
+VR_GrabType	Kiểu nắm
+Menu_On	Bật
+Menu_Off	Tắt
+VR_RecordingCamera	Chế độ màn hình mạng xã hội
+Truck_TeamSanity	Tinh thần đội
+Truck_AverageSanity	Trung bình
+VR_GripType	Kiểu cầm
+VR_GripPress	Nhấn
+VR_GripTouch	Chạm
+VR_GripThreshold	Ngưỡng
+VR_GrabStrength	Lực nắm
+VR_TeleportGrab	Nắm để dịch chuyển
+Other_ComingSoon	Sắp ra mắt
+Other_Degrees	Độ
+Other_Celsius	Celsius
+Other_Farenheit	Fahrenheit
+Other_SpeakerMode	Chế độ loa
+Other_Stereo	Stereo
+Other_Mono	Mono
+Other_Quad	Quad
+Other_Surround	Vòm
+Other_5.1	5.1
+Other_7.1	7.1
+Menu_Offline	Ngoại tuyến
+Training_Intro	Tại cơ sở huấn luyện Ghost Huntin' Distribution, chúng tôi chào mừng bạn!\n \n Để bắt đầu, <color=blue>Nhặt</color> chiếc đèn pin phía sau bạn.\n \n Bạn có thể bật tắt đèn pin bằng <color=green>Dùng</color> nếu đang trang bị, hoặc <color=#CBFF00>Đặc biệt</color> nếu nó nằm trong kho đồ.\n \n Bạn có thể <color=orange>Chuyển</color> qua các vật phẩm đang cầm để đổi món đang cầm. Bạn có thể mang 3 món cùng lúc.\n \n Khi sẵn sàng, <color=blue>Nhặt</color> chìa khóa bên phải, rồi <color=#0e9193>Tương tác</color> với bàn phím bên trái cửa để mở xe tải và sang phần tiếp theo.
+Training_GhostRoomTitle	Phòng của bóng ma
+Training_GhostRoom	Mục tiêu đầu tiên khi bước vào địa điểm bị ma ám là tìm căn phòng yêu thích của bóng ma. Đây là nơi bóng ma dành phần lớn thời gian.\n \n Để tìm phòng của bóng ma, hãy chú ý các cửa đang mở, đồ vật bị ném, hoặc âm thanh phát ra từ khu vực đó.\n \n Ở độ khó cao hơn, bóng ma có thể đổi phòng yêu thích khi đi lang thang.\n \n Để mở cửa, <color=#0e9193>Tương tác</color> với cửa và bước về phía trước.
+Training_Sanity	Mỗi điều tra viên có mức tinh thần riêng, được hiển thị trong xe tải dưới dạng phần trăm trên màn hình. Khi chơi theo nhóm, bạn cũng sẽ có mức tinh thần “trung bình”.\n \n Một số thứ có thể làm giảm tinh thần của bạn:\n - Đứng trong bóng tối\n - Sự kiện và khả năng của bóng ma\n \n Bạn có thể phục hồi tinh thần bằng Thuốc an thần. Hãy thử uống một chai bên dưới, sẽ mất vài giây để hồi phục.\n \n Thử ngay! <color=blue>Nhặt</color> một chai bên dưới rồi <color=green>Dùng</color>. Bạn sẽ thấy tinh thần tăng trên màn hình bên trái! Thuốc an thần sẽ hồi phục lượng khác nhau tùy độ khó bạn đang chơi.
+Training_LightingTitle	Ánh sáng
+Training_Lighting	Để giữ <color=red>Tinh thần</color> ổn định, bạn nên đứng trong phòng hoặc khu vực có ánh sáng càng nhiều càng tốt. Bạn có thể bật đèn bằng công tắc; nhắm vào công tắc rồi <color=#0e9193>Tương tác</color> với nó.\n \n Mỗi địa điểm có số lượng đèn tối đa có thể bật cùng lúc. Nếu vượt quá con số này, hộp cầu chì sẽ ngắt và tắt mọi đèn.\n \n Bạn có thể bật lại hộp cầu chì bằng cách <color=#0e9193>Tương tác</color> với công tắc của nó.\n \n Hãy thử làm ngắt hộp cầu chì bằng cách nghịch đèn bên phải, rồi bật lại hộp cầu chì.
+Training_EMFTitle	Trường điện từ (EMF)
+Training_EMF	Trong một hợp đồng thông thường, bạn chỉ cần tìm tối đa ba loại bằng chứng, nhưng trong bài huấn luyện này chúng tôi sẽ cho bạn thấy cả bảy loại.\n \n Các điểm EMF được để lại trên hầu hết mọi thứ mà bóng ma tương tác. Những điểm nóng này tồn tại khoảng 20 giây và có thể đọc bằng Máy đo EMF.\n \n <color=blue>Nhặt</color> Máy đo EMF bên dưới, bật bằng <color=green>Dùng</color>, rồi đưa nó lại gần các vật mà bóng ma vừa tương tác.\n \n Một số loại bóng ma sẽ để lại điểm nóng EMF mạnh hơn. Nếu Máy đo EMF hiển thị cường độ từ 5 trở lên, đó là bằng chứng! Mở Nhật ký bằng nút <color=#472000>Nhật ký</color>, nhấn tab bằng chứng ở đầu trang, rồi đánh dấu EMF 5.
+Training_UVTitle	Tia cực tím (UV)
+Training_UV	Một số loại bóng ma sẽ để lại dấu bàn tay UV trên cửa, cửa sổ, và thậm chí dấu chân trên sàn nếu bước vào muối được rải đúng chỗ!\n \n Để tìm chúng, hãy lắng nghe các tương tác siêu nhiên trên những vật đó, rồi <color=blue>Nhặt</color> Đèn UV, bật bằng <color=green>Dùng</color>, và chiếu xung quanh để xem dấu nào đã để lại.\n \n Nếu bạn tìm thấy dấu bàn tay hoặc dấu chân UV, hãy ghi lại trên trang bằng chứng trong <color=#200f00>Nhật ký</color>.\n \n Cuối cùng, nếu chiếu đèn UV lên một dấu đủ lâu, nó sẽ được nạp năng lượng, cho phép bạn chuyển sang máy ảnh và chụp nhanh để kiếm thêm tiền!
+Training_Freezing	Bóng ma nổi tiếng vì làm khu vực xung quanh chúng lạnh hơn, nhưng một số loại bóng ma có thể đẩy nhiệt độ xuống dưới mức đóng băng!\n \n Khi di chuyển quanh địa điểm, bạn có thể thấy hơi thở của mình đông lại trước mặt, thể hiện bằng một đám khí lạnh. Nếu thấy vậy, bạn nên kiểm tra nhiệt độ phòng cho chính xác.\n \n Để làm vậy, <color=blue>Nhặt</color> một Nhiệt kế và bước vào từng phòng, rồi xem nhiệt độ thay đổi. Bạn đang tìm bất kỳ mức nào dưới điểm đóng băng (0C/32F)! Nếu tìm thấy Nhiệt độ đóng băng, hãy đánh dấu trong <color=#200f00>Nhật ký</color>.
+Training_DOTS	Máy chiếu D.O.T.S. giúp chúng ta thấy những thứ mà ánh sáng thường không thấy. Đôi khi dùng ánh sáng này sẽ làm lộ ra một tia chập chờn từ thế giới siêu nhiên.\n \n Một số loại bóng ma có thể bị lộ bằng Máy chiếu D.O.T.S., bạn chỉ cần tìm ra chúng! <color=blue>Nhặt</color> một máy chiếu, bật bằng <color=green>Dùng</color>, và chiếu ánh sáng vào nơi bạn nghĩ bóng ma có thể ở. Nếu thấy hình bóng ma xuất hiện, bạn đã tìm được bằng chứng! \n \n Hãy thử tìm một bóng ma trong phòng bên trái.\n \n Sau đó bạn có thể đánh dấu nó trong <color=#200f00>Nhật ký</color>.
+Training_DOTS2	Khi bóng ma lộ hình dạng DOTS, nó sẽ đi về phía người chơi gần nhất nếu họ ở cùng phòng! Bạn có thể dùng điều này để khiến những bóng ma đặc biệt nhút nhát đi vào tầm đèn hồng ngoại DOTS của bạn!
+Training_Orbs	Khi quay phim bằng chứng siêu nhiên, điều tra viên thường thấy những đốm sáng khó giải thích trôi chậm qua thước phim. Chúng được gọi là Quả cầu ma!\n \n Để tìm chúng, <color=blue>Nhặt</color> Máy quay và bật Nhìn đêm bằng <color=green>Dùng</color>. Trong hợp đồng, bạn có thể <color=purple>Đặt</color> Máy quay xuống, và xem luồng camera từ xe tải an toàn.\n \n Tìm quanh phòng của bóng ma và xem có đốm sáng nhỏ nào đang chuyển động không. Nếu thấy một đốm, hãy đánh dấu trong <color=#200f00>Nhật ký</color>!
+Training_Writing	Một số thực thể siêu nhiên tương tác với nhiều vật hơn những thực thể khác. Trong nhiều trường hợp được ghi nhận, bóng ma đã viết những thông điệp mơ hồ vào sách nếu được để đủ lâu.\n \n Để có bằng chứng Chữ viết của ma, <color=blue>Nhặt</color> Sổ viết của bóng ma và <color=purple>Đặt</color> nó xuống gần bóng ma. Sau một thời gian, bóng ma sẽ ném cuốn sách hoặc viết vào đó! Với trường hợp viết, hãy ghi bằng chứng đó vào Nhật ký của bạn!
+Training_Spiritbox	Máy ghi EVP hay Hộp linh hồn là thiết bị radio được thiết kế để quét qua các tần số khác nhau, có thể làm lộ âm thanh siêu nhiên giữa tiếng rè.\n \n Để dùng Hộp linh hồn, <color=blue>Nhặt</color> một chiếc bên dưới và bật bằng <color=green>Dùng</color>. Đảm bảo tắt hết đèn trong khu vực đó, rồi bạn có thể đặt câu hỏi cho bóng ma với hy vọng nhận được phản hồi. Thử hỏi "Bạn ở đâu?"\n \n Nếu có phản hồi, đèn chỉ báo sẽ nhấp nháy trắng và bạn sẽ nghe thấy một giọng nói riêng biệt giữa các tần số radio! Nếu đèn nhấp nháy đỏ, câu hỏi của bạn đã được nghe thấy nhưng không có trả lời.\n \n Vào khu vực tiếp theo, tìm phòng của bóng ma rồi thử xem!
+Training_HuntsTitle	Đợt săn
+Training_Hunts	Trong hợp đồng, bóng ma có thể tấn công bạn và các điều tra viên khác. Những đợt tấn công này có cơ hội xảy ra khi tinh thần của bạn xuống đến ngưỡng trung bình 50%. Một số loại bóng ma có thể tấn công sớm hơn hoặc muộn hơn mức này!\n \n Tùy độ khó bạn chơi, bạn có thể có Bộ đếm thời gian chuẩn bị. Thường nó hiển thị trên đồng hồ LED lớn trong xe tải, như cái bên phải. Nó sẽ ngăn tinh thần bạn xuống dưới 50%, cũng như ngăn các đợt săn.\n \n Khi đợt săn bắt đầu, các cửa thoát sẽ khóa lại, và bóng ma sẽ bắt đầu tìm bạn. Tắt thiết bị, trốn trong tủ hoặc <color=#7900FF>Ngồi xổm</color> sau vật cao và chờ đến khi kết thúc.\n \n Vào phòng tiếp theo để mô phỏng một đợt săn.
+Training_Outro	Vào xe tải và dùng bàn phím để thoát
+Training_Controls_ViewPlayers_PSVR2	Xem người chơi
+Q_What do you want	Bạn muốn gì
+Q_Why are you here	Vì sao bạn ở đây
+Q_Do you want to hurt us	Bạn có muốn làm hại chúng tôi không
+Q_Are you angry	Bạn có tức giận không
+Q_Do you want us here	Bạn có muốn chúng tôi ở đây không
+Q_Shall we leave	Chúng tôi nên rời đi không
+Q_Should we leave	Chúng tôi có nên rời đi không
+Q_Do you want us to leave	Bạn có muốn chúng tôi rời đi không
+Q_What should we do	Chúng tôi nên làm gì
+Q_Can we help	Chúng tôi có thể giúp gì không
+Q_Are you friendly	Bạn có thân thiện không
+Q_What are you	Bạn là gì
+Q_Where are you	Bạn ở đâu
+Q_Are you close	Bạn có ở gần không
+Q_Can you show yourself	Bạn có thể hiện thân không
+Q_Give us a sign	Hãy cho chúng tôi một dấu hiệu
+Q_Let us know you are here	Hãy cho chúng tôi biết bạn đang ở đây
+Q_Show yourself	Hiện thân đi
+Q_Can you talk	Bạn có nói được không
+Q_Speak to us	Hãy nói với chúng tôi
+Q_Are you here	Bạn có ở đây không
+Q_Are you with us	Bạn có ở cùng chúng tôi không
+Q_Anybody with us	Có ai ở cùng chúng tôi không
+Q_Is anyone here	Có ai ở đây không
+Q_Anybody in the room	Có ai trong phòng không
+Q_Anybody here	Có ai ở đây không
+Q_Is there a spirit here	Có linh hồn nào ở đây không
+Q_Is there a Ghost here	Có bóng ma nào ở đây không
+Q_Are you a girl	Bạn có phải con gái không
+Q_Are you a boy	Bạn có phải con trai không
+Q_Are you male	Bạn có phải nam không
+Q_Are you female	Bạn có phải nữ không
+Q_Who are you	Bạn là ai
+Q_Who is this	Đây là ai
+Q_Who are we talking to	Chúng tôi đang nói chuyện với ai
+Q_Who am I talking to	Tôi đang nói chuyện với ai
+Q_Hello	Xin chào
+Q_What is your name	Tên bạn là gì
+Q_Can you give me your name	Bạn có thể cho tôi biết tên không
+Q_How old are you	Bạn bao nhiêu tuổi
+Q_How young are you	Bạn còn trẻ đến mức nào
+Q_What is your age	Bạn bao nhiêu tuổi
+Q_When were you born	Bạn sinh năm nào
+Q_Are you a child	Bạn có phải là trẻ con không
+Q_Are you old	Bạn có già không
+Q_Are you young	Bạn có trẻ không
+Q_What is your location	Bạn ở đâu
+Q_What is your gender	Giới tính của bạn là gì
+Q_What gender	Giới tính gì
+Q_Are you male or female	Bạn là nam hay nữ
+Q_Are you a man	Bạn có phải đàn ông không
+Q_Are you a woman	Bạn có phải phụ nữ không
+Experience_Title	Kinh nghiệm hợp đồng
+Experience_Congrats	Chúc mừng, bạn đã đạt cấp
+Experience_Gained	Kinh nghiệm nhận được:
+Experience_Level	Cấp
+Experience_Required	Cấp yêu cầu
+Experience_Unlocked	Đã mở khóa:
+Experience_Medium	Bản đồ cỡ vừa
+Experience_Large	Bản đồ cỡ lớn
+Statistics_Title	Thống kê
+Statistics_PlayerTitle	Thống kê người chơi
+Statistics_GhostTitle	Thống kê bóng ma
+Statistics_TotalTimeInLight	Thời gian trong ánh sáng
+Statistics_TotalTimeInDark	Thời gian trong bóng tối
+Statistics_TotalTimeInGhostRoom	Thời gian trong phòng của bóng ma
+Statistics_TotalTimeInside	Tổng thời gian ở trong
+Statistics_TotalTimeInvestigating	Tổng thời gian điều tra
+Statistics_AmountOfGhostEvents	Sự kiện của bóng ma
+Statistics_AmountOfGhostHunts	Số đợt săn của bóng ma
+Statistics_AmountOfGhostInteractions	Số lần tương tác của bóng ma
+Training_Controls_Desc	Bật chế độ thuận tay trái sẽ đổi chỗ các điều khiển riêng cho tay trái (L) và tay phải (R)
+Training_Controls_Move	(L) Di chuyển / Đi ngang
+Training_Controls_Turn	(R) Xoay / Nhấn để ngồi xổm
+Training_Controls_Voice	(L) Giọng nói
+Training_Controls_Grab	Nhặt / Thả
+Training_Controls_Use	Tương tác
+Training_Welcome	CHÀO MỪNG!
+Training_RoomOne	PHÒNG MỘT
+Training_RoomTwo	PHÒNG HAI
+Training_RoomThree	PHÒNG BA
+Controls_ForwardMovement	Đi tới
+Controls_LeftMovement	Đi sang trái
+Controls_RightMovement	Đi sang phải
+Controls_BackMovement	Đi lùi
+Controls_Run	Chạy
+Controls_Crouch	Ngồi xổm
+Controls_LocalPushToTalk	Nhấn để nói (cục bộ)
+Controls_GlobalPushToTalk	Nhấn để nói (toàn cục)
+Controls_InventorySwap	Chuyển
+Controls_Journal	Nhật ký
+Controls_Pickup	Nhặt
+Controls_PrimaryUse	Dùng
+Controls_SecondaryUse	Đặt
+Controls_Drop	Thả
+Controls_Torch	Đặc biệt
+Controls_HeadGearToggle	Bật/tắt thiết bị đội đầu
+Challenge_PlayContracts	Chơi các hợp đồng
+Challenge_PlayTogether	Chơi cùng một điều tra viên khác
+Challenge_PlayWithDefaultItems	Sống sót chỉ với vật phẩm khởi đầu
+Challenge_PlayMediumContract	Chơi một bản đồ cỡ vừa
+Challenge_CompleteObjectives	Hoàn thành mục tiêu
+Challenge_DiscoverGhostType	Khám phá loại bóng ma
+Challenge_FindDNAEvidence	Tìm xương
+Challenge_GetPhotoReward	Nhận thưởng ảnh từ $50 trở lên
+Challenge_GetMediaReward	Kiếm $100 từ việc ghi lại tư liệu
+Challenge_BuyStoreItem	Mua một vật phẩm trong cửa hàng
+Challenge_OuijaBoardResponse	Nhận phản hồi từ Bảng Ouija
+Challenge_TakeGhostPhoto	Chụp ảnh bóng ma
+Challenge_SurviveHuntingPhase	Sống sót qua một giai đoạn săn
+Challenge_ReachZeroSanity	Đạt 0 tinh thần
+Challenge_SpiritBoxEvidence	Nhận phản hồi từ Hộp linh hồn
+Challenge_GhostPhoto	Chụp ảnh bóng ma 3 sao
+Challenge_ResetTimer	Đặt lại sau
+Challenge_Salt	Khiến bóng ma đi qua muối
+VoiceRecognition_AskTitle	Đặt câu hỏi
+VoiceRecognition_Information	Thông tin
+VoiceRecognition_Sanity	Tinh thần
+VoiceRecognition_Misc	Khác
+VoiceRecognition_Goodbye	Tạm biệt
+VoiceRecognition_AreYouFriendly	Bạn có thân thiện không?
+VoiceRecognition_WhereAreYou	Bạn ở đâu?
+VoiceRecognition_HowOldAreYou	Bạn bao nhiêu tuổi?
+VoiceRecognition_WhereIsTheBone	Xương ở đâu?
+VoiceRecognition_DoYouSpeakToEveryone	Bạn có nói chuyện với mọi người không?
+VoiceRecognition_AmIInsane	Tôi có điên không?
+VoiceRecognition_HowSaneAmI	Tôi tỉnh táo đến đâu?
+VoiceRecognition_HideAndSeek	Trốn tìm nhé?
+VoiceRecognition_HowDidYouDie	Bạn chết như thế nào?
+VoiceRecognition_WishTitle	Ước một điều
+VoiceRecognition_Ghost	Bóng ma
+VoiceRecognition_Player	Người chơi
+VoiceRecognition_Other	Khác
+VoiceRecognition_SeeGhost	Tôi muốn thấy bóng ma
+VoiceRecognition_Activity	Tôi muốn có hoạt động
+VoiceRecognition_Trap	Tôi muốn bẫy bóng ma
+VoiceRecognition_Sane	Tôi muốn được tỉnh táo
+VoiceRecognition_Safe	Tôi muốn được an toàn
+VoiceRecognition_Leave	Tôi muốn rời đi
+VoiceRecognition_Revive	Tôi muốn hồi sinh bạn tôi
+VoiceRecognition_Knowledge	Tôi muốn có kiến thức
+VoiceRecognition_Weather	Thời tiết
+VoiceRecognition_WeatherPage1	Thời tiết #1
+VoiceRecognition_WeatherPage2	Thời tiết #2
+VoiceRecognition_WeatherSun	Tôi muốn có nắng
+VoiceRecognition_WeatherRain	Tôi muốn có mưa
+VoiceRecognition_WeatherClear	Tôi muốn trời quang
+VoiceRecognition_WeatherFog	Tôi muốn có sương mù
+VoiceRecognition_WeatherSnow	Tôi muốn có tuyết
+Ouija_Age1	Bạn bao nhiêu tuổi
+Ouija_Age2	Tuổi của bạn là bao nhiêu
+Ouija_Age3	Bạn có già không
+Ouija_Age4	Bạn có trẻ không
+Ouija_Dead1	Bạn đã chết bao lâu rồi
+Ouija_Dead2	Bạn đã chết cách đây bao nhiêu năm
+Ouija_Dead3	Bạn ở đây bao lâu rồi
+Ouija_Dead4	Bạn đã chết cách đây bao lâu
+Ouija_Dead5	Bạn chết khi nào
+Ouija_RoomAmount1	Có bao nhiêu người trong phòng này
+Ouija_RoomAmount2	Có bao nhiêu người trong phòng này
+Ouija_RoomAmount3	Có bao nhiêu người ở đây
+Ouija_RoomAmount4	Có bao nhiêu bóng ma trong phòng này
+Ouija_RoomAmount5	Có bao nhiêu bóng ma ở đây
+Ouija_RoomAmount6	Bạn có một mình không
+Ouija_RoomAmount7	Chúng tôi có một mình không
+Ouija_RoomAmount8	Ai đang ở đây
+Ouija_RoomAmount9	Ai đang ở trong phòng này
+Ouija_Location1	Bạn ở đâu
+Ouija_Location2	Phòng yêu thích của bạn là phòng nào
+Ouija_Location3	Phòng của bạn ở đâu
+Ouija_Location4	Phòng của bạn là phòng nào
+Ouija_SanityLevel1	Tôi điên đến mức nào
+Ouija_SanityLevel2	Tôi điên loạn đến mức nào
+Ouija_SanitySpecificLevel1	Tinh thần của tôi là bao nhiêu
+Ouija_SanitySpecificLevel2	Tinh thần của tôi thế nào
+Ouija_Sanity1	Tôi có điên không
+Ouija_Sanity2	Tôi có điên loạn không
+Ouija_Bone1	Thi thể của bạn ở đâu
+Ouija_Bone2	Bạn đã chết ở đâu
+Ouija_Bone3	Xương ở đâu
+Ouija_Everyone1	Bạn có nói chuyện với mọi người không
+Ouija_Everyone2	Bạn có thích tụ tập không
+Ouija_Everyone3	Bạn có thích đông người không
+Ouija_Purpose1	Vì sao bạn ở đây
+Ouija_Purpose2	Bạn đang làm gì
+Ouija_Purpose3	Bạn muốn gì
+Ouija_Purpose4	Mục đích của bạn là gì
+Ouija_HideAndSeek	Trốn tìm
+Ouija_Death1	Bạn chết như thế nào
+Ouija_Death2	Điều gì đã giết bạn
+Ouija_Death3	Nguyên nhân cái chết của bạn là gì
+Ouija_KnockKnock	Cốc cốc
+Ouija_Marco	Marco
+Ouija_Feeling1	Bạn cảm thấy thế nào
+Ouija_Feeling2	Bạn khỏe không
+Ouija_Feeling3	Có chuyện gì vậy
+Ouija_Feeling4	Bạn ổn chứ
+Ouija_Feeling5	Bạn có ổn không
+Ouija_End	Tạm biệt
+Ouija_Close1	Bạn có ở đây không
+Ouija_Close2	Bạn có ở gần không
+Ouija_Close3	Có linh hồn nào không
+Ouija_Close4	Bạn có ở gần đây không
+Ouija_Close5	Bạn có quanh đây không
+Phrase_1	Bạn có nói được không
+Phrase_2	Bạn có nói chuyện với chúng tôi được không
+Phrase_3	Hãy phát ra tiếng động
+Phrase_4	Mở một cánh cửa
+Phrase_5	Mở cánh cửa này
+Phrase_6	Bật đèn lên
+Phrase_7	Tắt đèn đi
+Phrase_8	Có bóng ma nào không

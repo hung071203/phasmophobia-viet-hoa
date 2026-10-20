@@ -1,0 +1,350 @@
+Phrase_9	Hãy cho chúng tôi một dấu hiệu
+Phrase_10	Hãy cho chúng tôi thấy
+Phrase_11	Hãy cho chúng tôi biết bạn đang ở đây
+Phrase_12	Làm gì đó đi
+Phrase_13	Có ai ở cùng tôi không
+Phrase_14	Hét lên
+Phrase_15	Bạn có một mình không
+Phrase_16	Chúng ta có thể nói chuyện không
+Phrase_17	muốn nói chuyện với bạn
+Phrase_18	Có ai ở đây không
+Phrase_19	Tôi có thể hỏi bạn không
+Phrase_20	Bạn có muốn nói chuyện không
+Phrase_21	Bạn có phải là người duy nhất ở đây không
+Phrase_22	Bạn đang chờ đợi điều gì không
+Phrase_23	Có điều gì tôi có thể làm không
+Phrase_24	Bạn có biết chúng tôi là ai không
+Phrase_25	Bạn có vui không
+Phrase_26	Bạn có luôn ở đây không
+Phrase_27	Bạn là nam hay nữ
+Phrase_28	Ở đây có trẻ em không
+Phrase_29	Bạn có muốn chúng tôi rời đi không
+Phrase_30	Tôi có thể hỏi bạn không
+Phrase_31	Bạn có thể phát ra tiếng động không
+Phrase_32	Hãy cho chúng tôi thấy sự hiện diện của bạn
+Phrase_33	Hãy gõ vào thứ gì đó
+Phrase_34	Hãy phát ra tiếng động
+Phrase_35	Mở cửa ra
+Phrase_36	Ném thứ gì đó đi
+Phrase_37	Nói với tôi đi
+Phrase_38	Nói với chúng tôi đi
+Phrase_39	Chúng tôi không có ý làm hại bạn
+Phrase_40	Chúng tôi là bạn bè
+Phrase_41	Đây có phải nhà của bạn không
+Phrase_42	Bạn có thể nói chuyện với chúng tôi không
+Phrase_43	Tôi sợ quá
+Phrase_44	Tôi đang sợ
+Phrase_45	sợ
+Phrase_46	đáng sợ
+Phrase_47	rùng rợn
+Phrase_48	Kinh dị
+Phrase_49	Làm sợ
+Phrase_50	Dọa
+Phrase_51	hoảng loạn
+Phrase_52	Hoảng sợ
+Phrase_53	Trốn
+Phrase_54	Chạy
+Phrase_55	Hãy cho thấy sự hiện diện của bạn
+Phrase_56	Cho tôi thấy
+SpiritBox_Error	Không phát hiện gì
+Menu_Reset	Đặt lại
+Lobby_EnterCode	Nhập mã
+Lobby_Enter	Vào
+Menu_JoinPrivateGame	Tham gia game riêng
+Menu_InviteCode	Mã mời:
+Lobby_CreatePrivate	Tạo phòng riêng
+Menu_ServerVersion	Phiên bản máy chủ
+Menu_GameUpdate	Có bản cập nhật mới. Vui lòng khởi động lại game.
+Menu_Copy	Sao chép
+Lobby_EnterFromClipboard	Nhập từ bộ nhớ tạm
+Loading_Connecting	Đang kết nối tới máy chủ
+Journal2_GhostHunting	Săn ma
+Journal2_SubTitle	Sổ tay dành cho người sống sót
+Journal2_Contents1	Kiến thức cơ bản\n  Giới thiệu\n  Tinh thần\n  Công cụ\n  Thu thập bằng chứng\n \n Tổng quan\n \n Chụp ảnh\n  Ảnh: 1-2\n  Ảnh: 3-4\n  Ảnh: 5-6\n  Ảnh: 7-8\n  Ảnh: 9-10\n \n Bằng chứng
+Journal2_HomeTab	Trang chủ
+Journal2_ItemsTab	Vật phẩm
+Journal2_OverviewTab	Tổng quan
+Journal2_PhotosTab	Ảnh
+Journal2_EvidenceTab	Bằng chứng
+Journal2_GhostsTab	Bóng ma
+Journal2_GameTab	Trò chơi
+Journal2_VideoTab	Video
+Journal2_IntroTitle	Giới thiệu
+Journal2_IntroDesc1	Bóng ma là linh hồn hình thành từ những cái chết bạo lực hoặc đột ngột, và có thể ám một địa điểm tới 1000 năm.\n \n Chúng ăn nỗi sợ hãi của con người.\n \n Bằng chứng về hoạt động siêu nhiên có nhu cầu rất cao, nhưng thu thập bằng chứng là một việc cực kỳ nguy hiểm.\n \n Nhiệm vụ của bạn là bước vào các địa điểm bị ma ám và thu thập càng nhiều bằng chứng siêu nhiên càng tốt.\n \n Đừng ở lại quá lâu, hãy rời đi ngay khi xong việc.
+Journal2_IntroDesc2	Để khám phá loại bóng ma bạn đang đối mặt, bạn cần tìm hiểu điểm mạnh và điểm yếu của từng loại bóng ma.\n \n Hướng dẫn này sẽ giúp bạn hiểu những việc cần làm để sống sót.
+Journal2_Sanity_Title	Tinh thần
+Journal2_Sanity_Desc	Trong quá trình điều tra siêu nhiên, bạn cần giữ vững tinh thần. Đứng ở khu vực có ánh sáng, tránh nhìn vào thực thể siêu nhiên và làm việc nhanh gọn. Mọi loại bóng ma đều săn mồi trên những tâm trí yếu đuối, nên hãy cẩn thận.\n \n Bạn có vài phút đầu khi bắt đầu mỗi cuộc điều tra trước khi tinh thần bắt đầu giảm nhanh hơn. Hãy dùng thời gian này để tìm bóng ma, lắp đặt thiết bị và thu thập càng nhiều bằng chứng càng tốt.\n \n Nếu tinh thần quá thấp, chúng tôi khuyên bạn nên rời đi.
+Journal2_Tools_Title	Công cụ
+Journal2_Tools_Smudge	Xông khói\n Một số loại thảo mộc và vật liệu tự nhiên khiến bóng ma yếu đi. Bạn có thể tận dụng điều này: chỉ cần lấy một ít Nhang và đốt gần bóng ma.
+Journal2_Tools_Photos	Tư liệu\nHãy cố gắng lấp đầy các trang tư liệu trong nhật ký bằng ảnh, video và âm thanh về các hoạt động siêu nhiên khác nhau. Ghi lại được tư liệu độc đáo sẽ giúp bạn nhận được nhiều tiền hơn khi kết thúc hợp đồng.
+Journal2_Tools_Tracking	Theo dõi chuyển động\n Bạn có thể dùng cảm biến, âm thanh và muối để theo dõi nơi bóng ma đang di chuyển. Tạo một khu vực giám sát tối ưu là chìa khóa để theo dõi vị trí của bóng ma.
+Journal2_Payments_Title	Thanh toán
+Journal2_Payments_Desc	Thưởng điều tra\nHãy chắc chắn hoàn thành mục tiêu chính là tìm loại bóng ma, vì việc này sẽ nhân đôi phần thưởng cho các mục tiêu tùy chọn, cộng thêm một khoản tiền nhỏ!\n\nThưởng điều tra hoàn hảo\nNếu bạn hoàn thành các mục trên, tất cả mục tiêu phụ, thu thập xương và lấp đầy nhật ký bằng tư liệu độc đáo, bạn sẽ nhận được phần thưởng còn lớn hơn!\n\nHệ số nhân thưởng\nSau khi tổng phần thưởng được tính, chúng sẽ được nhân với hệ số độ khó của bạn. Độ khó càng cao, hệ số càng lớn!
+Journal2_Cursed_Title	Vật ám bị nguyền
+Journal2_Cursed_Desc	Bạn luôn tìm thấy một vật ám bị nguyền trong mỗi hợp đồng. Mỗi vật phẩm đều được báo cáo là có khả năng siêu nhiên có thể giúp bạn điều tra. \n \n Cảnh báo: dùng các vật này sẽ làm giảm tinh thần của bạn. Hãy chắc chắn tinh thần đủ ổn định, nếu không chúng có thể vỡ và kích hoạt một đòn tấn công từ bóng ma.
+Journal2_Oujia_Desc	Bảng Ouija\n Những tấm bảng gỗ thường gặp này có thể dùng để giao tiếp với bóng ma. Nếu tìm thấy một chiếc, hãy kích hoạt bằng cách đặt xuống một con trỏ (tấm gỗ hình trái tim) và dùng giọng nói để đặt câu hỏi.\n \n Một số câu hỏi có thể làm giảm tinh thần nhiều hơn những câu khác, và nhớ nói "tạm biệt" khi xong việc để đóng kết nối với bóng ma.
+Journal2_MusicBox_Desc	Hộp nhạc\n Chiếc hộp nhạc nhỏ tinh xảo này được tạo ra với mục đích duy nhất là giao tiếp với người đã khuất. \n \n Cầm hộp và kích hoạt sẽ phát một bản nhạc ma quái. Nếu lắng nghe kỹ, đôi khi bạn có thể nghe thấy bóng ma hát theo giai điệu ám ảnh này. \n \n Đừng lại quá gần, bạn có thể làm gián đoạn trạng thái thôi miên của nó và chọc giận nó.
+Journal2_TarotCards_Desc	Bài Tarot\n Những lá bài huyền bí này là vật phẩm thú vị nhất chúng tôi từng tìm thấy trong các cuộc điều tra trước đây.\n \n Mỗi bộ bài có mười lá ngẫu nhiên, mỗi lá đều có thuộc tính siêu nhiên khác nhau. Khi rút ra, chúng có thể kích hoạt các hiệu ứng khác nhau lên cả đội và lên bất kỳ bóng ma nào gần đó.\n \n Dù có thể hữu ích, chúng cũng có thể gây tác dụng tiêu cực như: giảm tinh thần, bóng ma tấn công, thậm chí chết người.\n \n Nhiều lá bài trong số này vẫn chưa được khám phá, ai biết điều gì có thể xảy ra.
+Journal2_SummoningCircle_Desc	Vòng triệu hồi\n Một số địa điểm có hình ngũ giác vẽ bằng máu, được bao quanh bởi những cây nến màu đỏ máu. Thắp sáng cả năm cây nến sẽ triệu hồi bóng ma và giam giữ nó trong thời gian ngắn; rất phù hợp để chụp ảnh.\n \n Hãy chắc chắn bạn thoát ra trước khi bóng ma phá vỡ phong ấn.
+Journal2_HauntedMirror_Desc	Gương ma ám\n Nếu bạn thấy chiếc gương hình oval này nằm đâu đó, bạn có thể dùng nó để tìm căn phòng nơi bóng ma thường xuất hiện nhất. Nhặt lên và kích hoạt để nhìn vào thế giới siêu nhiên. \n \n Cẩn thận, nhìn vào thế giới này sẽ làm tinh thần bạn giảm nhanh chóng.
+Journal2_VoodooDoll_Desc	Búp bê Voodoo\n Những con búp bê kỳ quái nhưng đáng yêu này nổi tiếng vì gây hại cho người khác.\n \n Nhặt một con lên và kích hoạt sẽ buộc bóng ma tương tác với môi trường. Các cây kim được chọn ngẫu nhiên, và một số cây kim dường như ảnh hưởng đến bạn nhiều hơn là ảnh hưởng đến bóng ma.
+Journal2_MonkeyPaw_Desc	Bàn tay khỉ\n Bàn tay khỉ ướp xác này dường như ban một số điều ước tùy theo số ngón tay được giơ lên khi tìm thấy. \n \n Khác với các vật ám bị nguyền khác chúng tôi từng tìm thấy, nó có vẻ độc đáo ở chỗ mỗi điều ước có hậu quả khác nhau. Bạn có dám can thiệp vào số phận và thay đổi tương lai không?\n \n Các điều ước đã tìm thấy:
+Journal2_Gathering_Title	Thu thập bằng chứng
+Journal2_Gathering_Desc	Mức EMF 5\n Một số bóng ma để lại trường điện từ (EMF) khi tương tác với vật thể. Hãy chú ý các chỉ số cực mạnh đạt mức 5.\n \n Hộp linh hồn\n Chỉ một số bóng ma nhất định mới nói qua Hộp linh hồn khi được hỏi bằng giọng nói của bạn. Hãy chắc chắn đèn đã tắt.\n \n Nhiệt độ đóng băng\n Mọi bóng ma đều làm phòng lạnh đi, tuy nhiên, một số được biết là làm nhiệt độ giảm cực nhanh.
+Journal2_Gathering_Desc2	Tia cực tím\n Một số bóng ma được biết là để lại dấu vân tay trên các vật như cửa và công tắc đèn, cũng như để lại dấu chân sau khi bước lên muối. Có thể làm lộ chúng bằng Đèn UV.\n \n Quả cầu ma\n Những quả cầu sáng nhỏ trôi lơ lửng, chỉ thấy được qua camera. \n \n Sổ viết của bóng ma\n Một số bóng ma có thể viết vào trong sách nếu được cung cấp công cụ phù hợp.\n \n Máy chiếu D.O.T.S\n Một lưới ánh sáng laser có thể làm lộ hình bóng của bóng ma.
+Journal2_Overview_Title	Hồ sơ
+Journal2_Overview_Name	Tên:
+Journal2_Overview_Respond	Phản hồi với:
+Journal2_Overview_Alone	Những người ở một mình
+Journal2_Overview_Everyone	Tất cả mọi người
+Journal2_Overview_Unsure	Chúng tôi chưa chắc...
+Journal2_Overview_Keys	Chìa khóa
+Journal2_Overview_Foundkeys	Các chìa khóa chúng tôi đã tìm thấy:
+Journal2_Key1	Chìa khóa cửa trước
+Journal2_Key2	Chìa khóa xe
+Journal2_Key3	Chìa khóa nhà gỗ
+Journal2_Key4	Chìa khóa tủ đèn lồng
+Journal2_Optional_Objectives	Mục tiêu tùy chọn
+Journal2_Photos	Ảnh
+Journal2_Evidence_Title	Bằng chứng
+Journal2_EMF5	Mức EMF 5
+Journal2_Fingerprints	Tia cực tím
+Journal2_GhostWriting	Chữ viết của ma
+Journal2_DOTS	Máy chiếu D.O.T.S
+Journal2_Freezing	Nhiệt độ đóng băng
+Journal2_GhostOrbs	Quả cầu ma
+Journal2_SpiritBox	Hộp linh hồn
+Journal2_Couldbe	Loại bóng ma vẫn có thể là một trong những loại này:
+Journal2_believe	Dựa trên bằng chứng đã tìm thấy, chúng tôi tin rằng bóng ma là một
+Journal2_IdeasTItle	Ý tưởng
+Journal2_IdeasDesc	- Bắt đầu quay lại các tương tác của bóng ma?\n \n - Thêm bằng chứng bằng ảnh?\n \n - Mua thiết bị mới?\n \n - Máy ghi âm để thu âm thanh siêu nhiên?\n \n - Trang phục mới?
+Journal2_GhostTypes	Loại bóng ma
+Journal2_GhostTypes_Desc	Chọn một loại bóng ma bên dưới để xem thêm thông tin:
+Journal2_Banshee	Nữ yêu hát, nổi tiếng vì thu hút nạn nhân bằng giọng hát. Được biết là chọn riêng con mồi trước khi giáng đòn chí mạng.\n \n Điểm mạnh: Banshee sẽ làm yếu mục tiêu trước khi tấn công.\n \n Điểm yếu: Đôi khi có thể nghe thấy Banshee hét lên bằng micro parabol.
+Journal2_Demon	Quỷ là loại bóng ma hung hãn nhất mà chúng tôi từng gặp. Được biết là tấn công không có lý do, chúng dường như thích cảm giác hồi hộp của cuộc săn.\n  \n Điểm mạnh: Quỷ sẽ phát động đợt săn thường xuyên hơn các bóng ma khác.\n \n Điểm yếu: Quỷ sợ Thánh giá và sẽ bớt hung hãn hơn khi ở gần một cây.
+Journal2_Goryo	Khi Goryo đi qua máy chiếu DOTS, cách duy nhất để thấy nó là dùng máy quay.\n \n Điểm mạnh: Goryo thường chỉ hiện ra trên camera khi không có người gần đó.\n \n Điểm yếu: Hiếm khi thấy chúng ở xa nơi chúng chết.
+Journal2_Hantu	Hantu là loại bóng ma hiếm, phát triển mạnh ở những vùng khí hậu lạnh nhất. Cái lạnh dường như khiến chúng hung hãn và mạnh hơn. \n \n Điểm mạnh: Nhiệt độ thấp cho phép Hantu di chuyển nhanh hơn. \n \n Điểm yếu: Hantu di chuyển chậm hơn ở những khu vực ấm.
+Journal2_Jinn	Jinn là loại bóng ma có lãnh thổ, sẽ tấn công khi bị đe dọa. Chúng cũng được biết là có thể di chuyển với tốc độ đáng kể.\n \n Điểm mạnh: Jinn sẽ di chuyển nhanh hơn nếu nạn nhân ở xa.\n \n Điểm yếu: Tắt nguồn điện của địa điểm sẽ ngăn Jinn sử dụng khả năng của nó.
+Journal2_Mare	Mare là nguồn gốc của mọi cơn ác mộng, nên chúng mạnh hơn trong bóng tối.\n \n Điểm mạnh: Mare có khả năng tấn công cao hơn trong bóng tối.\n \n Điểm yếu: Bật đèn xung quanh Mare sẽ làm giảm khả năng tấn công của nó.
+Journal2_Myling	Myling là loại bóng ma rất ồn ào và năng động. Người ta đồn rằng chúng im lặng khi săn con mồi.\n \n Điểm mạnh: Myling được biết là im lặng hơn khi săn.\n \n Điểm yếu: Myling thường xuyên phát ra âm thanh siêu nhiên hơn.
+Journal2_Oni	Oni thích làm nạn nhân sợ hãi nhất có thể trước khi tấn công. Chúng thường được thấy ở hình dạng vật lý, canh giữ nơi chúng chết. \n  \n Điểm mạnh: Oni hoạt động mạnh hơn nhiều khi có người ở gần và sẽ làm tinh thần giảm nhanh hơn khi hiển hiện.\n \n Điểm yếu: Oni ít biến mất hơn khi đang săn con mồi.
+Journal2_Phantom	Phantom là loại bóng ma có thể chiếm xác người sống, gây sợ hãi cho những người xung quanh. Chúng thường được triệu hồi từ Bảng Ouija.\n \n Điểm mạnh: Nhìn vào Phantom sẽ làm tinh thần bạn giảm nhanh hơn đáng kể.\n \n Điểm yếu: Chụp ảnh Phantom sẽ khiến nó tạm thời biến mất.
+Journal2_Polter	Một trong những bóng ma nổi tiếng nhất, Poltergeist. Được biết là thao túng các đồ vật xung quanh để gieo rắc nỗi sợ cho nạn nhân.\n \n Điểm mạnh: Poltergeist có thể ném nhiều vật cùng lúc, với lực rất mạnh.\n \n Điểm yếu: Khi không có gì để ném, Poltergeist trở nên bất lực.
+Journal2_Revenant	Revenant là loại bóng ma hung bạo, tấn công bừa bãi. Tốc độ của chúng có thể đánh lừa, vì chúng chậm khi đang ngủ yên; tuy nhiên, khi bắt đầu săn chúng có thể di chuyển cực nhanh. \n \n Điểm mạnh: Revenant di chuyển nhanh hơn đáng kể khi săn con mồi.\n \n Điểm yếu: Trốn khỏi Revenant sẽ khiến nó di chuyển rất chậm.
+Journal2_Shade	Shade được biết là rất nhút nhát. Có bằng chứng cho thấy Shade sẽ ngừng mọi hoạt động siêu nhiên nếu có người ở gần.\n \n Điểm mạnh: Shade khó tìm hơn nhiều.\n \n Điểm yếu: Bóng ma sẽ không vào đợt săn nếu có người ở gần.
+Journal2_Spirit	Linh hồn là loại bóng ma rất phổ biến. Chúng rất mạnh nhưng thụ động, chỉ tấn công khi cần. Chúng bảo vệ nơi chết của mình đến mức tối đa, giết bất kỳ ai bị bắt gặp ở lại quá lâu.\n \n \n Điểm yếu: Linh hồn có thể tạm thời bị chặn lại nếu đốt Nhang gần chúng.
+Journal2_Wraith	Quỷ hồn là một trong những bóng ma nguy hiểm nhất bạn sẽ gặp. Đây cũng là loại bóng ma duy nhất được biết có khả năng bay và đôi khi có thể xuyên qua tường.\n \n Điểm mạnh: Quỷ hồn hầu như không chạm đất, nên không thể theo dõi bằng dấu chân.\n \n Điểm yếu: Quỷ hồn sợ muối và sẽ chủ động tránh xa.
+Journal2_Yokai	Yokai là loại bóng ma phổ biến, bị thu hút bởi giọng nói con người. Chúng thường được tìm thấy đang ám các ngôi nhà gia đình.\n \n Điểm mạnh: Nói chuyện gần Yokai sẽ chọc giận nó, làm tăng khả năng tấn công.\n \n Điểm yếu: Khi săn, Yokai chỉ nghe được giọng nói ở gần nó.
+Journal2_Yurei	Yurei là bóng ma đã quay lại thế giới vật chất, thường vì mục đích báo thù hoặc căm hận. \n \n Điểm mạnh: Yurei được biết là có ảnh hưởng mạnh hơn đến tinh thần con người.\n \n Điểm yếu: Xông khói nơi Yurei chết sẽ giam giữ nó trong thời gian ngắn, giảm việc nó đi lang thang.
+Journal2_Onryo	Onryo thường được gọi là “Linh hồn giận dữ”. Nó đánh cắp linh hồn từ cơ thể nạn nhân sắp chết để tìm cách báo thù. Loại bóng ma này được biết là sợ mọi dạng lửa, và sẽ làm mọi cách để ở xa lửa.\n \n Điểm mạnh: Dập tắt ngọn lửa có thể khiến Onryo tấn công.\n \n Điểm yếu: Khi bị đe dọa, bóng ma này ít có khả năng săn hơn.
+Journal2_TheTwins	Các bóng ma này được báo cáo là bắt chước hành động của nhau. Chúng luân phiên tấn công để làm rối con mồi. \n \n Điểm mạnh: Một trong hai có thể bị chọc giận và bắt đầu tấn công con mồi. \n \n Điểm yếu: Hai bóng ma thường tương tác với môi trường cùng lúc.
+Journal2_Raiju	Raiju là một loại quỷ sống nhờ dòng điện. Dù thường bình tĩnh, chúng có thể bồn chồn khi bị quá tải năng lượng. \n \n Điểm mạnh: Raiju có thể hút điện từ các thiết bị điện gần đó, khiến nó di chuyển nhanh hơn.\n \n Điểm yếu: Raiju liên tục làm nhiễu các thiết bị điện tử khi tấn công, khiến việc theo dõi dễ hơn.
+Journal2_Obake	Obake là những kẻ biến hình đáng sợ, có thể mang nhiều hình dạng. Chúng từng được thấy hóa thành hình người để thu hút con mồi. \n \n Điểm mạnh: Khi tương tác với môi trường, Obake hiếm khi để lại dấu vết.\n \n Điểm yếu: Đôi khi bóng ma này biến hình và để lại bằng chứng độc đáo.
+Journal2_TheMimic	Mimic là loại bóng ma khó nắm bắt, bí ẩn, bắt chước những đặc điểm và hành vi của người khác, kể cả các loại bóng ma khác.\n \n Điểm mạnh: Chúng tôi chưa chắc bóng ma này có khả năng gì. Hãy cẩn thận. \n \n Điểm yếu: Một số báo cáo ghi nhận việc thấy quả cầu ma gần Mimic.
+Journal2_Moroi	Moroi trỗi dậy từ mộ để hút năng lượng của người sống. Chúng được biết là đặt lời nguyền lên nạn nhân, chỉ có thể chữa bằng thuốc giải hoặc đi thật xa.\n \n Điểm mạnh: Nạn nhân càng yếu, Moroi càng mạnh.\n \n Điểm yếu: Moroi bị chứng quá nhạy khứu giác, làm chúng yếu đi trong thời gian dài hơn.
+Journal2_Deogen	Đôi khi được bao quanh bởi màn sương vô tận, Deogen đã trốn tránh những thợ săn ma trong nhiều năm. \n \n Những bóng ma này được báo cáo là có thể tìm ra con mồi được giấu kỹ nhất, rồi rình rập cho đến khi kiệt sức. \n \n Điểm mạnh: Deogen liên tục cảm nhận người sống. Bạn có thể chạy nhưng không thể trốn.\n \n Điểm yếu: Deogen cần rất nhiều năng lượng để hình thành và sẽ di chuyển rất chậm khi tiếp cận con mồi.
+Journal2_Thaye	Thaye được biết là già đi nhanh chóng theo thời gian, ngay cả khi đã chết. Theo những gì chúng tôi học được, chúng dường như suy yếu nhanh hơn khi ở gần người sống. \n \n Điểm mạnh: Khi bước vào địa điểm, Thaye sẽ trở nên linh hoạt, phòng thủ và nhanh nhẹn.\n \n Điểm yếu: Thaye sẽ yếu dần theo thời gian, khiến chúng yếu hơn, chậm hơn và bớt hung hăng.
+Journal2_Journal	Nhật ký
+Journal2_Pause	Menu tạm dừng
+Journal2_BlockedPlayers	Người chơi bị chặn
+Report_RecentPlayers	Người chơi gần đây
+Report_AdditionalComments	Nhận xét thêm
+Report_Submit	Gửi
+Report_Report	Báo cáo
+Report_SubTitle	Hãy cho chúng tôi biết chính xác nhất có thể những gì đã xảy ra với người chơi này. \n \n Bạn có thể chọn tối đa ba danh mục.
+Report_Hacking	Hack / Gian lận
+Report_HateSpeech	Ngôn từ thù ghét
+Report_Griefing	Phá game
+Report_VerbalAbuse	Lăng mạ bằng lời nói
+Report_OffensiveName	Tên gây phản cảm / không phù hợp
+Report_HackingDesc	Khai thác lỗi, công cụ bên thứ ba, v.v.
+Report_HateSpeechDesc	Phân biệt chủng tộc, phân biệt giới tính, kỳ thị đồng tính, v.v.
+Report_GriefingDesc	Giữ game làm con tin, giấu vật phẩm, AFK
+Report_VerbalAbuseDesc	Quấy rối, ngôn từ xúc phạm
+Report_AccountBanned	Tài khoản của bạn đã bị cấm vì
+Report_BanTime	Thời gian cấm còn lại:
+Report_Repeated	Vi phạm lặp lại sẽ dẫn đến cấm vĩnh viễn
+Report_PermanentBan	Tài khoản của bạn đã bị cấm vĩnh viễn vì
+Report_Singleplayer	Bạn vẫn có thể tiếp tục chơi chế độ một người
+Report_Days	ngày và
+Report_Hours	giờ
+Report_Submitted	Đã gửi báo cáo
+Report_Max_Desc	Tối đa 500 ký tự
+Weather_LightRain	Mưa nhỏ
+Weather_HeavyRain	Mưa lớn
+Weather_Snow	Tuyết
+Weather_Fog	Sương mù
+Weather_Windy	Có gió
+Weather_Clear	Trời quang
+Weather_Sunrise	Bình minh
+Weather_BloodMoon	Trăng máu
+Custom_Player	Người chơi
+Custom_Ghost	Bóng ma
+Custom_StartingSanity	Tinh thần khởi đầu
+Custom_SanityPill	Mức hồi phục từ Viên an thần (%)
+Custom_DrainSpeed	Tốc độ mất tinh thần (%)
+Custom_Sprinting	Chạy nhanh
+Custom_SprintDuration	Thời lượng chạy nhanh (s)
+Custom_SprintRecharge	Thời gian hồi chạy nhanh (s)
+Custom_PlayerSpeed	Tốc độ người chơi (%)
+Custom_Flashlights	Đèn pin
+Custom_LoseItems	Mất vật phẩm và vật tiêu hao
+Custom_GhostSpeed	Tốc độ bóng ma (%)
+Custom_EvidenceGiven	Bằng chứng được cung cấp
+Custom_Roaming	Tần suất đi lang thang
+Custom_FaveRoom	Đổi phòng yêu thích
+Custom_Interaction	Mức hoạt động
+Custom_Event	Tần suất sự kiện
+Custom_Grace	Thời gian ân hạn (s)
+Custom_HuntDuration	Thời lượng săn (s)
+Custom_KillsExtend	Mỗi lần giết kéo dài đợt săn (s)
+Custom_Fingerprints	Tỷ lệ để lại dấu vân tay (%)
+Custom_Fingerprints2	Thời lượng dấu vân tay (s)
+Custom_FriendlyGhost	Bóng ma thân thiện
+Custom_SetupTime	Thời gian chuẩn bị (s)
+Custom_Weather	Thời tiết
+Custom_Doors	Cửa mở sẵn khi bắt đầu
+Custom_Hiding	Số lượng chỗ ẩn nấp
+Custom_SanityMonitor	Màn hình tinh thần
+Custom_ActivityMonitor	Màn hình hoạt động
+Custom_FuseBoxStart	Hộp cầu chì khi bắt đầu hợp đồng
+Custom_FuseBoxVisibility	Hiển thị hộp cầu chì trên bản đồ
+Custom_CursedQuantity	Số lượng Vật ám bị nguyền
+Custom_Default	Mặc định
+Custom_Preset	Cài sẵn
+Custom_Infinite	Vô hạn
+Custom_Broken	Hỏng
+Custom_CursedPossesionSingle	Vật ám bị nguyền
+CustomTooltip_RewardReduced	Hệ số thưởng của cài đặt này bị giảm bởi:
+CustomTooltip_RewardClamped	Hệ số thưởng đang bị giới hạn bởi:
+CustomTooltip_TwoEvidence	Các hệ số thưởng bổ sung trên x5 chỉ cộng thêm 50% giá trị của chúng
+CustomTooltip_ThreeEvidence	Các hệ số thưởng bổ sung trên x4 chỉ cộng thêm 50% giá trị của chúng
+Postgame_Payment	Thanh toán hợp đồng
+Postgame_Summary	Tóm tắt trò chơi
+Postgame_Statistics	Thống kê chi tiết
+Postgame_RewardMultiplier	Phần thưởng
+Postgame_GhostFailed	Sai loại bóng ma
+Postgame_YouDied	Bạn đã chết
+Postgame_Unlocks	Mở khóa phần thưởng:
+Stats_Distance	Quãng đường đã đi
+Stats_Sanitygained	Tổng tinh thần đã hồi
+Stats_SanityLost	Tổng tinh thần đã mất
+Stats_PhrasesRecognised	Số cụm từ được nhận diện
+Stats_TimeSeen	Thời gian bị bóng ma nhìn thấy
+Stats_GhostRoom	Thời gian trong phòng bóng ma
+Stats_Interactions	Tương tác
+Stats_ObjectsMoved	Số vật đã di chuyển
+Stats_ObjectsUsed	Số vật đã dùng
+Stats_Doors	Số cửa đã di chuyển
+Stats_Lights	Số lần bật tắt đèn
+Stats_Fusebox	Số lần bật tắt hộp cầu chì
+Stats_GhostRoomChanges	Số lần đổi phòng yêu thích
+Stats_GhostAbilityUse	Số lần dùng khả năng
+Stats_Events	Sự kiện
+Stats_Hunts	Đợt săn
+Stats_HuntingTime	Tổng thời lượng đợt săn
+Stats_TimeInFav	Thời gian trong phòng yêu thích
+Stats_TimeOutFav	Thời gian ngoài phòng yêu thích
+Stats_BoneLocation	Vị trí xương
+Stats_Deaths	Số lần chết
+Stats_Bones	Số xương đã thu thập
+Stats_TruckTime	Thời gian trong xe tải
+Stats_Photos	Số ảnh đã chụp
+Stats_Revives	Số lần được hồi sinh
+Stats_MoneyGained	Tiền kiếm được
+Stats_MoneySpent	Tiền đã chi
+Stats_ItemsBought	Vật phẩm đã mua
+Stats_ItemsLost	Vật phẩm đã mất
+Stats_GhostsIdentified	Bóng ma đã nhận diện đúng
+Stats_GhostsMisidentified	Bóng ma đã nhận diện sai
+Stats_ObjectivesComplete	Mục tiêu đã hoàn thành
+Stats_CursedUses	Số lần dùng Vật ám bị nguyền
+Stats_CursedHunts	Số đợt săn bị nguyền đã kích hoạt
+Stats_DeathsTo	Chết nhiều nhất vì
+Stats_MostPlayedLoc	Địa điểm chơi nhiều nhất
+Stats_MostGhost	Bóng ma phổ biến nhất
+Stats_GhostsRepelled	Số bóng ma đã đẩy lùi
+Credits_Team	Đội ngũ Kinetic Games
+Credits_SpecialThanks	Cảm ơn đặc biệt
+Credits_OtherThanks	Các đối tác chính thức của Phasmophobia.\n \n Quản trị viên, người điều hành, tình nguyện viên cộng đồng, người dịch và đội QA của Discord Phasmophobia. \n \n Không có các bạn, điều này sẽ không thể thực hiện được. Cảm ơn rất nhiều.
+ExtraSpecialCharactersForFont	! ? < > + / - # : ; = |
+Custom_SanityPillDesc	Lượng tinh thần được hồi phục cho mỗi 'Viên an thần'
+Custom_StartingSanityDesc	Tinh thần khởi đầu của mỗi thành viên
+Custom_SanityDrainDesc	Tốc độ tinh thần giảm khi đứng trong bóng tối
+Custom_SprintingDesc	Khả năng chạy nhanh
+Custom_SprintRechargeDesc	Phải đợi bao lâu sau khi chạy nhanh mới chạy lại được
+Custom_SprintDurationDesc	Bạn có thể chạy nhanh trong bao lâu
+Custom_FlashlightsDesc	Tắt tùy chọn này sẽ khiến đèn pin không hoạt động
+Custom_LoseItemsDesc	Tắt tùy chọn này sẽ khiến phần thưởng bằng không
+Custom_PlayerSpeedDesc	Người chơi di chuyển nhanh đến mức nào
+Custom_EvidenceDesc	Bạn có thể thu thập bao nhiêu loại bằng chứng
+Custom_FaveRoomDesc	Khả năng bóng ma đổi phòng yêu thích
+Custom_InteractionDesc	Khả năng bóng ma tương tác với vật thể
+Custom_EventDesc	Khả năng bóng ma kích hoạt một sự kiện
+Custom_HuntDurationDesc	Thời lượng bóng ma sẽ săn
+Custom_GraceDesc	Thời gian trước khi bóng ma có thể giết bạn khi bắt đầu một đợt săn
+Custom_FingerprintsDesc	Khả năng bóng ma để lại dấu vân tay khi tương tác
+Custom_FingerprintsDurationDesc	Thời lượng dấu vân tay trước khi biến mất
+Custom_FriendlyGhostDesc	Bóng ma sẽ không bao giờ săn. Bật tùy chọn này sẽ khiến phần thưởng bằng không.
+Custom_KillsExtendDesc	Thời gian được cộng thêm vào đợt săn khi giết một người chơi
+Custom_RoamingDesc	Bóng ma đi lại trong môi trường thường xuyên đến mức nào
+Custom_GhostSpeedDesc	Bóng ma di chuyển nhanh đến mức nào
+Custom_SetupTimeDesc	Phải đợi bao lâu trước khi bóng ma có thể bắt đầu một đợt săn
+Custom_WeatherDesc	Đặt thời tiết tại địa điểm
+Custom_DoorsDesc	Có bao nhiêu cửa bị di chuyển ngẫu nhiên khi bắt đầu hợp đồng
+Custom_HidingDesc	Có bao nhiêu chỗ ẩn nấp
+Custom_SanityMonitorDesc	Màn hình tinh thần có hoạt động không
+Custom_ActivityMonitorDesc	Màn hình hoạt động có hoạt động không
+Custom_FuseBoxVisibilityDesc	Biểu tượng hộp cầu chì có hiển thị trên bản đồ không
+Custom_FuseBoxDesc	Trạng thái ban đầu của hộp cầu chì
+Custom_CursedQuantityDesc	Số lượng Vật ám bị nguyền có sẵn
+Investigation_Interaction1	Nó ném cái này vào tôi!
+Investigation_Interaction2	Nó đã di chuyển cái này!
+Investigation_Interaction3	Bóng ma đã chạm vào cái này!
+Investigation_Dead1	Nó đã giết đồng đội tôi, chúng ta nên rời đi.
+Investigation_Dead2	Nó đã giết thêm người trong đội! Chúng ta PHẢI đi!
+Investigation_Dead3	Giờ chỉ còn mình tôi...xin lỗi.
+Investigation_Footstep	Dấu chân UV thật của bóng ma!
+Investigation_Fingerprint	Bóng ma đã để lại bằng chứng UV!
+Investigation_Ghost	Cuối cùng, bằng chứng về bóng ma!
+Investigation_Ouija	Bảng Ouija này cho phép chúng ta nói chuyện với bóng ma.
+Investigation_Tarot	Một vài lá bài chúng tôi tìm thấy, chúng làm những việc điên rồ.
+Investigation_Mirror	Chiếc gương này khiến tôi thấy...kỳ lạ.
+Investigation_Voodoo	Chúng tôi tìm thấy con búp bê này, nó làm bóng ma tức giận.
+Investigation_Circle	Vòng triệu hồi này trông nguy hiểm.
+Investigation_Music	Một chiếc hộp nhạc, bài hát hay nhưng rùng rợn.
+Investigation_MonkeyPaw	Điều ước của tôi đã thành hiện thực, nhưng với cái giá nào?
+Investigation_Writing	Nó đã viết gì đó vào sổ của chúng ta.
+Investigation_Water	Nó làm nước trong bồn rửa bị bẩn, ghê quá.
+Investigation_Bone	Chúng tôi tìm thấy một số hài cốt...
+Investigation_Crucifix1	Thánh giá này đã chặn một đòn tấn công.
+Investigation_Crucifix2	Nó đang thực sự nổi giận rồi.
+Investigation_CrucifixInteraction1	Nó đã đốt cháy thánh giá!
+Investigation_CrucifixInteraction2	Cháy rồi!
+Investigation_CrucifixInteraction3	Nó đang cháy!
+Investigation_DOTS	Bằng chứng về một hình thể vật lý!
+Investigation_Salt	Bóng ma đã bước lên muối!
+Investigation_MidWrite	Nó bắt đầu viết...
+Investigation_OuijaResponse	Nó đang trả lời!
+Investigation_RockingChair	Chiếc ghế đang đung đưa...
+Investigation_General	Trước đây không như thế này...
+Investigation_Window	Nó đã gõ vào cái này!
+Investigation_Light	Đèn tự bật lên.
+Investigation_Sound	Cái này đã phát ra tiếng động!
+Investigation_EMFReading	Chỉ số EMF dương tính
+Evidence_MoonTotem	Vật tổ mặt trăng
+Investigation_MoonTotem	Chúng tôi đã phá hủy nó...
+Weekly_PerfectGame	Nhận Thưởng điều tra hoàn hảo
+Weekly_3StarPhotos	Chụp ảnh 3 sao
+Weekly_EarnMoney	Kiếm tiền từ hợp đồng
+Weekly_CompleteObjectivesOnX	Hoàn thành mục tiêu trong
+Weekly_CompleteGhostTypeOnX	Tìm đúng loại bóng ma trong
+Weekly_CompleteChallengeMode	Hoàn thành Chế độ thử thách trong
+Weekly_CollectBones	Thu thập xương
+Weekly_GhostType	Tìm đúng loại bóng ma
+Weekly_PerfectHard	Nhận Thưởng điều tra hoàn hảo ở độ khó Ác mộng trở lên
+Weekly_GhostPhotos	Chụp ảnh bóng ma 3 sao
+Weekly_Survive	Sống sót qua các đợt săn
+Weekly_FootstepPhoto	Chụp ảnh dấu chân 3 sao
+Weekly_StopHunts	Ngăn đợt săn bằng thánh giá
+Weekly_ParanormalSounds	Nghe âm thanh siêu nhiên bằng Micro parabol

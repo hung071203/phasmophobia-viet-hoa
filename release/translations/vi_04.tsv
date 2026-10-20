@@ -1,0 +1,350 @@
+Weekly_EarnXP	Kiếm kinh nghiệm
+Weekly_CompleteDaily	Hoàn thành Nhiệm vụ hằng ngày
+Weekly_DetectMotion	Phát hiện bóng ma bằng Cảm biến chuyển động
+Weekly_DetectSounds	Phát hiện âm thanh bằng Cảm biến âm thanh
+Weekly_CursedPossession	Dùng Vật ám bị nguyền
+Wish_Anything	Tôi ước điều gì đó@Tôi ước một điều ngẫu nhiên
+Wish_GhostEvent	Tôi muốn thấy bóng ma@Tôi ước mình có thể thấy một bóng ma
+Wish_Interaction	Tôi muốn có hoạt động@Tôi ước bóng ma sẽ làm gì đó
+Wish_Sanity	Tôi muốn có tinh thần@Tôi ước mình tỉnh táo
+Wish_Trap	Tôi ước bóng ma bị giam@Tôi muốn bẫy bóng ma
+Wish_Revive	Tôi muốn có sự sống@Tôi muốn hồi sinh bạn tôi@Tôi ước bạn tôi còn sống
+Wish_Safety	Tôi muốn được an toàn@ Tôi ước có sự an toàn
+Wish_Leave	Tôi muốn rời đi@Tôi muốn trốn thoát
+Wish_Knowledge	Tôi muốn có kiến thức
+Wish_Rain	Tôi muốn trời mưa@Tôi ước trời đang mưa
+Wish_Clear	Tôi muốn bầu trời quang đãng@Tôi ước bầu trời trong xanh
+Wish_Fog	Tôi muốn có sương mù@Tôi ước trời đang có sương
+Wish_Sun	Tôi muốn có bình minh@Tôi ước trời nắng
+Wish_Snow	Tôi muốn có tuyết@Tôi ước trời đang có tuyết
+Wish_More	Tôi muốn có thêm điều ước@Tôi ước có điều ước không giới hạn
+Challenge_1_Title	Tắt hết đèn!\n \n Chuẩn bị nến đi, tất cả đèn đã tắt!
+Challenge_2_Title	Quỷ tốc độ\n \n Chắc có gì đó trong không khí, ai cũng phát điên lên rồi!
+Challenge_3_Title	Chỉ dành cho thám tử\n \n Hãy thử tài năng thám tử của bạn, bóng ma này không hé lộ gì cả!
+Challenge_4_Title	Trốn tìm: Người tìm\n \n Có một bóng ma rất im lặng đang trốn ở đâu đó, bạn có tìm được không?
+Challenge_5_Title	Trốn tìm: Trốn!\n \n Bóng ma này muốn chơi một trò chơi, tốt nhất bạn nên trốn nhanh!
+Challenge_6_Title	Tê cóng\n \n Trời lạnh đến mức làm mọi người chậm lại, kể cả bóng ma!
+Challenge_7_Title	Làm theo lệnh ta\n \n Bạn sẽ phải ép bóng ma này đưa bằng chứng, may mắn là chúng tôi đã tìm thêm vài vật phẩm để hỗ trợ bạn.
+Challenge_8_Title	Rùa và Thỏ: Thỏ\n \n Hãy dốc hết sức, bóng ma này đang cảm thấy đặc biệt yếu ớt.
+Challenge_9_Title	Rùa và Thỏ: Rùa\n \n Sau tuần trước, bạn cảm thấy hơi mệt mỏi, và tệ hơn nữa là bóng ma đã hồi phục!
+Challenge_10_Title	Phải nhanh lên!\n \n Không trốn, không tinh thần, mau lên!
+Challenge_11_Title	Sinh tồn tinh thần\n \n Tinh thần là tài nguyên khan hiếm, không có viên thuốc hay đèn nào. Hãy cẩn thận khi tìm bóng ma Ác mộng này.
+Challenge_12_Title	Chạy đua thời gian!\n \n Có thể bạn nên bật đồng hồ bấm giờ, bạn có thể xác định loại bóng ma này nhanh đến mức nào?
+Challenge_13_Title	Kẻ mạnh sống sót\n \n Bạn không có viên thuốc, không có tinh thần và không có bằng chứng nào để làm việc. Đây sẽ là một ván khó khăn!
+Challenge_14_Title	Nguyên thủy\n \n Tôi e rằng toàn bộ thiết bị điện tử đã bị chập mạch, bạn sẽ phải xoay xở mà không có chúng.
+Challenge_15_Title	Dễ tổn thương\n \n Bạn sẽ bước vào ván này mà không có phòng thủ nào, hãy cẩn thận.
+Challenge_16_Title	Giao hàng thiếu\n \n Tuần này chúng tôi không nhận đủ thiết bị giao hàng, nên bạn sẽ không có mọi thứ có thể cần!
+Challenge_17_Title	Chỉ âm thanh\n \n Chúng tôi đã xoay xở có thêm vài thiết bị âm thanh. Lần này bạn sẽ phải dùng đôi tai của mình.
+Challenge_18_Title	Ưa công nghệ\n \n Chúng tôi đã loại bỏ hết những vật phẩm cổ đại đó, hợp đồng này hoàn toàn xoay quanh công nghệ!
+Challenge_19_Title	Không có bằng chứng\n \n Những bóng ma này thật sự không muốn giúp bạn, nhưng chúng tôi tin bạn làm được.
+Challenge_20_Title	Ngày tận thế đến gần\n \n Thử thách khó nhất có thể, nhưng với tốc độ điều tra viên bình thường. Chúc may mắn.
+Challenge_21_Title	Chậm mà chắc\n \n Bóng ma này có thể chậm, nhưng nó đang giận dữ. Hãy luôn cảnh giác!
+Challenge_22_Title	Săn ảnh siêu nhiên\n \n Bạn có máy ảnh, đèn và âm thanh. Hãy tìm loại bóng ma đó!
+Challenge_23_Title	Trốn tìm: Cực đoan\n \n Bóng ma này muốn chơi một trò chơi, tốt nhất bạn nên trốn.
+Challenge_24_Title	Phát sáng trong bóng tối\n \n Một số thiết bị của chúng tôi đã ngừng hoạt động, hy vọng điều này đủ để bạn nhìn thấy.
+Challenge_25_Title	Deja Vu\n \n Ván này có cảm giác khá hoài niệm, bạn có nghĩ vậy không?
+Challenge_26_Title	Chạm là bị đuổi! Bạn là người bị đuổi!\n \n Bóng ma này sẽ đuổi theo bạn ngay lập tức, tốt nhất bạn nên bắt đầu chạy!
+Challenge_Equipment	Một bộ trang bị riêng cho thử thách được cung cấp miễn phí, chúc may mắn!
+EquipmentDesc_DOTSProjector1	Nhấn DÙNG để bật, rồi quét quanh bất kỳ hoạt động siêu nhiên nào bạn tìm thấy để cố làm lộ bằng chứng về hình thể của bóng ma.
+EquipmentLore_DOTSProjector1	Một chiếc bút laser cầm tay phát ra một chùm hình nón nhỏ bằng tia hồng ngoại.
+EquipmentDesc_DOTSProjector2	ĐẶT thiết bị này xuống bất kỳ nơi nào bạn nghĩ bóng ma thường đi qua, rồi theo dõi xem có gì đi qua tia hồng ngoại không!
+EquipmentLore_DOTSProjector2	Máy chiếu ánh sáng có thể đặt này phát ra một quả cầu sáng, giúp tìm bằng chứng DOTS dễ hơn nhiều.
+EquipmentDesc_DOTSProjector3	Được thiết kế để gắn lên tường, khi ĐẶT xuống nó sẽ bật và quét một khu vực rộng. Đứng gần và tìm bằng chứng DOTS!
+EquipmentLore_DOTSProjector3	Một máy chiếu công nghệ cao quét môi trường theo cung rộng, rất tốt cho các phòng lớn!
+Halloween_Summary	Hoàn thành thử thách Halloween của năm nay để nhận Cúp Halloween và Thẻ ID độc quyền!
+AchMainPlatinum	Người hoàn hảo siêu nhiên
+NO_KEY	Đã có tất cả cúp
+AchMainPlatinum_Desc	Có được tất cả cúp
+AchReachPrestige1	I
+NO_KEY	Đã đạt Thăng hạng I
+AchReachPrestige1_Desc	Đạt Thăng hạng I
+AchReachPrestige2	II
+NO_KEY	Đã đạt Thăng hạng II
+AchReachPrestige2_Desc	Đạt Thăng hạng II
+AchReachPrestige3	III
+NO_KEY	Đã đạt Thăng hạng III
+AchReachPrestige3_Desc	Đạt Thăng hạng III
+AchIdentifyBanshee	Đã phát hiện Banshee
+NO_KEY	Nhận diện thành công Banshee đầu tiên và sống sót
+AchIdentifyBanshee_Desc	Nhận diện thành công Banshee đầu tiên và sống sót
+AchIdentifyDemon	Đã phát hiện Quỷ
+NO_KEY	Nhận diện thành công Quỷ đầu tiên và sống sót
+AchIdentifyDemon_Desc	Nhận diện thành công Quỷ đầu tiên và sống sót
+AchIdentifyDeogen	Đã phát hiện Deogen
+NO_KEY	Nhận diện thành công Deogen đầu tiên và sống sót
+AchIdentifyDeogen_Desc	Nhận diện thành công Deogen đầu tiên và sống sót
+AchIdentifyGoryo	Đã phát hiện Goryo
+NO_KEY	Nhận diện thành công Goryo đầu tiên và sống sót
+AchIdentifyGoryo_Desc	Nhận diện thành công Goryo đầu tiên và sống sót
+AchIdentifyHantu	Đã phát hiện Hantu
+NO_KEY	Nhận diện thành công Hantu đầu tiên và sống sót
+AchIdentifyHantu_Desc	Nhận diện thành công Hantu đầu tiên và sống sót
+AchIdentifyJinn	Đã phát hiện Jinn
+NO_KEY	Nhận diện thành công Jinn đầu tiên và sống sót
+AchIdentifyJinn_Desc	Nhận diện thành công Jinn đầu tiên và sống sót
+AchIdentifyMare	Đã phát hiện Mare
+NO_KEY	Nhận diện thành công Mare đầu tiên và sống sót
+AchIdentifyMare_Desc	Nhận diện thành công Mare đầu tiên và sống sót
+AchIdentifyMoroi	Đã phát hiện Moroi
+NO_KEY	Nhận diện thành công Moroi đầu tiên và sống sót
+AchIdentifyMoroi_Desc	Nhận diện thành công Moroi đầu tiên và sống sót
+AchIdentifyMyling	Đã phát hiện Myling
+NO_KEY	Nhận diện thành công Myling đầu tiên và sống sót
+AchIdentifyMyling_Desc	Nhận diện thành công Myling đầu tiên và sống sót
+AchIdentifyObake	Đã phát hiện Obake
+NO_KEY	Nhận diện thành công Obake đầu tiên và sống sót
+AchIdentifyObake_Desc	Nhận diện thành công Obake đầu tiên và sống sót
+AchIdentifyOni	Đã phát hiện Oni
+NO_KEY	Nhận diện thành công Oni đầu tiên và sống sót
+AchIdentifyOni_Desc	Nhận diện thành công Oni đầu tiên và sống sót
+AchIdentifyOnryo	Đã phát hiện Onryo
+NO_KEY	Nhận diện thành công Onryo đầu tiên và sống sót
+AchIdentifyOnryo_Desc	Nhận diện thành công Onryo đầu tiên và sống sót
+AchIdentifyPhantom	Đã phát hiện Phantom
+NO_KEY	Nhận diện thành công Phantom đầu tiên và sống sót
+AchIdentifyPhantom_Desc	Nhận diện thành công Phantom đầu tiên và sống sót
+AchIdentifyPoltergeist	Đã phát hiện Poltergeist
+NO_KEY	Nhận diện thành công Poltergeist đầu tiên và sống sót
+AchIdentifyPoltergeist_Desc	Nhận diện thành công Poltergeist đầu tiên và sống sót
+AchIdentifyRaiju	Đã phát hiện Raiju
+NO_KEY	Nhận diện thành công Raiju đầu tiên và sống sót
+AchIdentifyRaiju_Desc	Nhận diện thành công Raiju đầu tiên và sống sót
+AchIdentifyRevenant	Đã phát hiện Revenant
+NO_KEY	Nhận diện thành công Revenant đầu tiên và sống sót
+AchIdentifyRevenant_Desc	Nhận diện thành công Revenant đầu tiên và sống sót
+AchIdentifyShade	Đã phát hiện Shade
+NO_KEY	Nhận diện thành công Shade đầu tiên và sống sót
+AchIdentifyShade_Desc	Nhận diện thành công Shade đầu tiên và sống sót
+AchIdentifySpirit	Đã phát hiện Linh hồn
+NO_KEY	Nhận diện thành công Linh hồn đầu tiên và sống sót
+AchIdentifySpirit_Desc	Nhận diện thành công Linh hồn đầu tiên và sống sót
+AchIdentifyThaye	Đã phát hiện Thaye
+NO_KEY	Nhận diện thành công Thaye đầu tiên và sống sót
+AchIdentifyThaye_Desc	Nhận diện thành công Thaye đầu tiên và sống sót
+AchIdentifyTheMimic	Đã phát hiện Kẻ bắt chước
+NO_KEY	Nhận diện thành công Kẻ bắt chước
+AchIdentifyTheMimic_Desc	Nhận diện thành công Kẻ bắt chước lần đầu tiên
+AchIdentifyTheTwins	Đã phát hiện Cặp song sinh
+NO_KEY	Nhận diện thành công Cặp song sinh
+AchIdentifyTheTwins_Desc	Nhận diện thành công Cặp song sinh lần đầu tiên
+AchIdentifyWraith	Đã phát hiện Quỷ hồn
+NO_KEY	Nhận diện thành công Quỷ hồn đầu tiên và sống sót
+AchIdentifyWraith_Desc	Nhận diện thành công Quỷ hồn đầu tiên và sống sót
+AchIdentifyYokai	Đã phát hiện Yokai
+NO_KEY	Nhận diện thành công Yokai đầu tiên và sống sót
+AchIdentifyYokai_Desc	Nhận diện thành công Yokai đầu tiên và sống sót
+AchIdentifyYurei	Đã phát hiện Yurei
+NO_KEY	Nhận diện thành công Yurei đầu tiên và sống sót
+AchIdentifyYurei_Desc	Nhận diện thành công Yurei đầu tiên và sống sót
+AchCompleteYourFirstContract	Kinh nghiệm làm việc
+NO_KEY	Hoàn thành hợp đồng đầu tiên
+AchCompleteYourFirstContract_Desc	Hoàn thành hợp đồng đầu tiên
+AchComplete10Contracts	Tân binh
+NO_KEY	Hoàn thành 10 hợp đồng
+AchComplete10Contracts_Desc	Hoàn thành 10 hợp đồng
+AchComplete50Contracts	Chuyên nghiệp
+NO_KEY	Hoàn thành 50 hợp đồng
+AchComplete50Contracts_Desc	Hoàn thành 50 hợp đồng
+AchComplete100Contracts	Ông chủ
+NO_KEY	Hoàn thành 100 hợp đồng
+AchComplete100Contracts_Desc	Hoàn thành 100 hợp đồng
+AchSpendOneDollar	Tiền lẻ
+NO_KEY	Đã chi $1
+AchSpendOneDollar_Desc	Chi $1
+AchSpendTenThousandDollars	Đống tiền
+NO_KEY	Đã chi $10.000
+AchSpendTenThousandDollars_Desc	Chi $10.000
+AchSpendFiftyThousandDollars	Con bò sữa
+NO_KEY	Đã chi $50.000
+AchSpendFiftyThousandDollars_Desc	Chi $50.000
+AchSpendOneHundredThousand	Phá két
+NO_KEY	Đã chi $100.000
+AchSpendOneHundredThousand_Desc	Chi $100.000
+AchSpendCompleteTraining	Không cần bánh phụ nữa
+NO_KEY	Đã hoàn thành huấn luyện
+AchSpendCompleteTraining_Desc	Hoàn thành huấn luyện
+AchCompleteFiftyOpObjectives	Đi thêm dặm
+NO_KEY	Đã hoàn thành 50 mục tiêu tùy chọn
+AchCompleteFiftyOpObjectives_Desc	Hoàn thành 50 mục tiêu tùy chọn
+AchWitnessPoltergeistAbility	Chúng ở đây rồi
+NO_KEY	Đã chứng kiến khả năng của Poltergeist
+AchWitnessPoltergeistAbility_Desc	Chứng kiến khả năng của Poltergeist
+AchKilledByABansheeInMP	Mồi nhử
+NO_KEY	Bị Banshee giết trong chế độ nhiều người chơi
+AchKilledByABansheeInMP_Desc	Bị Banshee giết trong chế độ nhiều người chơi
+AchEscapeARevenant	Nghệ sĩ thoát hiểm
+NO_KEY	Đã thoát khỏi Revenant
+AchEscapeARevenant_Desc	Thoát khỏi Revenant
+AchDoomSlayed	Diệt Doom
+NO_KEY	Bị khả năng của Quỷ giết trong phút đầu tiên
+AchDoomSlayed_Desc	Bị khả năng của Quỷ giết trong phút đầu tiên
+AchBronzeHunter	Thợ săn đồng
+NO_KEY	Có được Cúp Ngày tận thế Đồng
+AchBronzeHunter_Desc	Có được Cúp Ngày tận thế Đồng
+AchSilverHunter	Thợ săn bạc
+NO_KEY	Có được Cúp Ngày tận thế Bạc
+AchSliverHunter_Desc	Có được Cúp Ngày tận thế Bạc
+AchGoldHunter	Thợ săn vàng
+NO_KEY	Có được Cúp Ngày tận thế Vàng
+AchGoldHunter_Desc	Có được Cúp Ngày tận thế Vàng
+AchUnlockTierOneEquipment	Thiết yếu
+NO_KEY	Đã mở khóa tất cả trang bị cấp một
+AchUnlockTierOneEquipment_Desc	Mở khóa tất cả trang bị cấp một
+AchUnlockTierTwoEquipment	Công cụ nghề
+NO_KEY	Đã mở khóa tất cả trang bị cấp hai
+AchUnlockTierTwoEquipment_Desc	Mở khóa tất cả trang bị cấp hai
+AchUnlockTierThreeEquipment	Trang bị đầy đủ
+NO_KEY	Đã mở khóa tất cả trang bị cấp ba
+AchUnlockTierThreeEquipment_Desc	Mở khóa tất cả trang bị cấp ba
+AchCompleteAPerfectGame	Thực hiện hoàn hảo
+NO_KEY	Đã hoàn thành một cuộc điều tra hoàn hảo
+AchCompleteAPerfectGame_Desc	Hoàn thành một cuộc điều tra hoàn hảo
+AchCreateACustomDifficulty	Đạo diễn
+NO_KEY	Đã tạo một độ khó tùy chỉnh
+AchCreateACustomDifficulty_Desc	Tạo một độ khó tùy chỉnh
+AchComplete30DailyTasks	Tận tâm
+NO_KEY	Đã hoàn thành 30 nhiệm vụ hằng ngày
+AchComplete30DailyTasks_Desc	Hoàn thành 30 nhiệm vụ hằng ngày
+AchComplete10WeeklyTasks	Tận tụy
+NO_KEY	Đã hoàn thành 10 nhiệm vụ hằng tuần
+AchComplete10WeeklyTasks_Desc	Hoàn thành 10 nhiệm vụ hằng tuần
+AchCompleteAWeeklyChallenge	Thử thách đang đến
+NO_KEY	Đã hoàn thành một chế độ thử thách hằng tuần
+AchCompleteAWeeklyChallenge_Desc	Hoàn thành một chế độ thử thách hằng tuần
+AchCompleteWeeklyChallenge5	Đón nhận thử thách
+NO_KEY	Đã hoàn thành chế độ thử thách hằng tuần 5 lần
+AchCompleteWeeklyChallenge5_Desc	Hoàn thành chế độ thử thách hằng tuần 5 lần
+AchCompleteWeeklyChallenge10	Nhận mọi thử thách
+NO_KEY	Đã hoàn thành chế độ thử thách hằng tuần 10 lần
+AchCompleteWeeklyChallenge10_Desc	Hoàn thành chế độ thử thách hằng tuần 10 lần
+Event_Board_Popup_Title	Bảng sự kiện
+Event_Board_Popup_Subtitle	Tìm thử thách, theo dõi tiến trình và nhận phần thưởng!
+Event_Board_Popup_Desc	Một bảng sự kiện mới đã được thêm vào nhà kho, bên trái bạn!\n \n Bảng sự kiện sẽ là nơi chứa mọi thử thách và sự kiện mà bạn có thể hoàn thành để nhận phần thưởng độc đáo!\n \n Thử thách được hiển thị dưới dạng tờ rơi, mỗi tờ hiển thị thông tin về yêu cầu, địa điểm và phần thưởng bạn sẽ nhận.
+Event_Board_Time_Remaining	Thời gian còn lại:
+Leaflet_Event	Sự kiện
+Leaflet_Progress	Tiến trình:
+Leaflet_Requirements	Yêu cầu:
+Leaflet_Locations	Địa điểm:
+Leaflet_Stage	Giai đoạn
+Leaflet_Rewards	Phần thưởng:
+Leaflet_ID_Ghosts	Nhận diện đúng bóng ma và sống sót
+Leaflet_ID Card	Thẻ ID
+Leaflet_BloodMoon_Title	Sự kiện trăng máu
+Leaflet_BloodMoon_Description	Trăng máu đang mọc, và nó đang tiếp sức cho các thực thể siêu nhiên. Hãy cẩn thận, chúng mạnh hơn bao giờ hết.
+Leaflet_BloodMoon_Req	Với tư cách cộng đồng:\n \n - Nhận diện đúng bóng ma\n - Hoàn thành mục tiêu tùy chọn\n - Chụp ảnh bất kỳ Vật tổ nào bạn tìm thấy\n \n Khi một giai đoạn hoàn thành, tương tác với Bàn thờ máu trong Nhà kho để nhận phần thưởng.
+Leaflet_BloodMoon_Rewards1	Thẻ ID Trăng máu
+Leaflet_UpgradedIDCard	Thẻ ID nâng cấp
+Leaflet_BloodMoon_Rewards3	Cúp Trăng máu\n Thời tiết trăng máu sau sự kiện
+Leaflet_Lighthouse_Title	Trở thành Người gác hải đăng
+Leaflet_Lighthouse_Desc	Những linh hồn chết đuối ám ngôi tháp vừa được sơ tán này. Bạn có thể cứu Point Hope không?
+Leaflet_Lighthouse_Rewards	Thẻ ID và huy hiệu Người gác hải đăng
+Leaflet_Apoc1_Title	THỬ THÁCH NGÀY TẬN THẾ
+Leaflet_Apoc1_Desc	Ngày tận thế đã bắt đầu, hãy cho thấy bạn giỏi đến mức nào!
+Leaflet_Apoc1_Req	Ở chế độ một người chơi, trong một hợp đồng, hoàn thành tất cả những điều sau với hệ số thưởng từ 6x trở lên và sống sót:\n - Nhận diện đúng bóng ma\n - Hoàn thành tất cả mục tiêu tùy chọn\n - Chụp ảnh bóng ma
+Leaflet_Apoc1_Rewards	Cúp Tín đồ ngày tận thế, thẻ ID và huy hiệu
+Leaflet_Apoc2_Title	THỬ THÁCH NGÀY TẬN THẾ
+Leaflet_Apoc2_Desc	Ngày tận thế tiếp diễn, bạn có thể làm chủ nó không?
+Leaflet_Apoc2_Req	Ở chế độ một người chơi, trong một hợp đồng, hoàn thành tất cả những điều sau với hệ số thưởng từ 10x trở lên và sống sót:\n - Nhận diện đúng bóng ma\n - Hoàn thành tất cả mục tiêu tùy chọn\n - Chụp ảnh bóng ma
+Leaflet_Apoc2_Rewards	Cúp Bậc thầy ngày tận thế, thẻ ID và huy hiệu
+Leaflet_Apoc3_Title	THỬ THÁCH NGÀY TẬN THẾ
+Leaflet_Apoc3_Desc	Thử thách khó nhất chúng tôi có thể đưa ra. Chúc may mắn, bạn sẽ cần đến nó.
+Leaflet_Apoc3_Req	Ở chế độ một người chơi, trong một hợp đồng, hoàn thành tất cả những điều sau với hệ số thưởng 15x và sống sót:\n - Nhận diện đúng bóng ma\n - Hoàn thành tất cả mục tiêu tùy chọn\n - Chụp ảnh bóng ma
+Leaflet_Apoc3_Rewards	Cúp Huyền thoại ngày tận thế, thẻ ID và huy hiệu
+Leaflet_Campsite_Title	Thử thách kiểm lâm
+Leaflet_Campsite_Desc	Các khu cắm trại có thể bị sơ tán mãi mãi, chúng tôi cần sự giúp đỡ của bạn!
+Leaflet_Campsite_Rewards	Thẻ ID và huy hiệu Kiểm lâm
+Leaflet_Asylum_Title	Sinh tồn Sunny Meadows
+Leaflet_Asylum_Desc	Bạn có chinh phục được mê cung hành lang và các phòng bỏ hoang không?
+Leaflet_Asylum_Rewards	Thẻ ID và huy hiệu Trại tâm thần
+Leaflet_Achievement _Title	Săn thành tựu
+Leaflet_Achievement _Desc	Chứng minh giá trị của bạn, khám phá mọi bí mật và chinh phục mọi thử thách.
+Leaflet_Achievement _Rewards	Thẻ ID và huy hiệu Săn thành tựu
+Leaflet_Holiday24_Title	Trò đùa mùa đông
+Leaflet_Holiday24_Desc	Bạn đã nghịch ngợm hay ngoan ngoãn? Krampus đang đến...
+Leaflet_Holiday24_Req	Với tư cách cộng đồng:\n\n- Nhận diện đúng bóng ma\n- Hoàn thành mục tiêu tùy chọn\n- Mở bất kỳ Hộp Krampus nào bạn tìm thấy\n\nĐộ khó càng cao, điểm sự kiện càng nhiều!\n\nKhi một giai đoạn hoàn thành, tương tác với cây trong Nhà kho để nhận phần thưởng.
+Leaflet_Holiday24_Rewards1	Thẻ ID Krampus
+Leaflet_Holiday24_Rewards3	Cúp Krampus
+Leaflet_Achievement_Title1	Thành tựu
+Leaflet_Achievement_Title2	Săn
+Leaflet_Achievement_Title3	Săn thành tựu
+Leaflet_Achievement_Desc	Chứng minh giá trị của bạn, khám phá mọi bí mật và chinh phục mọi thử thách.
+Leaflet_Achievement_Req	Khám phá và hoàn thành tất cả Thành tựu
+Leaflet_Easter_Title	Trũng bị nguyền
+Leaflet_Easter_Desc	Phá vỡ hoạt động của Linh hồn rừng, xua tan lời nguyền, cứu tất cả chúng ta...
+Leaflet_Easter_Req	Với tư cách cộng đồng:\n\n- Nhận diện đúng bóng ma\n- Hoàn thành mục tiêu tùy chọn\n- Tìm và làm lộ bất kỳ tay sai rừng nào\n\nCảnh báo, quấy rối Tay sai rừng sẽ thay đổi hành vi của Linh hồn rừng. Là phước lành hay lời nguyền?
+Leaflet_Easter_Locations	Linh hồn rừng sẽ chiếm các địa điểm khác nhau mỗi ngày!
+Leaflet_Easter_Rewards1	Thẻ ID và huy hiệu sự kiện
+Leaflet_UpgradedTrophy	Cúp sự kiện có thể nâng cấp
+Leaflet_PersonalReward	Mục tiêu cá nhân
+Leaflet_Easter_Rewards3	Thẻ ID sự kiện phủ kim
+Leaflet_Trophy_Upgrade	Nâng cấp cúp
+Leaflet_Title_Community	Mục tiêu cộng đồng
+Rewards_BloodMoonEvent	Điểm đội Trăng máu
+Rewards_HolidayEvent	Điểm đội sự kiện mùa lễ
+Rewards_EasterEvent	Điểm đội sự kiện Phục sinh
+PS5_Session_Name	Phòng Phasmophobia
+PS5_PlayerProgression_Title	Tiến trình
+PS5_PlayerProgression_Subtitle	Dữ liệu tiến trình người chơi
+PS5_PlayerSetttings_Title	Cài đặt
+PS5_PlayerSetttings_Subtitle	Dữ liệu cài đặt người chơi
+Xbox_NoSpaceForSave_Title	Không thể lưu.
+Xbox_NoSpaceForSave_Body	Để lưu tiến trình, hãy giải phóng dung lượng trên thiết bị lưu trữ.
+Xbox_NoSpaceForSave_Continue	OK.
+Xbox_FailedToOpenProfile	Không thể mở trang hồ sơ người chơi
+Training_Controls_Move_PSVR2	Di chuyển / Đi ngang
+Training_Controls_Turn_PSVR2	Xoay / Nhấn để ngồi xổm
+Training_Controls_Voice_PSVR2	Giọng nói
+Training_Controls_Grab_PSVR2	Nhặt / Thả
+Training_Controls_Use_PSVR2	Tương tác
+Leaderboard_Title	Bảng xếp hạng
+Leaderboard_Top	Top 10
+Leaderboard_Current	Hiện tại
+Leaderboard_Rank	Hạng
+Leaderboard_Name	Tên điều tra viên
+Leaderboard_Score	Điểm
+Leaderboard_Help	Điểm của mỗi người chơi bao gồm mọi điểm kiếm được khi chơi một mình và khi ở trong đội.\n\nVí dụ, nếu một đội 4 người chỉ hoàn thành hợp đồng cùng nhau, cả 4 sẽ có cùng số điểm trên bảng xếp hạng.
+Event_task	Đóng góp điểm sự kiện
+Leaflet_Easter_Title	Trũng bị nguyền
+Leaflet_Easter_Desc	Phá vỡ hoạt động của Linh hồn rừng, xua tan lời nguyền, cứu tất cả chúng ta...
+Leaflet_Easter_Req	Với tư cách cộng đồng:\n\n- Nhận diện đúng bóng ma\n- Hoàn thành mục tiêu tùy chọn\n- Tìm và làm lộ bất kỳ tay sai rừng nào\n\nCảnh báo, quấy rối Tay sai rừng sẽ thay đổi hành vi của Linh hồn rừng. Là phước lành hay lời nguyền?
+Leaflet_Easter_Locations	Linh hồn rừng sẽ chiếm các địa điểm khác nhau mỗi ngày!
+Leaflet_Easter_Rewards1	Thẻ ID và huy hiệu sự kiện
+Leaflet_UpgradedTrophy	Cúp sự kiện có thể nâng cấp
+Leaflet_PersonalReward	Mục tiêu cá nhân
+Leaflet_Easter_Rewards3	Thẻ ID sự kiện phủ kim
+Leaflet_Trophy_Upgrade	Nâng cấp cúp
+Leaflet_Title_Community	Mục tiêu cộng đồng
+ID_Easter25	Anh hùng của trũng
+PC_AutoAim	Tự động ngắm
+Menu_ResetSaveTitle	Xóa tệp lưu?
+Menu_ResetSaveConfirm	Xóa tệp lưu
+Menu_ResetSaveDeny	Hủy
+Evidence_BansheeWail	Tiếng hét siêu nhiên
+Evidence_SpiritBoxBreath	Hơi thở siêu nhiên
+Evidence_EMFSound	Chỉ số EMF 5
+Evidence_GhostEvent	Sự kiện bóng ma
+Evidence_Ghost_Hunt	Bóng ma đang săn
+Evidence_ParanormalSound	Âm thanh siêu nhiên
+Evidence_SpiritBox	Phản hồi từ Hộp linh hồn
+Evidence_TeddyBear	Đồ chơi bị ám
+Evidence_ParaLaugh	Tiếng cười siêu nhiên
+Evidence_ParaGroan	Tiếng rên siêu nhiên
+Evidence_ParaTalk	Tiếng nói siêu nhiên
+Evidence_ParaWhisper	Tiếng thì thầm siêu nhiên
+Investigation_BansheeWail	Đó không phải tiếng hét bình thường
+Investigation_SpiritBoxBreath	Sao nó thở như vậy?!
+Investigation_EMFSound	Chúng ta có chỉ số rồi!
+Investigation_GhostEvent	Tôi nghĩ đó chỉ là lời đe dọa
+Investigation_GhostHunt	Nó tấn công chúng ta rồi...
+Investigation_MusicBox	Có gì đó sai sai ở bản nhạc này...
+Investigation_SpiritBox	Nó nói qua các tần số radio
+Investigation_TeddyBear	Vừa rồi nó nói à?
+Investigation_ParaLaugh	Nó vui hay điên vậy?
+Investigation_ParaGroan	Tôi nghĩ nó đang đau
+Investigation_ParaTalk	Nó đang cố giao tiếp
+Investigation_ParaWhisper	Nó đang nói gì vậy?
+Server_Debriefing	Báo cáo sau nhiệm vụ
+Server_Hardware	Phần cứng
+Server_VrRequired	Cần VR
+Server_MicrophoneRequired	Cần micro
+Server_Playstyle	Phong cách chơi

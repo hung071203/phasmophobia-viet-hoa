@@ -1,9 +1,12 @@
 import os
 import shutil
 import sys
+import tempfile
 import threading
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
+
+from pipeline import build_vietnamese
 
 APP_TITLE = "Phasmophobia - Cài đặt Việt hóa"
 GUIDE_TEXT = (
@@ -27,18 +30,12 @@ def app_dir():
     return os.path.dirname(os.path.abspath(__file__))
 
 
-VIET_SOURCE = r"D:\My-Projects\phasmo-viet-tool\out\resources.assets"
-
-
-def viet_file():
-    # Vietnamese resources.assets built by repack.py. Kept outside release/ on purpose.
-    if os.path.isfile(VIET_SOURCE):
-        return VIET_SOURCE
-    path = filedialog.askopenfilename(
-        title="Chọn file resources.assets đã Việt hóa",
-        filetypes=[("Unity assets", "resources.assets"), ("Tất cả", "*.*")],
-    )
-    return path or None
+def translations_dir():
+    # release/ ships translations/ next to the exe; running from source uses the repo root.
+    for c in (os.path.join(app_dir(), "translations"), os.path.join(app_dir(), "..", "translations")):
+        if os.path.isdir(c):
+            return c
+    raise RuntimeError("Không tìm thấy thư mục translations.")
 
 
 SPEECH_SLOT = "Catalan"  # the speech model folder used by the replaced language slot
@@ -176,20 +173,25 @@ class App(tk.Tk):
         return data
 
     def install(self):
-        source = viet_file()
-        if not source or not os.path.isfile(source):
-            messagebox.showerror(APP_TITLE, f"Không tìm thấy file {TARGET_NAME} đã Việt hóa.")
-            return
-        if not messagebox.askyesno(APP_TITLE, "Cài đặt Việt hóa vào game?\nFile gốc sẽ được sao lưu trước."):
+        if not messagebox.askyesno(
+            APP_TITLE,
+            "Tạo bản việt hóa từ file gốc rồi cài vào game?\nFile gốc sẽ được sao lưu trước.\n"
+            "Cần khoảng 1.2 GB dung lượng trống tạm thời.",
+        ):
             return
 
         def work():
             data = self._data_dir_or_fail()
             target = os.path.join(data, TARGET_NAME)
             backup = os.path.join(data, BACKUP_NAME)
-            if not os.path.isfile(backup):
-                shutil.copy2(target, backup)
-            shutil.copy2(source, target)
+            # Build from the original: the backup if we made one, otherwise the file as it is now.
+            original = backup if os.path.isfile(backup) else target
+            with tempfile.TemporaryDirectory() as tmp:
+                built = os.path.join(tmp, TARGET_NAME)
+                build_vietnamese(original, translations_dir(), built)
+                if not os.path.isfile(backup):
+                    shutil.copy2(target, backup)
+                shutil.copy2(built, target)
             install_speech(data)
 
         self._run_in_thread(work, "Đã cài đặt Việt hóa. Hãy khởi động lại game.")

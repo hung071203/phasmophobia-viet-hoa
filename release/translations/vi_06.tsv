@@ -1,0 +1,333 @@
+Custom_Slot_PrestigeBadge_Recruit_Desc	Huy hiệu 1: Được thăng lên Thăng hạng Cấp 1.\n\nHuy hiệu 2: Được thăng lên Thăng hạng Cấp 11.
+Custom_Slot_PrestigeBadge_Investigator_Desc	Huy hiệu 1: Được thăng lên Thăng hạng Cấp 2.\n\nHuy hiệu 2: Được thăng lên Thăng hạng Cấp 12.
+Custom_Slot_PrestigeBadge_PvtInvestigator_Desc	Huy hiệu 1: Được thăng lên Thăng hạng Cấp 3.\n\nHuy hiệu 2: Được thăng lên Thăng hạng Cấp 13.
+Custom_Slot_PrestigeBadge_Detective_Desc	Huy hiệu 1: Được thăng lên Thăng hạng Cấp 4.\n\nHuy hiệu 2: Được thăng lên Thăng hạng Cấp 14.
+Custom_Slot_PrestigeBadge_Technician_Desc	Huy hiệu 1: Được thăng lên Thăng hạng Cấp 5.\n\nHuy hiệu 2: Được thăng lên Thăng hạng Cấp 15.
+Custom_Slot_PrestigeBadge_Specialist_Desc	Huy hiệu 1: Được thăng lên Thăng hạng Cấp 6.\n\nHuy hiệu 2: Được thăng lên Thăng hạng Cấp 16.
+Custom_Slot_PrestigeBadge_Analyst_Desc	Huy hiệu 1: Được thăng lên Thăng hạng Cấp 7.\n\nHuy hiệu 2: Được thăng lên Thăng hạng Cấp 17.
+Custom_Slot_PrestigeBadge_Agent_Desc	Huy hiệu 1: Được thăng lên Thăng hạng Cấp 8.\n\nHuy hiệu 2: Được thăng lên Thăng hạng Cấp 18.
+Custom_Slot_PrestigeBadge_Operator_Desc	Huy hiệu 1: Được thăng lên Thăng hạng Cấp 9.\n\nHuy hiệu 2: Được thăng lên Thăng hạng Cấp 19.
+Custom_Slot_PrestigeBadge_Commissioner_Desc	Huy hiệu 1: Được thăng lên Thăng hạng Cấp 10.\n\nHuy hiệu 2: Được thăng lên Thăng hạng Cấp 20.
+Custom_Slot_SpecialBadge_ChildOfTheCult_Desc	 Huy hiệu 1: Giúp hoàn thành Mục tiêu cộng đồng #1 trong Mắt đỏ thẫm 2025.\n\n Huy hiệu 2: Hoàn thành Mục tiêu cá nhân #1 trong Mắt đỏ thẫm 2025.
+Custom_Slot_SpecialBadge_MoneyBags_Desc	Tiêu $100.000 ('Phá két').
+Custom_Slot_SpecialBadge_ToySoldier_Desc	 Huy hiệu 1: Giúp hoàn thành Mục tiêu cộng đồng #1 trong Trò đùa mùa đông 2025.\n\n Huy hiệu 2: Hoàn thành Mục tiêu cá nhân #1 trong Trò đùa mùa đông 2025.
+Custom_Slot_SpecialBadge_Director_Desc	Trở thành thành viên của Kinetic Games.\n\nLưu ý: GHD không có liên hệ chính thức với nhóm này. Tham gia với rủi ro của riêng bạn.
+Custom_Slot_SpecialBadge_Officer_Desc	Trở thành Thành viên ban quản trị Discord Phasmophobia.\n\nLưu ý: GHD không có liên hệ chính thức với nhóm này. Tham gia với rủi ro của riêng bạn.
+Custom_Slot_SpecialBadge_Reporter_Desc	Trở thành Đối tác chính thức của Kinetic Games.\n\nLưu ý: GHD không có liên hệ chính thức với nhóm này. Tham gia với rủi ro của riêng bạn.
+Custom_Slot_SpecialBadge_Medium_Desc	 Trở thành tình nguyện viên dịch thuật qua Discord.\n\nLưu ý: GHD không có liên hệ chính thức với nhóm này. Tham gia với rủi ro của riêng bạn.
+Custom_Slot_SpecialBadge_VIP_Desc	 Thắng Cuộc thi nghệ thuật Trăng máu 2024.
+Custom_Slot_SpecialBadge_Artist_Desc	 Thắng Cuộc thi nghệ thuật Ngày lễ 2022.
+Custom_Slot_SpecialBadge_HolidayHaunter_Desc	 Hoàn thành tất cả mục tiêu của Ngày lễ 2022.
+Custom_Slot_SpecialBadge_EggHunter_Desc	 Hoàn thành tất cả mục tiêu của Phục sinh 2023.
+Custom_Slot_SpecialBadge_WitchOfTheLodge_Desc	 Hoàn thành tất cả mục tiêu của Halloween 2023.
+Custom_Slot_SpecialBadge_SnowmanSlayer_Desc	 Hoàn thành tất cả mục tiêu của Ngày lễ 2023.
+Custom_Slot_SpecialBadge_ForestSpirit_Desc	 Hoàn thành tất cả mục tiêu của Phục sinh 2024.
+Custom_Slot_SpecialBadge_Summoner_Desc	 Huy hiệu 1: Giúp hoàn thành Mục tiêu cộng đồng #1 trong Halloween 2024.\n\n Huy hiệu 2: Giúp hoàn thành Mục tiêu cộng đồng #2 trong Halloween 2024.
+Custom_Slot_SpecialBadge_WintersPatron_Desc	 Huy hiệu 1: Giúp hoàn thành Mục tiêu cộng đồng #1 trong Trò đùa mùa đông 2024.\n\n Huy hiệu 2: Giúp hoàn thành Mục tiêu cộng đồng #2 trong Trò đùa mùa đông 2024.
+Custom_Slot_SpecialBadge_HeroOfTheHollow_Desc	 Huy hiệu 1: Giúp hoàn thành Mục tiêu cộng đồng #1 trong Trũng bị nguyền 2025.\n\n Huy hiệu 2: Hoàn thành Mục tiêu cá nhân #1 trong Trũng bị nguyền 2025.
+Custom_Slot_SpecialBadge_ApocalypseAdept_Desc	Hoàn thành Thử thách Ngày tận thế I.
+Custom_Slot_SpecialBadge_ApocalypseMaster_Desc	Hoàn thành Thử thách Ngày tận thế II.
+Custom_Slot_SpecialBadge_ApocalypseLegend_Desc	Hoàn thành Thử thách Ngày tận thế III.
+Custom_Slot_SpecialBadge_LighthouseKeeper_Desc	Hoàn thành thử thách 'Người gác hải đăng' trên Bảng sự kiện.
+Custom_Slot_SpecialBadge_FerrymanOfTheDrowned_Desc	Soi sáng những bí ẩn của Point Hope.
+Custom_Slot_SpecialBadge_Ranger_Desc	Hoàn thành thử thách 'Thử thách kiểm lâm' trên Bảng sự kiện.
+Custom_Slot_SpecialBadge_Inmate_Desc	Hoàn thành thử thách 'Sinh tồn Sunny Meadows' trên Bảng sự kiện.
+Custom_Slot_SpecialBadge_Completionist_Desc	Hoàn thành tất cả Thành tựu.
+Custom_Slot_SpecialBadge_StreamSentinel_Desc	 Huy hiệu 1: Xem luồng Twitch của Phasmophobia vào một số ngày chọn lọc trong tháng 7 năm 2025\n\n Huy hiệu 2: Xem luồng Twitch của một đối tác Kinetic Games vào một số ngày chọn lọc trong tháng 8 năm 2025\n\nLưu ý: GHD không có liên hệ chính thức với nhóm này.
+Custom_Slot_SpecialBadge_AHAAdvocate_Desc	 Tham gia luồng gây quỹ của Hiệp hội Tim mạch Hoa Kỳ với tư cách Đối tác Kinetic Games vào tháng 6 năm 2025.
+Custom_Slot_SpecialBadge_Farmhand_Desc	Hoàn thành thử thách 'Công việc đồng áng ở trang trại' trên Bảng sự kiện.
+Custom_Slot_SpecialBadge_Reaper_Desc	 Huy hiệu 1: Xem luồng Twitch của Phasmophobia vào một số ngày chọn lọc trong tháng 8 năm 2025\n\n Huy hiệu 2: Xem luồng Twitch của một đối tác Kinetic Games vào một số ngày chọn lọc trong tháng 8 năm 2025\n\nLưu ý: GHD không có liên hệ chính thức với nhóm này.
+Custom_Slot_SpecialBadge_Veteran_Desc	 Huy hiệu 1: Đăng nhập Phasmophobia vào một số ngày chọn lọc trong tháng 9 năm 2025\n\n Huy hiệu 2: Xem luồng Twitch của Phasmophobia vào một số ngày chọn lọc trong tháng 9 năm 2025.\n\nLưu ý: GHD không có liên hệ chính thức với nhóm này.
+Custom_Slot_SpecialBadge_Subscriber_Desc	 Xem luồng Twitch của Phasmophobia vào một số ngày chọn lọc trong tháng 10 năm 2025
+Custom_Slot_SpecialBadge_GhostInTheMachine_Desc	Khám phá những bí ẩn của quán ăn Nell.
+Custom_Slot_SpecialBadge_Nomad_Desc	Hoàn thành thử thách 'Khám phá quán ăn của Nell' trên Bảng sự kiện.
+Custom_Slot_SpecialBadge_SweetTooth_Desc	Huy hiệu 1: Xem luồng Twitch của Phasmophobia vào một số ngày chọn lọc trong tháng 11 năm 2025\n\nHuy hiệu 2: Xem luồng Twitch của một đối tác Kinetic Games vào một số ngày chọn lọc trong tháng 11 năm 2025\n\nLưu ý: GHD không có liên hệ chính thức với nhóm này.
+Custom_Slot_SpecialBadge_Suburbanite_Desc	Nhận diện đúng bóng ma tại Tanglewood Drive 50 lần... Mà không chết.
+Cosmetic_Jeans	Quần jeans
+Cosmetic_Jeans_Desc	Một món kinh điển vượt thời gian, co giãn vừa đủ để ngồi xổm và chui vào chỗ ẩn nấp.
+Cosmetic_Chinos	Quần chinos
+Cosmetic_Chinos_Desc	Cho những bóng ma thấy bạn nghiêm túc (thường ngày).
+Cosmetic_Hat_GHD	Mũ lưỡi trai
+Cosmetic_Hat_GHD_Desc	Có mũ lưỡi trai rồi thì không có ngày tóc xấu nào cả.
+Cosmetic_Hat_Beanie	Mũ len
+Cosmetic_Hat_Beanie_Desc	Món đồ không thể thiếu khi trời lạnh.
+Cosmetic_Hat_PomPomBeanie	Mũ len có quả bông
+Cosmetic_Hat_PomPomBeanie_Desc	Chiếc mũ này không bảo vệ bạn khỏi bóng ma, nhưng sẽ bảo vệ bạn khỏi nhiệt độ đóng băng.
+Cosmetic_Hat_BucketHat	Mũ bucket
+Cosmetic_Hat_BucketHat_Desc	Một chiếc mũ chắc chắn, đáng tin cậy.
+Cosmetic_Jacket_GHD	Áo khoác GHD
+Cosmetic_Jacket_GHD_Desc	GHD không có quy định đồng phục nghiêm ngặt... Nhưng họ tin rằng chiếc áo này khiến bạn trông thật ngầu.
+Cosmetic_Jacket_Varsity	Áo khoác varsity
+Cosmetic_Jacket_Varsity_Desc	Tốt nghiệp từ trường điều tra siêu nhiên.
+Cosmetic_Jacket_Flannel	Áo sơ mi flannel
+Cosmetic_Jacket_Flannel_Desc	Áo flannel đáng tin cậy thì khó mà sai được.
+Cosmetic_Shirt_Base	Áo thun trơn
+Cosmetic_Shirt_Base_Desc	Một chiếc áo thun trơn hợp với mọi thứ.
+Cosmetic_Shirt_Prestige_1	Áo thun Thăng hạng Cấp 1
+Cosmetic_Shirt_Prestige_1_Desc	Một chiếc áo thun để mở đầu cuộc trò chuyện với cả người sống lẫn người chết.
+Cosmetic_Shirt_Prestige_2	Áo thun Thăng hạng Cấp 2
+Cosmetic_Shirt_Prestige_2_Desc	Chiếc áo thun hồng rực lửa này còn hét to hơn cả Banshee.
+Cosmetic_Shirt_Prestige_3	Áo thun Thăng hạng Cấp 3
+Cosmetic_Shirt_Prestige_3_Desc	Những chiếc áo thun khác không thể sánh với chiếc này.
+Cosmetic_Shirt_Prestige_4	Áo thun Thăng hạng Cấp 4
+Cosmetic_Shirt_Prestige_4_Desc	Không bảo vệ bằng một thánh giá thật, nhưng sành điệu hơn nhiều.
+Cosmetic_Shirt_Prestige_5	Áo thun Thăng hạng Cấp 5
+Cosmetic_Shirt_Prestige_5_Desc	Chiếc áo thun hoàn hảo để che vết sốt cà chua.
+Cosmetic_Shirt_Prestige_6	Áo thun Thăng hạng Cấp 6
+Cosmetic_Shirt_Prestige_6_Desc	Một chiếc áo thun dành cho thợ săn ma đã cắn răng vào siêu nhiên.
+Cosmetic_Shirt_Prestige_7	Áo thun Thăng hạng Cấp 7
+Cosmetic_Shirt_Prestige_7_Desc	Hình in búp bê voodoo, nhưng không có nỗi đau của những cây kim.
+Cosmetic_Shirt_Prestige_8	Áo thun Thăng hạng Cấp 8
+Cosmetic_Shirt_Prestige_8_Desc	Một chiếc áo thun dành cho điều tra viên đã từng thấy vài chuyện.
+Cosmetic_Shirt_Prestige_9	Áo thun Thăng hạng Cấp 9
+Cosmetic_Shirt_Prestige_9_Desc	Một chiếc áo thun táo bạo dành cho thợ săn ma dạn dày.
+Cosmetic_Shirt_Prestige_10	Áo thun Thăng hạng Cấp 10
+Cosmetic_Shirt_Prestige_10_Desc	Một chiếc áo thun ngầu đến chết người.
+Cosmetic_Sweater	Áo len đan
+Cosmetic_Sweater_Desc	Giữ ấm khi bạn đang điều tra.
+Calibration_Title	HIỆU CHỈNH CHIỀU CAO
+Store_Customisation_Tutorial_1	Trong Menu tùy chỉnh, bạn có thể đổi nhân vật, trang phục và huy hiệu ID.\n\nChọn một danh mục ở ngoài cùng bên trái để xem tất cả các danh mục con trong đó. Chọn một danh mục con để xem từng vật phẩm bên trong.
+Store_Customisation_Tutorial_2	Một số vật phẩm có thể tùy chỉnh thêm – ví dụ, trong 'Khuyên lông mày' có nhiều kiểu khuyên để chọn. Hoặc trong 'Quần jeans', bạn có thể chọn các màu khác nhau.
+Store_Customisation_Tutorial_3	Khi đã tùy chỉnh xong nhân vật, nhấn 'Lưu' để xác nhận thay đổi. Nhấn 'Hủy' để quay lại diện mạo trước đó.
+Store_Customisation_Tutorial_4	Mở khóa thêm trang phục và phụ kiện bằng cách hoàn thành thử thách, sự kiện, thành tựu và cấp Thăng hạng.
+Cosmetic_Jacket_DenimJacket	Áo khoác denim có mũ
+Cosmetic_Jacket_DenimJacket_Desc	Kết hợp với quần jeans để tạo thành bộ denim hoàn chỉnh.
+Cosmetic_Jacket_LeatherBomber	Áo khoác bomber da
+Cosmetic_Jacket_LeatherBomber_Desc	Một chiếc áo khoác hợp với mọi thứ.
+Cosmetic_Jacket_Raincoat	Áo mưa
+Cosmetic_Jacket_Raincoat_Desc	Để săn ma bất kể mưa hay nắng.
+Cosmetic_Jacket_ButtonUp	Áo sơ mi cài nút
+Cosmetic_Jacket_ButtonUp_Desc	Nếu đã liều mạng săn ma, bạn cũng nên trông chuyên nghiệp khi làm việc đó.
+Cosmetic_Jacket_Hoodie	Áo hoodie có khóa kéo
+Cosmetic_Jacket_Hoodie_Desc	Nếu đã liều mạng săn ma, bạn cũng nên thoải mái khi làm việc đó.
+Cosmetic_Sweater_Lightweight	Áo len nhẹ
+Cosmetic_Sweater_Lightweight_Desc	Dệt phẳng với chất liệu thoáng khí, để bạn không đổ mồ hôi kể cả khi bóng ma đang săn.
+Journal2_Dayan	Dayan sinh ra từ linh hồn của một người phải chịu đựng sự tàn ác khủng khiếp khi còn sống. Giờ đây, khi đã chết, cô ta cảnh giác cao độ với bất kỳ ai "nhảy múa" quá gần.\n\nĐiểm mạnh: Dayan có được sức mạnh để tự vệ nếu người khác "nhảy múa" quá gần cô ta.\n\nĐiểm yếu: Dayan mất sức mạnh nếu những người ở gần cô ta đứng yên.
+Journal_GHDTips_Desc	1. Kiểm tra bảng để xem các hợp đồng có sẵn.\n2. Luôn đến nơi với sự chuẩn bị đầy đủ.\n3. Thu thập bằng chứng hiệu quả và nhanh chóng.\n4. Ghi lại mọi thứ: ảnh, video, âm thanh.\n5. Nếu bạn đi theo nhóm, giao tiếp là chìa khóa.\n6. Nếu đèn tắt, hãy tìm hộp cầu chì.\n7. Khi gặp nguy hiểm, hãy trốn nhanh và bình tĩnh.\n\nNhớ rằng: Siêu nhiên rất nguy hiểm và bất ổn… Luôn tiến hành cẩn thận!\n\nTuyên bố miễn trừ: Ghost Huntin’ Distribution không chịu trách nhiệm về bất kỳ thiệt hại nào đối với thiết bị, sức khỏe thể chất hoặc tinh thần trong quá trình điều tra. \n\nChúc săn ma vui vẻ!
+Journal2_IntroDesc2	Để khám phá loại bóng ma bạn đang đối mặt, bạn cần tìm hiểu điểm mạnh và điểm yếu của từng bóng ma. \n \n Hướng dẫn này sẽ giúp bạn hiểu những việc cần làm để sống sót.
+CapturingMedia_Desc	Hãy chắc chắn ghi lại tư liệu độc đáo để nhận được càng nhiều phần thưởng càng tốt. Có rất nhiều bằng chứng có thể ghi lại, hãy thử nghiệm xem cái nào hiệu quả! Dưới đây là một vài ví dụ để bạn thử:\n\nẢnh:\n- Chữ viết của ma\n- Thánh giá bị cháy\n- Các dạng bóng ma khác nhau\n\nVideo:\n- Cửa và đồ vật di chuyển\n- Quả cầu ma\n- Đèn nhấp nháy\n\nÂm thanh:\n- Âm thanh siêu nhiên\n- Bóng ma trong đợt săn hoặc sự kiện\n- Phản hồi từ Hộp linh hồn
+Journal2_Gallu	Một dạng quỷ khác, Gallu nhắc nhở rằng cái chết đến với tất cả chúng ta. Dùng trang bị bảo vệ sẽ chọc tức bóng ma cho đến khi nó không còn hiệu quả.\n\nĐiểm mạnh: Dùng trang bị bảo vệ khiến bóng ma nổi giận, làm yếu hiệu ứng của trang bị.\n\nĐiểm yếu: Khi nổi giận, Gallu kiệt sức, khiến trang bị bảo vệ hiệu quả hơn.
+Journal2_Obambo	Obambo là linh hồn của một người chưa bao giờ được an táng đúng cách. Thất thường và phòng thủ, nó dao động giữa trạng thái bình tĩnh và hung hăng.\n\nĐiểm mạnh: Khi hung hăng, Obambo bắt đầu săn nhanh hơn.\n\nĐiểm yếu: Khi bình tĩnh, Obambo bắt đầu săn chậm hơn và dễ bị theo dõi hơn.
+Journal2_DOTS_Tooltip	Chứng kiến sự nhiễu động siêu nhiên trong ánh sáng Máy chiếu D.O.T.S
+Journal2_GhostOrbs_Tooltip	Thấy các quả cầu lơ lửng trên video (qua Máy quay, luồng video hoặc thiết bị đội đầu)
+Journal2_GhostWriting_Tooltip	Để bóng ma viết vào Sổ viết của bóng ma đã đặt xuống
+Journal2_SpiritBox_Tooltip	Nghe phản hồi từ Hộp linh hồn sau khi hỏi bóng ma một câu hỏi
+Leaflet_Apoc1_Req	Ở chế độ một người chơi, trong một hợp đồng, hoàn thành tất cả những điều sau với hệ số thưởng từ 6x trở lên và sống sót:\n - Nhận diện đúng bóng ma\n - Hoàn thành tất cả mục tiêu tùy chọn\n - Chụp ảnh bóng ma
+Leaflet_Apoc2_Req	Ở chế độ một người chơi, trong một hợp đồng, hoàn thành tất cả những điều sau với hệ số thưởng từ 10x trở lên và sống sót:\n - Nhận diện đúng bóng ma\n - Hoàn thành tất cả mục tiêu tùy chọn\n - Chụp ảnh bóng ma
+Leaflet_Apoc3_Req	Ở chế độ một người chơi, trong một hợp đồng, hoàn thành tất cả những điều sau với hệ số thưởng 15x và sống sót:\n - Nhận diện đúng bóng ma\n - Hoàn thành tất cả mục tiêu tùy chọn\n - Chụp ảnh bóng ma
+Leaflet_Tanglewood_Desc	Tanglewood đã bị bỏ trống từ lâu, nhưng có thứ gì đó vẫn còn ẩn nấp bên trong... Bạn có thể đối phó với những cư dân mới không?
+Menu_ResetSave	Xóa tệp lưu
+Custom_Slot_IDBadge_Suburbanite_Desc	Hoàn thành thử thách 'Nỗi kinh hoàng bị mắc kẹt' trên Bảng sự kiện.
+Custom_Slot_SpecialBadge_Suburbanite_Desc	Hoàn thành thử thách 'Nỗi kinh hoàng bị mắc kẹt' trên Bảng sự kiện.
+Cosmetic_Shirt_PlayerCharacterUpdateTwitch	Áo thun Nữ tư tế cấp cao
+Cosmetic_Shirt_PlayerCharacterUpdateTwitch_Desc	Tham gia một Twitch Drop cho bản cập nhật Nhân vật người chơi.\n\nLưu ý: GHD không có liên hệ chính thức với nhóm này.
+SoundRecorderLore2	Máy ghi âm riêng của Ghost Huntin' Distribution. Hiệu quả hơn phiên bản trước, màn hình số và giao diện mới giúp việc săn các âm thanh rùng rợn dễ hơn.
+ParamicDescription2	Chúng tôi đã cải tiến micro parabol này với một số nâng cấp: cảm biến tốt hơn và một màn hình nhỏ. \n Bật lên sẽ cho phép bạn nghe các âm thanh xa, đồng thời xem được chỉ số trực quan về độ lớn của âm thanh đó.
+FirelightLore3	Trông có vẻ cũ, nhưng chiếc đèn lồng dùng xăng này là đèn lửa đáng tin nhất chúng tôi từng tìm được, có thể cháy hàng giờ liền.
+CrucifixLore2	Được nâng cấp từ gỗ lên gang, cây thánh giá này mang lại khả năng phòng thủ đáng tin cậy hơn nhiều.
+Leaflet_AlanWake_Title	Phasmophobia của Alan Wake
+Leaflet_AlanWake_TitleSplit_1	Phasmophobia
+Leaflet_AlanWake_TitleSplit_2	của
+Leaflet_AlanWake_TitleSplit_3	Alan Wake
+Leaflet_AlanWake_ReqSplit_1	Kiếm điểm cộng đồng
+Leaflet_AlanWake_ReqSplit_2	Kiếm điểm cá nhân
+Leaflet_AlanWake_ReqSplit_3	Khám phá Từ quyền năng
+Leaflet_AlanWake_ReqSplit_4	Tìm búp bê và giải câu đố búp bê
+Leaflet_AlanWake_Description	Những trang giấy lạ đang xuất hiện, từ một bản thảo mang tên "Phasmophobia". Tác giả bí ẩn "Alan Wake" viết về một bóng tối đang thấm vào, một sự hiện diện trong bóng đen, một thế giới khác chồng lên thế giới của chúng ta. Và bằng cách nào đó, câu chuyện được viết trên những trang này đang trở thành hiện thực.\n\nBản thảo cũng mô tả một nhóm Thợ săn ma có khả năng thanh tẩy bóng tối và làm sáng tỏ bí ẩn. Tùy bạn nhập vai vào câu chuyện và bảo vệ thực tại này khỏi bóng tối đang lan tới.
+Leaflet_AlanWake_Req	Với tư cách cộng đồng:\n- Nhận diện đúng bóng ma\n- Hoàn thành mục tiêu tùy chọn\n- Tìm và thanh tẩy Bóng tối bằng Đèn thiên thần\n\nCá nhân:\n- Khám phá Từ quyền năng\n- Giải câu đố búp bê
+Leaflet_AlanWake_Locations	Không quá cũ, cũng không quá mới... Trại Woodwind, Quán ăn của Nell, Trang trại Bleasdale và Trang trại Grafton đều đã trở thành khu vực Chồng lấn.
+Leaflet_AlanWake_Rewards1 	Thẻ ID và huy hiệu Biểu hiện
+Leaflet_AlanWake_Rewards2	Bùa Đèn thiên thần
+Leaflet_AlanWake_Rewards3	Trang phục bộ vest của Alan Wake
+Leaflet_AlanWake_Rewards4	Trang phục của Saga Anderson
+AlanWake_TVSubtitles_ScriptPage1	PHASMOPHOBIA <br> của  <br> Alan Wake
+AlanWake_TVSubtitles_ScriptPage2	Có điều gì đó đã thay đổi, điều tra viên nhận ra ngay lập tức.\nCác hợp đồng săn ma của GHD vốn luôn kỳ lạ, nhưng lần này là thứ khác.\nNgoài sự thay đổi rõ ràng trong căn phòng, những chiếc TV, các hình vẽ bằng phấn,\ncòn có điều gì đó tinh tế hơn, \nmột sự hiện diện đen tối và vô hình, đang ép lên tấm màn thực tại, \nsắp viết lại mọi thứ vì một mục đích không thể biết được.\n\nCảm giác ấy tỏa ra từ chiếc máy chữ \nxuất hiện giữa phòng, với tiếng gõ phím mờ nhạt, \nnhiều hơn là tưởng tượng chứ không phải nghe thấy. \nCâu chuyện trên trang giấy, trang mà điều tra viên đang đọc, \nchính là mô tả những gì đang xảy ra với họ lúc này. \nHọ đã bị mắc kẹt trong một câu chuyện.
+AlanWake_TVSubtitles_ScriptPage3	Ngày càng có nhiều thợ săn ma nhận hợp đồng này.\nKhông hề nao núng, họ đã thanh tẩy những thực thể bóng tối mà họ đối mặt.\nĐiều họ không biết cho đến lúc này, cho đến khi đọc được trên trang giấy họ tìm thấy,\nlà khi số lượng họ tăng lên, và hành động đọc được lặp lại,\nthực tại đang bị viết lại ngày càng nhiều.\nMột sự việc cô lập, thực tại chủ quan của ai đó,\nđược nhân lên và vang vọng, trở thành chân lý phổ quát, thực tại thật sự. \n\nKhông ai biết liệu GHD có nhận ra điều này đang xảy ra không. \nĐó có phải là một phần kế hoạch của họ ngay từ đầu, \nhay là một tác dụng phụ nham hiểm mà họ không hề hay biết? \nDù thế nào, họ đã thưởng cho điều tra viên vì công việc của mình \nbằng một thẻ ID phủ kim.
+AlanWake_TVSubtitles_ScriptPage4	Một nơi tối tăm hơn đang thấm vào nơi này, \nphủ bóng lên nó, chồng lên nó. \nNơi nào điều tra viên nhìn tới cũng thấy dấu hiệu của hai thế giới va chạm. \nNhững thoáng nhìn vào một bí ẩn, những manh mối trêu ngươi, \nnhững đồ vật và biển báo lạc chỗ, nhưng không có gì tiết lộ trọn vẹn. \nĐó là một mồi nhử kéo bạn vào, nhưng câu đố thì thiếu quá nhiều mảnh ghép.\nĐây là một câu chuyện được kể ở một nơi khác, \nnơi những trang của bản thảo được viết ra, \nnơi tác giả của câu chuyện đang tuyệt vọng vươn tới ánh sáng. \nVà với hành động đó, anh ta đe dọa làm tràn bóng tối từ nhà tù của mình ra ngoài. \n\nĐây cũng là nơi Bùa Đèn thiên thần đến từ, \nnơi nó có sức mạnh lớn hơn nhiều so với những gì có thể có ở đây.
+AlanWake_TVSubtitles_ScriptPage5	Điều tra viên quét căn phòng bằng đèn UV. \nNhư đã báo trước trên trang giấy, một đường xoắn ốc không đều gồm các chữ hiện ra, \nphát sáng trong ánh tím mờ. \nLý trí không thể hiểu được, nó nghe như vô nghĩa.\nĐó là thứ làm nên giấc mơ, \nvà vì vậy, nó chứa đựng sức mạnh lớn lao\nvà những ý nghĩa ẩn giấu \nmà đã bị mất hoàn toàn khi dịch qua các thực tại để rò rỉ tới đây. \nChỉ người viết mới biết nó có nghĩa gì, \nvà có khả năng cao là chính anh ta cũng đang điên loạn.
+AlanWake_TVSubtitles_ScriptPage6	Có lúc, những con búp bê thủ công từng phục vụ một mục đích khác \nvà từng liên quan đến một vụ việc do điều tra viên khác thực hiện. \nGiờ đây, người viết đã chiếm lấy và viết lại chúng để phục vụ câu chuyện này.\nCó lẽ có ý nghĩa sâu xa hơn, \nhoặc có lẽ chỉ là sự trùng hợp tiện lợi. \nSự thật nằm ngoài sự hiểu biết của bất kỳ ai. \n\nĐiều tra viên dừng lại để suy nghĩ về bí ẩn của những trang giấy. \nNguồn gốc của chúng nằm trong bóng tối. Chúng có được viết với sự chấp thuận của GHD không? \nDù cảm giác có vẻ khó xảy ra, \ndù quá khứ của công ty cũng bị bao phủ bởi bóng tối.
+AlanWake_TVSubtitles_ScriptPage7	Điều tra viên đã làm tốt, bảo vệ được người của mình. \nVà với điều đó, họ đã đứng \ntrên bờ vực của bóng tối vô tận của một bí ẩn khác. \nKỳ lạ và khác biệt so với những bí ẩn họ từng đối mặt khi làm việc cho GHD. \n\nMột khát khao theo đuổi nó đã được gieo vào tâm trí điều tra viên \nbởi những trang giấy họ đã đọc. \nKéo họ sâu hơn, về phía một số phận vừa đáng sợ vừa tuyệt vời. \nMột lời mời. Nhưng cũng là một lời cảnh báo, \nrằng nếu họ theo đuổi nó, họ có thể không bao giờ quay lại được. \n\nChỉ có một manh mối, ở giữa trang bìa họ tìm thấy. \nTên của người viết ẩn trong bóng tối, vượt ra ngoài thực tại của họ. \n\nMột người viết tên là Alan Wake.
+AlanWake_DollPuzzle_Poem1	He shot the moose in the woods\nBut he did not shoot the deer\nHe took the deer to his house\nAnd there he made her his wife\nWe laughed, but he set us straight:\n“The deer is dear to me, in more ways than one,\nBut a moose stake is never a mistake.”
+AlanWake_DollPuzzle_Poem2	When we are young\nWe dance in the sun\nThen years of toil and family\nIn the house we suffer quietly\nIn our twilight years\nWe make our way to the sunken shore\nAnd we journey across the sea of night\nThe dreaming sea\nAs we surrender to the waves
+AlanWake_DollPuzzle_Poem3	My time has come and here I come\nTo gift them with my love\nAn act of kindness and generosity\nTo blow the heads, figuratively and concretely\nThe whole sweet family, they don’t know it yet, but they summoned me\nThe little girl first, I push her down the tree\nHer neck snaps, a funny crack, I giggle with glee\nThe mother then starts with an ugly sound\nI stab her in the eye, that makes her sigh and quiet down\n\nI save the father and the baby last\nI don’t want this to be over all too fast\nHe holds her close as he runs away but in no time are they found\nI fire the pistol only once, the bullet it pierces more hearts than one\nAnd this is my work of art, my magnum opus done \nI’m Mr. Scratch, the devil, the prince of clowns, the trickster god\nI step out of the shadows; this is my time in the sun
+Charm_AlanWakeThermos	Bình giữ nhiệt
+Custom_Slot_Charm_AlanWakeThermos_Desc	Tìm bùa Bình giữ nhiệt trong sự kiện 'Phasmophobia của Alan Wake'.
+Charm_AlanWakeMrDrippy	Linh vật Mr. Drippy
+Custom_Slot_Charm_AlanWakeMrDrippy_Desc	Tìm bùa linh vật Mr. Drippy trong sự kiện 'Phasmophobia của Alan Wake'.
+Charm_AlanWakeLunchBox	Hộp cơm trưa
+Custom_Slot_Charm_AlanWakeLunchBox_Desc	Tìm bùa Hộp cơm trưa trong sự kiện 'Phasmophobia của Alan Wake'.
+Charm_AlanWakeDeerMask	Mặt nạ hươu
+Custom_Slot_Charm_AlanWakeDeerMask_Desc	Tìm bùa Mặt nạ hươu trong sự kiện 'Phasmophobia của Alan Wake'.
+ID_AlanWakeTheManifestation	Biểu hiện
+Custom_Slot_IDBadge_AlanWakeTheManifestation_Desc	Giúp hoàn thành Mục tiêu cộng đồng trong sự kiện 'Phasmophobia của Alan Wake'.
+Custom_Slot_SpecialBadge_AlanWakeCommunityGoal	Biểu hiện
+Custom_Slot_SpecialBadge_AlanWakeTheManifestation_Desc	Giúp hoàn thành Mục tiêu cộng đồng trong sự kiện 'Phasmophobia của Alan Wake'.
+Charm_AlanWakeAngelLamp	Đèn thiên thần
+Custom_Slot_Charm_AlanWakeAngelLamp_Desc	Hoàn thành Mục tiêu cá nhân #1 trong sự kiện 'Phasmophobia của Alan Wake'.
+Cosmetic_Jacket_AlanWakeSuit	Áo khoác vest của Alan Wake
+Cosmetic_Jacket_AlanWakeSuit_Desc	Chiếc áo khoác mượn từ một tác giả bí ẩn, bị mắc kẹt ở một nơi tối tăm, rất tối.\n\nMở khóa bằng cách hoàn thành Mục tiêu cá nhân #2 trong sự kiện 'Phasmophobia của Alan Wake'.
+Cosmetic_Shirt_AlanWakeSuit	Áo sơ mi vest của Alan Wake
+Cosmetic_Shirt_AlanWakeSuit_Desc	Chiếc sơ mi mượn từ một tác giả bí ẩn, đang viết lối thoát khỏi bóng tối.\n\nMở khóa bằng cách hoàn thành Mục tiêu cá nhân #2 trong sự kiện 'Phasmophobia của Alan Wake'.
+Cosmetic_AlanTrousers	Quần vest của Alan Wake
+Cosmetic_AlanTrousers_Desc	Phần cuối cùng để hoàn thiện bộ vest của một tác giả bí ẩn, sẵn sàng viết chương tiếp theo.\n\nMở khóa bằng cách hoàn thành Mục tiêu cá nhân #2 trong sự kiện 'Phasmophobia của Alan Wake'.
+Cosmetic_Sweater_AlanWakeSaga	Áo len của Saga Anderson
+Cosmetic_Sweater_AlanWakeSaga_Desc	Chiếc áo len của một điều tra viên đồng điệu, theo sợi chỉ bí ẩn, từng manh mối một…\n\nMở khóa bằng cách hoàn thành Mục tiêu cá nhân #3 trong sự kiện 'Phasmophobia của Alan Wake'.
+Cosmetic_Jacket_AlanWakeSaga	Áo khoác FBI của Saga Anderson
+Cosmetic_Jacket_AlanWakeSaga_Desc	Chiếc áo khoác của một điều tra viên đồng điệu, toát ra khí chất điềm tĩnh và đáng tin cậy.\n\nMở khóa bằng cách hoàn thành Mục tiêu cá nhân #3 trong sự kiện 'Phasmophobia của Alan Wake'.
+Cosmetic_SagaTrousers	Quần jeans và giày bốt của Saga Anderson
+Cosmetic_SagaTrousers_Desc	Quần denim bền và giày bốt không thấm nước của một điều tra viên đồng điệu, sẵn sàng băng qua khu rừng ướt mưa.\n\nMở khóa bằng cách hoàn thành Mục tiêu cá nhân #3 trong sự kiện 'Phasmophobia của Alan Wake'.
+ID_AlanWakeTheWriter	Tác giả
+Custom_Slot_IDBadge_AlanWakeTheWriter_Desc	Mở khóa bằng cách tham gia sự kiện 'Phasmophobia của Alan Wake'.
+Custom_Slot_SpecialBadge_AlanWakeTheWriter_Desc	Mở khóa bằng cách tham gia sự kiện 'Phasmophobia của Alan Wake'.
+ID_AlanWakeTheSeer	Tiên tri
+Custom_Slot_IDBadge_AlanWakeTheSeer_Desc	Mở khóa bằng cách xem luồng Twitch của Phasmophobia vào một số ngày chọn lọc trong tháng 5-6 năm 2026.
+Custom_Slot_SpecialBadge_AlanWakeTheSeer_Desc	Mở khóa bằng cách xem luồng Twitch của Phasmophobia vào một số ngày chọn lọc trong tháng 5-6 năm 2026.
+Evidence_AlanWakeShadow	Bóng tối
+Investigation_AlanWakeShadow	Những thực thể bóng tối đáng lo ngại.
+Evidence_WordsOfPower	Từ quyền năng
+Investigation_WordsofPower	Những vòng xoắn chữ kỳ lạ...
+Rewards_AlanWakeEvent	Điểm sự kiện Alan Wake
+Rewards_Event	Điểm sự kiện
+Postgame_AlanWakeCharms	Bùa Alan Wake
+Postgame_AlanWakeWordsOfPower	Từ quyền năng
+Charm_IDCardHolder	Ví đựng thẻ ID
+Custom_Slot_Charm_IDCardHolder_Desc	Giữ thẻ ID của bạn an toàn và chắc chắn.
+Journal_AswangTitle	Aswang
+Journal2_Aswang	Được đồn là ăn no máu và xác chết, Aswang hoang dã nhưng có thể hòa vào môi trường đô thị.\n\nĐiểm mạnh: Khi phát hiện mục tiêu, Aswang sẽ truy đuổi nhanh hơn.\n\nĐiểm yếu: Aswang thích đuổi theo hơn là tìm kiếm.
+Journal_KormosTitle	Kormos
+Journal2_Kormos	Dịch ra là kẻ 'không nhìn thấy', Kormos bị mù nhưng dùng thính giác nhạy bén để săn nạn nhân.\n\nĐiểm mạnh: Kormos có thính giác cực kỳ mạnh.\n\nĐiểm yếu: Kormos gần như mù.
+LoginRewards_Title	Phần thưởng!
+Calibration_Description_PC	Giữ nút Kích hoạt trong 2 giây để hiệu chỉnh.
+Cosmetic_Necklace_Easter26	Vòng cổ Trũng bị nguyền 2026
+Cosmetic_Necklace_Generic	Vòng cổ
+ID_TwitchWillowCoolCat	Mèo ngầu
+Custom_Slot_IDBadge_TwitchWillowCoolCat_Desc	Thẻ 1: Tham gia chiến dịch Twitch Drops cho bản cập nhật Willow Rework.\n\nThẻ 2: Tham gia chiến dịch Twitch Drops của đối tác Kinetic Games cho bản cập nhật Willow Rework.\n\nLưu ý: GHD không có liên hệ chính thức với nhóm này. Tham gia với rủi ro của riêng bạn.
+Custom_Slot_SpecialBadge_TwitchWillowCoolCat_Desc	Huy hiệu 1: Tham gia chiến dịch Twitch Drops cho bản cập nhật Willow Rework.\n\nHuy hiệu 2: Tham gia chiến dịch Twitch Drops của đối tác Kinetic Games cho bản cập nhật Willow Rework.\n\nLưu ý: GHD không có liên hệ chính thức với nhóm này. Tham gia với rủi ro của riêng bạn.
+ID_Willow50	Người tìm mặt trời
+Custom_Slot_IDBadge_Willow50_Desc	Hoàn thành thử thách 'Nơi nghỉ của nghệ sĩ' trên Bảng sự kiện.
+Custom_Slot_SpecialBadge_Willow50_Desc	Hoàn thành thử thách 'Nơi nghỉ của nghệ sĩ' trên Bảng sự kiện.
+Leaflet_Willow_Title	Nơi nghỉ của nghệ sĩ
+Leaflet_Willow_Desc	Những nghệ sĩ từng sống ở đây đã rời đi. Các bức tranh của họ vẽ cảnh một ngôi nhà bị ám. Bạn có thể điều tra sâu hơn không?
+Leaflet_Willow_Rewards	Thẻ ID và huy hiệu Người tìm mặt trời
+Journal_DeildegastTitle	Deildegast
+Journal2_Deildegast	Từng xâm phạm tài sản của người khác khi còn sống, khi chết Deildegast bị định mệnh ám ảnh bởi bất cứ thứ gì bị để sai chỗ.\n\nĐiểm mạnh: Khi bắt đầu điều tra, Deildegast có lợi thế.\n\nĐiểm yếu: Deildegast có thể bị làm chậm, bởi cả người sống lẫn người chết.
+Cosmetic_Hat_KineticPublishing	Mũ Kinetic Publishing
+Cosmetic_Hat_KineticPublishing_Desc	Tham gia chiến dịch Twitch Drops của Kinetic Publishing 2026\n\nLưu ý: GHD không có liên hệ chính thức với nhóm này.
+Evidence_DollsVoice	Giọng nói của búp bê
+Investigation_DollsVoice	Điều gì khiến nó lên tiếng?
+Evidence_BearAudio	Âm thanh con gấu
+Investigation_BearAudio	Con gấu đã phát ra tiếng động, không ai yêu cầu...
+FlashlightDescription3	Phát ra một chùm sáng hình nón rộng hơn nhiều, đèn pin này rất phù hợp cho các phòng lớn và không gian mở.
+Leaflet_Lighthouse_Desc	Những linh hồn chết đuối ám ngôi tháp vừa được sơ tán này. Bạn có thể cứu Point Hope không?
+Leaflet_Campsite_Desc	Các khu cắm trại có thể bị sơ tán mãi mãi, chúng tôi cần sự giúp đỡ của bạn!
+Leaflet_Tanglewood_Desc	Tanglewood đã bị bỏ trống từ lâu, nhưng có thứ gì đó vẫn còn ẩn nấp bên trong... Bạn có thể đối phó với những cư dân mới không?
+TwitchDrops_Description	Chiến dịch Drops là cách thú vị để nhận vật phẩm trong game! Nếu kênh đang tham gia chiến dịch Drops, bạn sẽ thấy thông báo ở đầu khung chat về chiến dịch và cách nhận phần thưởng.
+Evidence_FuseBox	Hộp cầu chì
+Investigation_FuseBox	Nó làm ngắt cầu chì!
+Evidence_Shower	Vòi sen được bật
+Investigation_Shower	Nó đã bật vòi sen!
+Controls_InventorySlot1	Ô kho đồ 1
+Controls_InventorySlot2	Ô kho đồ 2
+Controls_InventorySlot3	Ô kho đồ 3
+Controls_InventorySlot4	Ô kho đồ 4
+Controls_InspectWatch	Xem đồng hồ
+Journal2_Overview_FoundItems	Vật phẩm chúng tôi đã tìm thấy:
+Character_Name_Female_1	Winona Fields
+Character_Name_Female_2	Kira Calçada
+Character_Name_Female_3	Grace Xu
+Character_Name_Female_4	Evie Petrova
+Character_Name_Female_5	Meg Marrs
+Character_Name_Female_6	Zara Doshi
+Character_Name_Male_1	Amir Kelly
+Character_Name_Male_2	Nic Karlsen
+Character_Name_Male_3	Vince Ravenhill
+Character_Name_Male_4	Robin Byrne
+Character_Name_Male_5	Bryce Noble
+Character_Name_Male_6	Dustin Park
+Custom_Slot_IDBadge_VIP_Desc	Thắng một cuộc thi hoặc sự kiện tặng quà của Phasmophobia.
+Custom_Slot_SpecialBadge_VIP_Desc	Thắng một cuộc thi hoặc sự kiện tặng quà của Phasmophobia.
+Custom_Slot_LegacyBadge_Theme1	Huy hiệu Di sản đơn giản
+Custom_Slot_LegacyBadge_Theme1_Desc	Mở khóa khi đạt 0 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyBadge_Theme2	Huy hiệu Di sản D.O.T.S
+Custom_Slot_LegacyBadge_Theme2_Desc	Mở khóa khi đạt 100 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyBadge_Theme3	Huy hiệu Di sản GHD
+Custom_Slot_LegacyBadge_Theme3_Desc	Mở khóa khi đạt 200 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyBadge_Theme4	Huy hiệu Di sản Dấu tay
+Custom_Slot_LegacyBadge_Theme4_Desc	Mở khóa khi đạt 300 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyBadge_Theme5	Huy hiệu Di sản Thánh giá
+Custom_Slot_LegacyBadge_Theme5_Desc	Mở khóa khi đạt 400 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyBadge_Theme6	Huy hiệu Di sản Vạch đếm
+Custom_Slot_LegacyBadge_Theme6_Desc	Mở khóa khi đạt 500 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyBadge_Theme7	Huy hiệu Di sản Bảng Ouija
+Custom_Slot_LegacyBadge_Theme7_Desc	Mở khóa khi đạt 600 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyBadge_Theme8	Huy hiệu Di sản Vòng triệu hồi
+Custom_Slot_LegacyBadge_Theme8_Desc	Mở khóa khi đạt 700 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyBadge_Theme9	Huy hiệu Di sản Bộ xương
+Custom_Slot_LegacyBadge_Theme9_Desc	Mở khóa khi đạt 800 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyBadge_Theme10	Huy hiệu Di sản Tarot
+Custom_Slot_LegacyBadge_Theme10_Desc	Mở khóa khi đạt 900 Điểm di sản trước bản cập nhật Thăng thiên.
+Legacy_desc	Chào mừng bạn trở lại! \n \n Do hệ thống tiến trình đã được thay thế, cấp độ trước đây (Di sản) và giá trị Trang bị của bạn đã được đặt về 0.\n \n Bạn đã được nâng lên trước một cấp Thăng hạng, để tiếp tục chơi với tất cả Bản đồ và độ khó đã được mở khóa.\n \n Khi sẵn sàng, hãy vào Menu tùy chỉnh để tạo huy hiệu độc đáo mới dựa trên cấp Di sản của bạn, sẽ hiển thị trên cánh tay nhân vật của bạn.
+Evidence_EMF5	Chỉ số EMF cấp 5
+Investigation_EMF5	Chỉ số bất ngờ tăng vọt.
+Leaflet_Apoc1_Req	Ở chế độ một người chơi, trong một Hợp đồng, hoàn thành tất cả những điều sau với hệ số thưởng từ 6x trở lên và sống sót:\n - Nhận diện đúng Bóng ma\n - Hoàn thành tất cả mục tiêu tùy chọn\n - Ghi lại bằng chứng về Bóng ma (ảnh, video hoặc âm thanh)
+Leaflet_Apoc2_Req	Ở chế độ một người chơi, trong một Hợp đồng, hoàn thành tất cả những điều sau với hệ số thưởng từ 10x trở lên và sống sót:\n - Nhận diện đúng Bóng ma\n - Hoàn thành tất cả mục tiêu tùy chọn\n - Ghi lại bằng chứng về Bóng ma (ảnh, video hoặc âm thanh)
+Leaflet_Apoc3_Req	Ở chế độ một người chơi, trong một Hợp đồng, hoàn thành tất cả những điều sau với hệ số thưởng 15x và sống sót:\n - Nhận diện đúng Bóng ma\n - Hoàn thành tất cả mục tiêu tùy chọn\n - Ghi lại bằng chứng về Bóng ma (ảnh, video hoặc âm thanh)
+PhotoCamDescription1	Bạn có thể dùng máy ảnh này để chụp ảnh bất kỳ bằng chứng nào tìm được. Nó chỉ gây nhiễu cho bóng ma trong lúc chụp ảnh, nên hãy cẩn thận khi quyết định bấm máy.\n\nMáy ảnh sẽ bật ngay khi bạn bước ra khỏi xe tải, sau đó Nhấn Dùng để chụp ảnh!
+PhotoCamDescription2	Với Máy ảnh kỹ thuật số này, bạn có thể chụp ảnh bằng chứng và thực thể siêu nhiên nhanh hơn nhiều so với cấp trước.\n\nThưởng theo cấp cho ảnh bằng chứng chụp bằng Máy ảnh cấp 2: $1
+PhotoCamDescription3	Máy ảnh cao cấp này có thời gian chờ giữa các lần chụp thấp nhất, giúp thu thập bằng chứng nhanh chóng. \n Ngoài ra, nó đã được sửa đổi để ít bị ảnh hưởng bởi các thực thể siêu nhiên gây nhiễu màn hình khi hiển hiện.\n\nThưởng theo cấp cho ảnh bằng chứng chụp bằng Máy ảnh cấp 3: $2
+VideoDescription1	Chiếc máy quay cổ điển này tuy cũ nhưng rất phù hợp để săn Quả cầu ma. \n Cầm lên, vào địa điểm và bắt đầu tìm kiếm một điểm sáng nhỏ nhảy múa trong phòng. Nhớ bật chế độ nhìn đêm trước!\n\nMáy quay sẽ bật ngay khi bạn bước ra khỏi xe tải, sau đó Giữ Dùng để quay video!
+VideoDescription2	Máy quay với màn hình chất lượng cao hơn, khả năng nhìn đêm tốt hơn và khả năng chống nhiễu siêu nhiên tốt hơn. Nó sẽ giúp việc tìm những Quả cầu ma lén lút dễ hơn một chút.\n\nThưởng theo cấp cho bằng chứng video quay bằng Máy quay cấp 2: $1
+VideoDescription3	Một máy quay cỡ lớn chuẩn điện ảnh, đeo vai và nặng, nhưng đáng giá vì khả năng quan sát được nâng cao.\n\nThưởng theo cấp cho bằng chứng video quay bằng Máy quay cấp 3: $2
+SoundRecorderDescription1	Dùng Máy ghi âm này để tìm và ghi lại âm thanh siêu nhiên trong quá trình điều tra. Những bản ghi thành công sẽ được thưởng thêm tiền khi kết thúc Hợp đồng. Bạn thậm chí có thể nghe lại âm thanh đã ghi trong Nhật ký!\n\nNhấn Dùng để bật Máy ghi âm, rồi Giữ Dùng để ghi âm thanh.
+SoundRecorderDescription2	Máy ghi âm này đã được nâng cấp với độ chính xác cao hơn, phạm vi tốt hơn và giao diện hiện đại. Nó sẽ giúp việc tìm các âm thanh siêu nhiên dễ dàng hơn!\n\nThưởng theo cấp cho bằng chứng âm thanh ghi bằng Máy ghi âm cấp 2: $1
+SoundRecorderDescription3	Khi được bật, máy ghi âm này cung cấp thêm thông tin về âm thanh siêu nhiên. Các chỉ báo hướng và phạm vi bổ sung giúp việc tìm và ghi âm siêu nhiên hiệu quả và thú vị hơn!\n\nThưởng theo cấp cho bằng chứng âm thanh ghi bằng Máy ghi âm cấp 3: $2
+Training_Orbs	Khi quay bằng chứng siêu nhiên bằng máy quay, điều tra viên thường thấy những đốm sáng khó giải thích trôi chậm qua thước phim. Chúng được gọi là Quả cầu ma!\n\n Để tìm chúng, <color=blue>Nhặt</color> Máy quay và bật Nhìn đêm bằng <color=green>Dùng</color>. Trong hợp đồng, bạn có thể <color=purple>Đặt</color> Máy quay xuống, và xem luồng camera từ xe tải an toàn.\n\n Tìm quanh phòng của bóng ma và xem có đốm sáng nhỏ nào đang chuyển động không. Nếu thấy một đốm, hãy đánh dấu trong <color=#200f00>Nhật ký</color>!\n\nTìm Quả cầu ma trong phòng tiếp theo, rồi <color=yellow>Giữ Dùng</color> để ghi bằng chứng về chúng bằng Máy quay!
+Controls_HoldUse	Giữ Dùng
+Journal2_Payments_Desc	Thưởng điều tra\n Hãy chắc chắn hoàn thành mục tiêu chính là tìm Loại bóng ma, vì việc này sẽ nhân đôi phần thưởng cho các mục tiêu tùy chọn, cộng thêm một khoản tiền nhỏ!\n \n Thưởng điều tra hoàn hảo\n Nếu bạn hoàn thành các mục trên, tất cả mục tiêu phụ, thu thập Xương và lấp đầy Nhật ký bằng Tư liệu độc đáo, bạn sẽ nhận được phần thưởng còn lớn hơn!\n \n Hệ số nhân thưởng\n Sau khi tổng phần thưởng được tính, chúng sẽ được nhân với hệ số độ khó của bạn. Độ khó càng cao, hệ số càng lớn!
+TwitchDrops_Connect	Kết nối
+Custom_Slot_LegacyColor	Màu huy hiệu Di sản
+Custom_Slot_LegacyColor_Desc	Chọn màu cho huy hiệu Di sản
+Custom_Slot_LegacyColor_Black	Đen
+Custom_Slot_LegacyColor_Black_Desc	Mở khóa khi đạt 0 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyColor_Green	Xanh lá
+Custom_Slot_LegacyColor_Green_Desc	Mở khóa khi đạt 10 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyColor_Teal	Xanh cổ vịt
+Custom_Slot_LegacyColor_Teal_Desc	Mở khóa khi đạt 20 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyColor_Cyan	Xanh lơ
+Custom_Slot_LegacyColor_Cyan_Desc	Mở khóa khi đạt 30 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyColor_Blue	Xanh dương
+Custom_Slot_LegacyColor_Blue_Desc	Mở khóa khi đạt 40 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyColor_Purple	Tím
+Custom_Slot_LegacyColor_Purple_Desc	Mở khóa khi đạt 50 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyColor_Red	Đỏ
+Custom_Slot_LegacyColor_Red_Desc	Mở khóa khi đạt 60 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyColor_Bronze	Đồng
+Custom_Slot_LegacyColor_Bronze_Desc	Mở khóa khi đạt 70 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyColor_Silver	Bạc
+Custom_Slot_LegacyColor_Silver_Desc	Mở khóa khi đạt 80 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyColor_Gold	Vàng
+Custom_Slot_LegacyColor_Gold_Desc	Mở khóa khi đạt 90 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyAccent	Điểm nhấn huy hiệu Di sản
+Custom_Slot_LegacyAccent_Desc	Chọn điểm nhấn cho huy hiệu Di sản
+Custom_Slot_LegacyAccent_Star	Điểm nhấn ngôi sao
+Custom_Slot_LegacyAccent_Star_Desc	Mở khóa khi đạt 1000 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyAccent_Candle	Điểm nhấn nến
+Custom_Slot_LegacyAccent_Candle_Desc	Mở khóa khi đạt 2000 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyAccent_Crucifix	Điểm nhấn thánh giá
+Custom_Slot_LegacyAccent_Crucifix_Desc	Mở khóa khi đạt 3000 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyAccent_Planchette	Điểm nhấn con trỏ Ouija
+Custom_Slot_LegacyAccent_Planchette_Desc	Mở khóa khi đạt 4000 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyAccent_Skull	Điểm nhấn đầu lâu
+Custom_Slot_LegacyAccent_Skull_Desc	Mở khóa khi đạt 5000 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyAccent_SummoningCircle	Điểm nhấn vòng triệu hồi
+Custom_Slot_LegacyAccent_SummoningCircle_Desc	Mở khóa khi đạt 10.000 Điểm di sản trước bản cập nhật Thăng thiên.
+Custom_Slot_LegacyAccent_ObakeHandprint	Điểm nhấn dấu tay Obake
+Custom_Slot_LegacyAccent_ObakeHandprint_Desc	Mở khóa khi đạt 15.000 Điểm di sản trước bản cập nhật Thăng thiên.
+Investigation_GhostOrbs	Chúng tôi đã thấy Quả cầu ma!
+Custom_GhostDesc	Buộc một loại bóng ma cụ thể xuất hiện
+CustomTooltip_ZeroMultiplier	Tiến trình bị tắt với hệ số x0. Mọi trang bị được bảo hiểm đầy đủ.
+Options_Toggle	Bật/tắt
+Monitor_Evidence	Bằng chứng
+Charm_6thAnniversary	Bùa Kỷ niệm 6 năm Phasmophobia
+Custom_Slot_Charm_6thAnniversary_Desc	Tham gia chiến dịch Twitch Drops Kỷ niệm 6 năm Phasmophobia.\n\nLưu ý: GHD không có liên hệ chính thức với nhóm này.
+PLEASE KEEP AT BOTTOM	DO NOT REMOVE
