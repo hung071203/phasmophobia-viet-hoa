@@ -31,11 +31,13 @@ def app_dir():
 
 
 def translations_dir():
-    # release/ ships translations/ next to the exe; running from source uses the repo root.
-    for c in (os.path.join(app_dir(), "translations"), os.path.join(app_dir(), "..", "translations")):
-        if os.path.isdir(c):
-            return c
-    raise RuntimeError("Không tìm thấy thư mục translations.")
+    # The exe bundles translations/ inside itself (PyInstaller unpacks it to _MEIPASS);
+    # running from source reads the repo root.
+    base = getattr(sys, "_MEIPASS", None) or os.path.join(app_dir(), "..")
+    path = os.path.join(base, "translations")
+    if not os.path.isdir(path):
+        raise RuntimeError("Không tìm thấy thư mục translations.")
+    return path
 
 
 SPEECH_SLOT = "Catalan"  # the speech model folder used by the replaced language slot

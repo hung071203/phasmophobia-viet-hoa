@@ -11,7 +11,7 @@ Bản việt hóa cho Phasmophobia, thay slot ngôn ngữ Catalan bằng tiếng
 
 ## Cài đặt
 
-1. Giữ `CaiDat-VietHoa-Phasmophobia.exe`, thư mục `translations\` và thư mục `speech\Catalan` ở cùng một chỗ.
+1. Giữ `CaiDat-VietHoa-Phasmophobia.exe` và thư mục `speech\Catalan` ở cùng một chỗ.
 2. Mở `CaiDat-VietHoa-Phasmophobia.exe`, kiểm tra đường dẫn game, rồi bấm **Cài đặt Việt hóa**.
    Trình cài đặt tự tạo bản việt hóa từ `resources.assets` gốc, sao lưu file gốc thành `resources.assets.orig` và thư mục `Catalan` gốc thành `Catalan.orig` trước khi thay.
 3. Trong game, vào **Options > Other > Language** và chọn **Catalan**. Nếu có mục **Text**, chọn Catalan ở đó nữa.

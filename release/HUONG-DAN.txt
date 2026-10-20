@@ -1,6 +1,6 @@
 Cách cài đặt Việt hóa Phasmophobia
 
-Giữ CaiDat-VietHoa-Phasmophobia.exe, thư mục translations\ và thư mục speech\Catalan cùng nhau.
+Giữ CaiDat-VietHoa-Phasmophobia.exe và thư mục speech\Catalan cùng nhau.
 Trình cài đặt tự tạo bản việt hóa từ file resources.assets gốc của game, không cần file nào khác.
 1. Mở CaiDat-VietHoa-Phasmophobia.exe, kiểm tra đường dẫn game, bấm "Cài đặt Việt hóa".
    Trình cài đặt sao lưu resources.assets gốc (resources.assets.orig) và thư mục Catalan gốc (Catalan.orig) trước khi thay.
