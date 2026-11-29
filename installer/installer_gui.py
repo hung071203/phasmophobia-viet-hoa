@@ -7,7 +7,9 @@ import threading
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
 
-from pipeline import build_vietnamese
+import json
+
+from pipeline import build_vietnamese, patch_fonts_file, set_game_root
 
 APP_TITLE = "Phasmophobia - Cài đặt Việt hóa"
 GUIDE_TEXT = (
@@ -23,7 +25,8 @@ DEFAULT_GAME = r"D:\Games\Phasmophobia v0.19.0.0 Online"
 GAME_DATA_SUBDIR = os.path.join("Phasmophobia_Data")
 TARGET_NAME = "resources.assets"
 BACKUP_NAME = "resources.assets.orig"
-MARKER_NAME = "resources.assets.viethoa"  # size of the file we installed; detects game updates
+MARKER_NAME = "viethoa-state.json"  # sizes of the files we installed; detects game updates
+LEGACY_MARKER = "resources.assets.viethoa"
 
 
 def write_error_log(text):
@@ -90,6 +93,29 @@ def restore_speech(data_dir):
         if os.path.isdir(slot):
             shutil.rmtree(slot)
         os.rename(backup, slot)
+
+
+def read_state(data_dir):
+    """{file name: size we installed}. Understands the older single-number marker too."""
+    path = os.path.join(data_dir, MARKER_NAME)
+    try:
+        with open(path, encoding="utf-8") as f:
+            return {k: int(v) for k, v in json.load(f).items()}
+    except (OSError, ValueError, AttributeError):
+        pass
+    try:
+        with open(os.path.join(data_dir, LEGACY_MARKER)) as f:
+            return {TARGET_NAME: int(f.read().strip())}
+    except (OSError, ValueError):
+        return {}
+
+
+def write_state(data_dir, state):
+    with open(os.path.join(data_dir, MARKER_NAME), "w", encoding="utf-8") as f:
+        json.dump(state, f)
+    legacy = os.path.join(data_dir, LEGACY_MARKER)
+    if os.path.isfile(legacy):
+        os.remove(legacy)
 
 
 def resolve_data_dir(game_dir):
@@ -169,6 +195,9 @@ class App(tk.Tk):
         else:
             self.progress.stop()
 
+    def _status(self, text):
+        self.after(0, lambda: self.status_var.set(text))
+
     def _run_in_thread(self, work, done_text):
         def runner():
             try:
@@ -212,28 +241,47 @@ class App(tk.Tk):
             if not os.path.isdir(speech_src()):
                 raise RuntimeError("Không tìm thấy thư mục speech/Catalan cạnh file cài đặt. "
                                    "Hãy giữ nguyên thư mục speech cùng chỗ với file exe.")
-            target = os.path.join(data, TARGET_NAME)
-            backup = os.path.join(data, BACKUP_NAME)
+            set_game_root(os.path.dirname(data))  # GameAssembly.dll lives next to Phasmophobia_Data
             marker = os.path.join(data, MARKER_NAME)
-            # If the game updated since our last install, resources.assets is no longer the
-            # file we wrote, so the old backup is stale: take the current file as the original.
-            if os.path.isfile(backup) and os.path.isfile(marker):
-                try:
-                    installed_size = int(open(marker).read().strip())
-                except ValueError:
-                    installed_size = -1
-                if os.path.getsize(target) != installed_size:
-                    os.remove(backup)
-            # Build from the original: the backup if we made one, otherwise the file as it is now.
-            original = backup if os.path.isfile(backup) else target
+            state = read_state(data)
+            # If the game updated since our last install, those files are no longer the ones we
+            # wrote, so their backups are stale: take the current files as the originals.
+            for name, size in list(state.items()):
+                target = os.path.join(data, name)
+                if os.path.isfile(target) and os.path.getsize(target) != size:
+                    for stale in state:
+                        old = os.path.join(data, stale + ".orig")
+                        if os.path.isfile(old):
+                            os.remove(old)
+                    state = {}
+                    break
+
+            candidates = [TARGET_NAME] + sorted(
+                n for n in os.listdir(data)
+                if (n.startswith("sharedassets") and n.endswith(".assets")) or n == "globalgamemanagers.assets")
+            built = {}
             with tempfile.TemporaryDirectory() as tmp:
-                built = os.path.join(tmp, TARGET_NAME)
-                build_vietnamese(original, translations_dir(), built)
-                if not os.path.isfile(backup):
-                    shutil.copy2(target, backup)
-                shutil.copy2(built, target)
-            with open(marker, "w") as f:
-                f.write(str(os.path.getsize(target)))
+                for i, name in enumerate(candidates, 1):
+                    target = os.path.join(data, name)
+                    backup = target + ".orig"
+                    # Build from the original: the backup if we made one, otherwise the file as it is now.
+                    original = backup if os.path.isfile(backup) else target
+                    out = os.path.join(tmp, name)
+                    self._status(f"Đang xử lý {name} ({i}/{len(candidates)})...")
+                    if name == TARGET_NAME:
+                        build_vietnamese(original, translations_dir(), out)
+                        built[name] = out
+                    elif patch_fonts_file(original, out):
+                        built[name] = out
+                self._status("Đang ghi vào thư mục game...")
+                for name, out in built.items():
+                    target = os.path.join(data, name)
+                    backup = target + ".orig"
+                    if not os.path.isfile(backup):
+                        shutil.copy2(target, backup)
+                    shutil.copy2(out, target)
+                    state[name] = os.path.getsize(target)
+            write_state(data, state)
             install_speech(data)
 
         self._run_in_thread(work, "Đã cài đặt Việt hóa. Hãy khởi động lại game.")
@@ -248,15 +296,16 @@ class App(tk.Tk):
 
         def work():
             data = self._data_dir_or_fail()
-            target = os.path.join(data, TARGET_NAME)
-            backup = os.path.join(data, BACKUP_NAME)
-            if not os.path.isfile(backup):
+            backups = [n for n in os.listdir(data) if n.endswith(".assets.orig")]
+            if not backups:
                 raise RuntimeError("Không có bản sao lưu để khôi phục.")
-            # Same folder, so this is a rename: instant, needs no extra space, and leaves no .orig behind.
-            os.replace(backup, target)
-            marker = os.path.join(data, MARKER_NAME)
-            if os.path.isfile(marker):
-                os.remove(marker)
+            for name in backups:
+                # Same folder, so this is a rename: instant, needs no extra space, leaves no .orig behind.
+                os.replace(os.path.join(data, name), os.path.join(data, name[:-len(".orig")]))
+            for n in (MARKER_NAME, LEGACY_MARKER):
+                path = os.path.join(data, n)
+                if os.path.isfile(path):
+                    os.remove(path)
             restore_speech(data)
 
         self._run_in_thread(work, "Đã khôi phục bản gốc.")

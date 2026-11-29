@@ -6,7 +6,7 @@ Bản việt hóa cho Phasmophobia, thay slot ngôn ngữ Catalan bằng tiếng
 
 - Windows.
 - Bản Phasmophobia hợp lệ của bạn. Repo này không chứa file nào của game.
-- Khoảng 1.2 GB dung lượng trống tạm thời khi cài.
+- Khoảng 1.6 GB dung lượng trống tạm thời khi cài.
 - Micro được đặt làm thiết bị mặc định của Windows nếu muốn dùng nhận diện giọng nói.
 
 ## Cài đặt
@@ -29,7 +29,7 @@ Mở trình cài đặt và bấm **Khôi phục bản gốc**. Trình cài đ�
 
 ## Lưu ý
 
-- **Font**: các ký tự tiếng Việt (ơ ư đ ạ ế ụ ...) phải có trong font TextMeshPro của ngôn ngữ này. Chưa kiểm chứng được. Nếu trong game hiện ô vuông thì font cần được thay.
+- **Font**: font chữ viết tay của game (Caveat, Kalam, Neucha...) không có sẵn nhiều chữ tiếng Việt như ơ ư ạ ả ấ ầ ằ ặ ệ ỉ. Khi cài, trình cài đặt (1) ghép các chữ còn thiếu vào font nhúng trong game, từ chính chữ cái và dấu của font đó nên giữ nguyên kiểu chữ, và (2) chuyển các font TextMeshPro dạng tĩnh sang dạng dynamic để game tự vẽ các chữ này khi cần. Các file `.assets` bị sửa được sao lưu thành `.orig`. Vì phải nhúng các atlas font vào file, `resources.assets` sẽ nặng hơn khoảng 230 MB và cần khoảng 1.6 GB trống tạm thời khi cài. Dấu có thể lệch nhẹ ở vài chữ. Nếu còn thấy chữ lỗi, hãy chụp ảnh gửi kèm chỗ hiển thị.
 - **Giọng nói**: model là Vosk `vosk-model-small-vn-0.4`, độ chính xác còn hạn chế (WER khoảng 15.7% trên bộ test của model). Các câu thoại giọng nói đã được dịch nhưng có thể không nhận diện hết.
 - **Câu đố búp bê Alan Wake** (`AlanWake_DollPuzzle_Poem1-3`) được giữ nguyên tiếng Anh để không làm sai manh mối.
 - **Khi game cập nhật**, file `resources.assets` bị ghi đè nên bản việt hóa mất. Chạy lại trình cài đặt: nó nhận ra game đã đổi file và tự làm mới bản sao lưu. Các chuỗi mới mà bản cập nhật thêm vào chỉ được dịch khi repo có bản dịch tương ứng, nếu không sẽ hiện tiếng Catalan.

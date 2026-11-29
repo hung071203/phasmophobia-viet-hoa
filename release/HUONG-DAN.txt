@@ -4,7 +4,7 @@ Giữ CaiDat-VietHoa-Phasmophobia.exe và thư mục speech\Catalan cùng nhau.
 Trình cài đặt tự tạo bản việt hóa từ file resources.assets gốc của game, không cần file nào khác.
 1. Mở CaiDat-VietHoa-Phasmophobia.exe, kiểm tra đường dẫn game, bấm "Cài đặt Việt hóa".
    Trình cài đặt sao lưu resources.assets gốc (resources.assets.orig) và thư mục Catalan gốc (Catalan.orig) trước khi thay.
-   Cần khoảng 1.2 GB dung lượng trống tạm thời.
+   Cần khoảng 1.6 GB dung lượng trống tạm thời.
 2. Trong game: Options > Other > Language > chọn Catalan (Text cũng chọn Catalan nếu có).
 3. Tên hiển thị có thể vẫn là "Catalan". Khởi động lại game sau khi cài.
 Nhận diện giọng nói: dùng model Vosk tiếng Việt (thay cho model Catalan). Cần micro và đặt đúng micro mặc định của Windows.
