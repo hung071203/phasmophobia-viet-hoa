@@ -11,13 +11,13 @@ from collections import defaultdict
 
 import UnityPy
 
-LOC_PATH_ID = 3672  # TextAsset `localisation` in resources.assets
+LOC_NAME = "localisation"  # TextAsset in resources.assets (path ID changes between game updates)
 TARGET_COL = "ca"  # Catalan slot (enum 26) is replaced by Vietnamese
 
 
 def _localisation_obj(env):
     for obj in env.objects:
-        if obj.path_id == LOC_PATH_ID and obj.type.name == "TextAsset":
+        if obj.type.name == "TextAsset" and obj.read().m_Name == LOC_NAME:
             return obj
     raise RuntimeError("Không tìm thấy TextAsset localisation trong resources.assets.")
 

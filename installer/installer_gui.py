@@ -22,6 +22,7 @@ DEFAULT_GAME = r"D:\Games\Phasmophobia v0.19.0.0 Online"
 GAME_DATA_SUBDIR = os.path.join("Phasmophobia_Data")
 TARGET_NAME = "resources.assets"
 BACKUP_NAME = "resources.assets.orig"
+MARKER_NAME = "resources.assets.viethoa"  # size of the file we installed; detects game updates
 
 
 def app_dir():
@@ -47,10 +48,16 @@ LANGUAGE_MODELS = os.path.join("StreamingAssets", "LanguageModels")
 
 def speech_src():
     # Vietnamese Vosk model, already laid out as the Catalan slot folder
-    return os.path.join(app_dir(), "speech", SPEECH_SLOT)
+    path = os.path.join(app_dir(), "speech", SPEECH_SLOT)
+    if not os.path.isdir(path) and not getattr(sys, "frozen", False):
+        path = os.path.join(app_dir(), "..", "release", "speech", SPEECH_SLOT)  # running from source
+    return path
 
 
 def install_speech(data_dir):
+    if not os.path.isdir(speech_src()):
+        raise RuntimeError("Không tìm thấy thư mục speech/Catalan cạnh file cài đặt. "
+                           "Hãy giữ nguyên thư mục speech cùng chỗ với file exe.")
     models = os.path.join(data_dir, LANGUAGE_MODELS)
     slot = os.path.join(models, SPEECH_SLOT)
     backup = os.path.join(models, SPEECH_BACKUP)
@@ -154,7 +161,8 @@ class App(tk.Tk):
                 work()
                 self.after(0, lambda: self._finish(done_text, None))
             except Exception as e:  # show any failure to the user
-                self.after(0, lambda: self._finish(None, str(e)))
+                msg = f"{type(e).__name__}: {e}"
+                self.after(0, lambda: self._finish(None, msg))
 
         self._set_busy(True, "Đang xử lý, vui lòng chờ...")
         threading.Thread(target=runner, daemon=True).start()
@@ -184,8 +192,21 @@ class App(tk.Tk):
 
         def work():
             data = self._data_dir_or_fail()
+            if not os.path.isdir(speech_src()):
+                raise RuntimeError("Không tìm thấy thư mục speech/Catalan cạnh file cài đặt. "
+                                   "Hãy giữ nguyên thư mục speech cùng chỗ với file exe.")
             target = os.path.join(data, TARGET_NAME)
             backup = os.path.join(data, BACKUP_NAME)
+            marker = os.path.join(data, MARKER_NAME)
+            # If the game updated since our last install, resources.assets is no longer the
+            # file we wrote, so the old backup is stale: take the current file as the original.
+            if os.path.isfile(backup) and os.path.isfile(marker):
+                try:
+                    installed_size = int(open(marker).read().strip())
+                except ValueError:
+                    installed_size = -1
+                if os.path.getsize(target) != installed_size:
+                    os.remove(backup)
             # Build from the original: the backup if we made one, otherwise the file as it is now.
             original = backup if os.path.isfile(backup) else target
             with tempfile.TemporaryDirectory() as tmp:
@@ -194,6 +215,8 @@ class App(tk.Tk):
                 if not os.path.isfile(backup):
                     shutil.copy2(target, backup)
                 shutil.copy2(built, target)
+            with open(marker, "w") as f:
+                f.write(str(os.path.getsize(target)))
             install_speech(data)
 
         self._run_in_thread(work, "Đã cài đặt Việt hóa. Hãy khởi động lại game.")

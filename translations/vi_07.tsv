@@ -1,0 +1,377 @@
+Evidence_Doll	Giọng búp bê
+Investigation_Doll	Điều gì khiến nó lên tiếng?
+Custom_Shirt_CrimsonEye26Twitch	Áo thun sùng bái
+Custom_Shirt_CrimsonEye26Twitch_Desc	Tham gia chiến dịch Twitch Drops của Mắt đỏ thẫm 2026.
+Custom_Shirt_CrimsonEye26	Áo thun Mắt đỏ thẫm 2026
+Custom_Shirt_CrimsonEye26_Desc	Hoàn thành Mục tiêu cá nhân #1 trong Mắt đỏ thẫm 2026.
+ID_Halloween26	Kẻ quan sát
+Custom_Slot_IDBadge_CrimsonEye26_Desc	Thẻ 1: Giúp hoàn thành Mục tiêu cộng đồng #1 trong Mắt đỏ thẫm 2026.\n\nThẻ 2: Giúp hoàn thành Mục tiêu cộng đồng #2 trong Mắt đỏ thẫm 2026.
+Custom_Slot_SpecialBadge_CrimsonEye26_Desc	Huy hiệu 1: Giúp hoàn thành Mục tiêu cộng đồng #1 trong Mắt đỏ thẫm 2026.\n\nHuy hiệu 2: Giúp hoàn thành Mục tiêu cộng đồng #2 trong Mắt đỏ thẫm 2026.
+Custom_Slot_Charm_CrimsonEye26	Mắt đỏ thẫm 2026
+Custom_Slot_Charm_CrimsonEye26_Desc	Giúp hoàn thành Mục tiêu cộng đồng #2 trong Mắt đỏ thẫm 2026.
+Custom_Shirt_CrimsonEye26	Áo thun Mắt đỏ thẫm 2026
+Custom_Shirt_CrimsonEye26_Desc	Hoàn thành Mục tiêu cá nhân #1 trong Mắt đỏ thẫm 2026.
+Leaflet_CrimsonEye26_Title	Mắt đỏ thẫm
+Leaflet_CrimsonEye26_Desc	Trăng máu đang đến gần. Hội Mắt đỏ thẫm dựng các bàn thờ để tôn kính... Và GHD dùng chúng để thúc đẩy nghiên cứu. Thu thập đủ phát hiện, bạn có thể được thưởng.
+Leaflet_CrimsonEye26_Req	Với tư cách cộng đồng:\n \n - Nhận diện đúng bóng ma\n - Hoàn thành mục tiêu tùy chọn\n - Tương tác với các Bàn thờ trăng bạn tìm thấy
+Leaflet_CrimsonEye26_Locations	Mỗi ngày Trăng máu sẽ chiếm lấy những địa điểm khác nhau!
+Leaflet_CrimsonEye26_Rewards1	Trang phục Mắt đỏ thẫm
+Leaflet_CrimsonEye26_Rewards2	Bùa Mắt đỏ thẫm 2026
+Leaflet_CrimsonEye26_Rewards3	Thẻ ID và huy hiệu Kẻ quan sát
+Leaflet_CrimsonEye26_Rewards4	Thẻ ID và huy hiệu Kẻ quan sát phủ kim
+Graphics_PresetTitle	Cấu hình chất lượng có sẵn
+Graphics_UpscalingMode	Chế độ nâng độ phân giải
+Graphics_STP	Hậu xử lý không gian-thời gian
+Graphics_ColorBlindMode	Chế độ mù màu
+Graphics_Protanomaly	Dị thường sắc đỏ
+Graphics_Deuteranomaly	Dị thường sắc lục
+Graphics_Tritanopia	Mù màu lam
+Graphics_Tritanomaly	Dị thường sắc lam
+Graphics_Achromatopsia	Mù màu hoàn toàn
+Graphics_Achromatomaly	Dị thường sắc toàn phần
+Splash_AnyKey_PS5_PSVR	Nhìn thẳng phía trước và nhấn [KeyInput-icon] để tiếp tục
+Graphics_Extreme	Cực cao
+Graphics_Custom	Tùy chỉnh
+VoiceRecognition_WeatherWind	Có gió
+VoiceRecognition_WeatherWind	Tôi muốn có gió@Tôi ước trời có gió
+SoundRecorderLore2	Máy ghi âm hiệu riêng của Ghost Huntin’ Distribution. Hiệu quả hơn bản tiền nhiệm, màn hình kỹ thuật số và giao diện mới giúp việc săn những âm thanh rùng rợn dễ dàng hơn.
+ParamicDescription2	Chúng tôi đã nâng cấp micro parabol này với vài cải tiến: cảm biến tốt hơn và một màn hình nhỏ.\n Khi bật, bạn sẽ nghe được âm thanh ở xa, đồng thời xem được mức độ lớn của âm thanh đó.
+FirelightLore3	Trông có vẻ cũ, nhưng chiếc đèn lồng chạy xăng này là đèn lửa đáng tin cậy nhất mà chúng tôi từng tìm thấy, có thể cháy liên tục hàng giờ.
+CrucifixLore2	Được nâng cấp từ gỗ lên gang, cây thánh giá này mang lại sự phòng thủ đáng tin cậy hơn nhiều.
+Graphics_LiveFeed	Hình ảnh camera trực tiếp
+Menu_InviteFriends	Mời bạn bè
+Error_Disconnected	Bạn đã bị ngắt kết nối do lỗi kết nối mạng.\n\nHãy kiểm tra kết nối mạng trước khi tiếp tục.
+Error_UGSConsoleXBL	Không thể kết nối với Unity Gaming Services.\n\nHãy kiểm tra kết nối mạng và khởi động lại game.
+Investigation_Fire_Extinguish3	Ngọn lửa bỗng tắt ngúm...
+Accessibility_ReticleColor	Màu tâm ngắm
+Graphics_EyeAdaption	Thích nghi thị giác
+Calibration_Description_PSVR	Giữ nút L2 hoặc R2 trong 2 giây để hiệu chỉnh.
+ContractBoard_MapUnlock_Level1	Cấp 1
+ContractBoard_MapUnlock_Level2	Cấp 2
+ContractBoard_MapUnlock_Level3	Cấp 3
+ContractBoard_MapUnlock_Level4	Cấp 4
+ContractBoard_MapUnlock_Level5	Cấp 5
+ContractBoard_MapUnlock_Level6	Cấp 6
+ContractBoard_MapUnlock_Level7	Cấp 7
+ContractBoard_MapUnlock_Level8	Cấp 8
+ContractBoard_MapUnlock_Level9	Cấp 9
+ContractBoard_MapUnlock_Level10	Cấp 10
+ContractBoard_MapUnlock_Level11	Cấp 11
+ContractBoard_MapUnlock_Level12	Cấp 12
+ContractBoard_MapUnlock_Level13	Cấp 13
+ContractBoard_MapUnlock_Level14	Cấp 14
+ContractBoard_MapUnlock_Level15	Cấp 15
+ContractBoard_MapUnlock_Level16	Cấp 16
+ContractBoard_MapUnlock_Level17	Cấp 17
+Other_Surround	Âm thanh vòm
+Other_NoDevice	Không có thiết bị
+SeasonalGuide_Title1	Sự kiện
+SeasonalGuide_Title2	Hướng dẫn
+Truck_TeamSanity	Tinh thần đội
+Other_ComingSoon	Sắp ra mắt
+Button_Press	Nhấn
+Button_Hold	Giữ
+Button_Use	Dùng
+Button_Tap	Chạm
+Button_Click	Nhấp
+Button_Move	Di chuyển
+Error_ClientTimeout	Không thể kết nối với máy chủ do hết thời gian chờ kết nối. Hãy kiểm tra kết nối mạng trước khi tiếp tục.
+Error_MultiplayerNeedsPremiumPSN	Cần có PlayStation®Plus để chơi trực tuyến.
+Error_JoinFailure	Không thể vào game khi một Cuộc điều tra săn ma đang diễn ra. Vui lòng thử lại sau khi phiên game kết thúc.
+Error_DisconnectedXBL	Bạn đã bị ngắt kết nối do lỗi kết nối mạng.\n\nHãy kiểm tra kết nối mạng trước khi tiếp tục.
+Options_Controls_Mouse	Chuột
+Options_Controls_Keyboard	Bàn phím
+Options_Controls_LeftButton	Chuột trái
+Options_Controls_RightButton	Chuột phải
+Options_Controls_ScrollWheel	Con lăn chuột
+Options_Controls_Space	Space
+Options_Controls_Enter	Enter
+Options_Controls_Shift	Shift
+Options_Controls_PressAnyKey	Nhấn phím bất kỳ
+Options_Controls_WaitingForAxis	Đang gán '[x]'. Đang chờ tín hiệu trục...
+Options_Controls_WaitingForButton	Đang chờ tín hiệu nút bấm...
+Options_Controls_TapLMB	Chạm chuột trái
+Options_Controls_TapRMB	Chạm chuột phải
+Options_Controls_TapScrollWheel	Chạm con lăn chuột
+Options_Controls_TapSpace	Chạm Space
+Options_Controls_TapEnter	Chạm Enter
+Options_Controls_TapShift	Chạm Shift
+Options_Controls_TapCtrl	Chạm Ctrl
+Options_Controls_HoldLMB	Giữ chuột trái
+Options_Controls_HoldRMB	Giữ chuột phải
+Options_Controls_HoldScrollWheel	Giữ chuột giữa
+Options_Controls_HoldSpace	Giữ Space
+Options_Controls_HoldEnter	Giữ Enter
+Options_Controls_HoldShift	Giữ Shift
+Options_Controls_HoldCtrl	Giữ Ctrl
+Options_Controls_WaitingForInput	Đang chờ nhập liệu
+Options_Controls_TapLeftShift	Chạm Shift trái
+Options_Controls_TapRightShift	Chạm Shift phải
+Options_Controls_HoldLeftShift	Giữ Shift trái
+Options_Controls_HoldRightShift	Giữ Shift phải
+TwitchDrops_Disconnect	Ngắt kết nối
+Equipment_DowsingRods	Que dò mạch
+DowsingRodsLore1	Que dò mạch cơ bản làm từ gỗ và đồng, dùng để giúp định vị Xương. Bộ này có phạm vi dò nhỏ hơn các bậc khác, nhưng vẫn làm được việc... Chúng đặc biệt tiện để thu hẹp vị trí của Xương ở những địa điểm lớn.
+DowsingRodsDescription1	Đứng yên và nhìn quanh khi cầm que. Que sẽ chéo vào nhau khi bạn hướng về phía gần đúng của Xương! Khi bạn đã ở đúng phòng, que sẽ luôn chéo nhau dù bạn quay về hướng nào.
+DowsingRodsLore2	Làm từ đồng chất lượng cao, những chiếc que này nhạy hơn trong việc bắt sóng thế giới siêu nhiên... Độ chính xác và phạm vi dường như cao hơn bản gỗ.
+DowsingRodsDescription2	Ngoài việc chỉ hướng chung của Xương, những chiếc que này còn gợi ý bạn có đang ở đúng tầng hay không! Nếu bạn ở ngay trên hoặc ngay dưới Xương, que sẽ nghiêng về phía sàn hoặc trần tương ứng. Nếu bạn ở xa Xương, que sẽ ngừng nghiêng.\n\nKhi đã ở đúng tầng, que sẽ ngừng nghiêng. Hãy đứng yên khi sử dụng!
+DowsingRodsLore3	Que dò mạch làm thủ công, với dây đồng quấn thêm và đính pha lê. Vừa đẹp vừa hữu dụng!
+DowsingRodsDescription3	Những chiếc que này chỉ ra chính xác hướng của Xương và có phạm vi lớn hơn nhiều. Chúng cũng cho biết Xương nằm ở tầng trên hay tầng dưới bạn, bằng cách nghiêng về phía trần hoặc sàn (trừ khi bạn đã đến đúng tầng). Lưu ý: que chỉ nghiêng khi bạn ở ngay trên hoặc ngay dưới Xương.\n\nHãy đi bộ khi sử dụng để xác định hướng của Xương.
+Journal_GhostCommunication_Title	Giao tiếp với bóng ma
+Journal_GhostCommunication_Desc	Đây là danh sách các câu chúng tôi đã phát hiện sẽ khiến bóng ma phản ứng:\n\nBạn có thể nói chuyện với chúng tôi không\nMở một cánh cửa\nCho chúng tôi một dấu hiệu\nHãy cho chúng tôi thấy sự hiện diện của bạn\nNém một thứ gì đó\nBật cái này lên\nTắt cái này đi\nĐóng một cánh cửa
+Journal_GhostCommunication_Desc2	Ngoài ra còn có những câu riêng dùng cho Hộp thần giao, Bảng cầu cơ và Bàn tay khỉ.
+VoiceRecognition_Presence	Sự hiện diện
+VoiceRecognition_Interaction	Tương tác
+VoiceRecognition_Environment	Môi trường
+VoiceRecognition_Doors	Cửa
+VoiceRecognition_Lights&Objects	Đèn & Vật thể
+Controls_OpenVoiceCommands	Mở lệnh giọng nói
+SoundSensorDescription1	Đặt các cảm biến âm thanh này ở những nơi bạn muốn theo dõi mọi tương tác âm thanh.\n Sau khi đặt, hãy quay lại Xe tải, bạn có thể nghe phát lại từ xa trong khi xem màn hình Cảm biến âm thanh để biết có cảm biến nào nhận được tín hiệu không.\n\nHãy kiểm tra Bản đồ trong Xe tải để tìm các biểu tượng nhấp nháy gần Cảm biến âm thanh. Chúng cho biết vị trí của âm thanh. Nếu âm thanh lặp lại, hiệu ứng nhấp nháy cũng sẽ lặp lại. Điều này có thể giúp xác định tốc độ di chuyển của bóng ma!
+SoundSensorDescription2	Cảm biến âm thanh này đã được cải tiến với ba cỡ khác nhau, có thể chuyển bằng nút kích cỡ trên màn hình Cảm biến âm thanh trong xe tải.\n\nSau khi đặt cảm biến, hãy kiểm tra Bản đồ trong Xe tải để tìm các biểu tượng nhấp nháy gần Cảm biến âm thanh. Chúng cho biết vị trí của âm thanh. Nếu âm thanh lặp lại, hiệu ứng nhấp nháy cũng sẽ lặp lại. Điều này có thể giúp xác định tốc độ di chuyển của bóng ma!
+SoundSensorDescription3	Chân ba có các khớp xoay, cho phép bạn Tương tác để đổi hình dạng của Cảm biến âm thanh.\n Mỗi hình dạng được biểu thị bằng hướng mà các micro quay về: \n Hướng trước: Hình nón / Hướng ra ngoài: Hai bên / Hướng vào trong: Hình cầu\n\nSau khi đặt cảm biến, hãy kiểm tra Bản đồ trong Xe tải để tìm các biểu tượng nhấp nháy gần Cảm biến âm thanh. Chúng cho biết vị trí của âm thanh. Nếu âm thanh lặp lại, hiệu ứng nhấp nháy cũng sẽ lặp lại. Điều này có thể giúp xác định tốc độ di chuyển của bóng ma!
+Leaflet_Apoc1_Req	Ở chế độ một người chơi, trong một Hợp đồng, hoàn thành tất cả những điều sau với hệ số thưởng từ 6x trở lên và sống sót:\n - Nhận diện thành công bóng ma\n - Hoàn thành tất cả mục tiêu tùy chọn\n - Ghi lại bằng chứng về chính bóng ma (ảnh, video hoặc Bằng chứng âm thanh)
+Leaflet_Apoc2_Req	Ở chế độ một người chơi, trong một Hợp đồng, hoàn thành tất cả những điều sau với hệ số thưởng từ 10x trở lên và sống sót:\n - Nhận diện thành công bóng ma\n - Hoàn thành tất cả mục tiêu tùy chọn\n - Ghi lại bằng chứng về chính bóng ma (ảnh, video hoặc Bằng chứng âm thanh)
+Leaflet_Apoc3_Req	Ở chế độ một người chơi, trong một Hợp đồng, hoàn thành tất cả những điều sau với hệ số thưởng 15x và sống sót:\n - Nhận diện thành công bóng ma\n - Hoàn thành tất cả mục tiêu tùy chọn\n - Ghi lại bằng chứng về chính bóng ma (ảnh, video hoặc Bằng chứng âm thanh)
+Character_Hair_Male_5	Đầu cắt cua cỡ 0
+Character_Hair_Desc_Male_5	Cạo rất, rất sát.
+Cosmetic_Hat_GHD	Mũ lưỡi trai GHD
+Cosmetic_Hat_MapleLodgeCap	Mũ lưỡi trai Maple Lodge
+Cosmetic_Hat_MapleLodgeCap_Desc	Chiếc mũ lưu niệm niềm vui cắm trại (và việc hạn chế nước nóng).
+Cosmetic_Sweater_Patterned	Áo len họa tiết
+Cosmetic_Sweater_Patterned_Desc	Giữ ấm khi điều tra... Giờ có cả chấm bi hoặc sọc!
+Cosmetic_RingPlacement_Left	Tay trái
+Cosmetic_RingPlacement_Right	Tay phải
+Cosmetic_Placement_Left	Trái
+Cosmetic_Placement_Right	Phải
+Cosmetic_Placement_Center	Giữa
+Cosmetic_Placement	Vị trí
+Cosmetic_Ring_PlainBand	Nhẫn trơn
+Cosmetic_Ring_PlainBand_Desc	Một chiếc nhẫn tối giản, gọn gàng.
+Cosmetic_Ring_SquareEmerald	Nhẫn ngọc lục bảo
+Cosmetic_Ring_SquareEmerald_Desc	Nhẫn trơn đính viên ngọc lục bảo cắt vuông.
+Cosmetic_Ring_Ruby	Nhẫn ruby
+Cosmetic_Ring_Ruby_Desc	Nhẫn trơn đính viên ruby cắt hình bầu dục.
+Cosmetic_Ring_OrnateBand	Nhẫn Celtic
+Cosmetic_Ring_OrnateBand_Desc	Chiếc nhẫn cổ điển khắc nút thắt Celtic cầu kỳ.
+Cosmetic_Ring_Braid	Nhẫn bện
+Cosmetic_Ring_Braid_Desc	Chiếc nhẫn tinh tế với thiết kế xoắn.
+Cosmetic_Ring_LeafMotif	Nhẫn họa tiết lá
+Cosmetic_Ring_LeafMotif_Desc	Chiếc nhẫn thanh mảnh với họa tiết lá sồi.
+Cosmetic_Ring_CurvedBypass	Nhẫn bypass cong
+Cosmetic_Ring_CurvedBypass_Desc	Một chiếc nhẫn mảnh với các cạnh uốn vòng.
+Cosmetic_Ring_WavyBand	Nhẫn lượn sóng
+Cosmetic_Ring_WavyBand_Desc	Chiếc nhẫn độc đáo với dáng lượn sóng nhẹ và bề mặt có kết cấu nhẹ.
+Cosmetic_Glasses_FullRimmedSquare	Kính vuông gọng đầy
+Cosmetic_Glasses_FullRimmedSquare_Desc	Giúp mọi thứ rõ nét.
+Cosmetic_Glasses_SemiRimlessRounded	Kính tròn gọng nửa
+Cosmetic_Glasses_SemiRimlessRounded_Desc	Kính phong cách thực dụng.
+Cosmetic_Glasses_SlimFramedRound	Kính tròn gọng mảnh
+Cosmetic_Glasses_SlimFramedRound_Desc	Kính phong cách mọt sách.
+Cosmetic_Glasses_SlimFramedAviator	Kính phi công gọng mảnh
+Cosmetic_Glasses_SlimFramedAviator_Desc	Kính phong cách cổ điển.
+Cosmetic_Necklace_Beaded	Vòng cổ hạt
+Cosmetic_Necklace_Beaded_Desc	Một chiếc vòng cổ hạt đơn giản.
+Cosmetic_Necklace_Pearl	Vòng cổ ngọc trai
+Cosmetic_Necklace_PearlDesc	Một chiếc vòng cổ ngọc trai vượt thời gian.
+Cosmetic_Piercing_Plug_Ear	Khuyên tai nong
+Cosmetic_Piercing_Plug_Ear_Desc	Khuyên nong dùng hằng ngày.
+Cosmetic_Piercing_Ring_Ear	Khuyên tai vòng
+Cosmetic_Piercing_Ring_Ear_Desc	Khuyên vòng cổ điển.
+Cosmetic_Piercing_Stud_Ear	Khuyên tai nụ
+Cosmetic_Piercing_Stud_Ear_Desc	Khuyên nụ tiêu chuẩn.
+Cosmetic_Piercing_Ring_Brow	Khuyên lông mày vòng
+Cosmetic_Piercing_Ring_Brow_Desc	Làm người khác nhướng mày với chiếc khuyên vòng này.
+Cosmetic_Piercing_Double_Stud_Brow	Khuyên lông mày thanh
+Cosmetic_Piercing_Double_Stud_Brow_Desc	Nâng tầm phong cách với chiếc khuyên thanh này.
+Cosmetic_Piercing_Stud_Mouth	Khuyên môi nụ
+Cosmetic_Piercing_Stud_Mouth_Desc	Hóa thân thành Điều tra viên "ngầu" với một chiếc khuyên môi.
+Cosmetic_Piercing_Ring_Nose	Khuyên mũi vòng
+Cosmetic_Piercing_Ring_Nose_Desc	Cho lũ ma thấy gu thời trang của bạn với khuyên mũi... hoặc hai chiếc!
+Cosmetic_Piercing_Stud_Nose	Khuyên mũi nụ
+Cosmetic_Piercing_Stud_Nose_Desc	Thêm món này để tạo điểm nhấn nhỏ mà ấn tượng cho phong cách của bạn!
+Cosmetic_FacialHair_Mustache	Ria mép
+Cosmetic_FacialHair_Mustache_Desc	Có ria mép thì tháng nào cũng là Movember!
+Cosmetic_FacialHair_PaintersBrushMustache	Ria cọ vẽ
+Cosmetic_FacialHair_PaintersBrushMustache_Desc	Vẽ nên bức tranh của sự tinh tế.
+Cosmetic_FacialHair_ShortBeard	Râu ngắn
+Cosmetic_FacialHair_ShortBeard_Desc	Bộ râu gọn gàng, chỉn chu.
+Cosmetic_FacialHair_MediumBeard	Râu vừa
+Cosmetic_FacialHair_MediumBeard_Desc	Bộ râu đầy đặn với hai bên được tỉa gọn.
+Cosmetic_FacialHair_LongBeard	Râu dài
+Cosmetic_FacialHair_LongBeard_Desc	Bộ râu không chịu khuất phục.
+Cosmetic_FacialHair_Goatee	Râu dê
+Cosmetic_FacialHair_Goatee_Desc	Bộ râu nhỏ hơn tập trung quanh cằm.
+Cosmetic_FacialHair_Sideburns	Tóc mai
+Cosmetic_FacialHair_Sideburns_Desc	Giữ hai bên mặt luôn ấm áp.
+Cosmetic_FacialHair_Stubble	Râu lún phún
+Cosmetic_FacialHair_Stubble_Desc	Cái bóng ngắn, ráp của bộ râu đã từng có.
+Cosmetic_Innerwear_Tanktop	Áo ba lỗ
+Cosmetic_Innerwear_Tanktop_Desc	Lý tưởng cho thời tiết ấm, hoặc để mặc lớp trong.
+Cosmetic_Innerwear_VNeck	Áo thun cổ chữ V
+Cosmetic_Innerwear_VNeck_Desc	Món đồ cơ bản hoàn hảo trong tủ quần áo.
+Cosmetic_Innerwear_LongSleeveThermal	Áo giữ nhiệt dài tay
+Cosmetic_Innerwear_LongSleeveThermal_Desc	Giữ ấm cho bạn, kể cả khi bóng ma hạ nhiệt độ xuống.
+Cosmetic_Innerwear_HenleyShirt	Áo henley
+Cosmetic_Innerwear_HenleyShirt_Desc	Áo không cổ có hàng nút, giúp bạn trông thoải mái dù Tinh thần đã về không.
+Cosmetic_Innerwear_TuckedShirt	Áo sơ mi sơ vin
+Cosmetic_Innerwear_TuckedShirt_Desc	Dù bạn chưa chỉnh tề, chiếc áo này vẫn khiến bạn trông như đã chỉnh tề.
+Cosmetic_Innerwear_ButtonUpShirt	Áo sơ mi cài nút
+Cosmetic_Innerwear_ButtonUpShirt_Desc	Chiếc áo cài nút nhẹ giúp bạn luôn trông gọn gàng một cách tự nhiên.
+Cosmetic_Innerwear_SweaterWithSuspenders	Áo len kèm dây đeo quần
+Cosmetic_Innerwear_SweaterWithSuspenders_Desc	Phong cách lấy cảm hứng từ các hòn đảo của Point Hope.
+Cosmetic_Innerwear_ClassicVest	Áo gi-lê cổ điển
+Cosmetic_Innerwear_ClassicVest_Desc	Giữ vẻ lịch lãm với chiếc gi-lê cài nút.
+Cosmetic_Innerwear_ClassicVestRolled	Áo gi-lê cổ điển xắn tay
+Cosmetic_Innerwear_ClassicVestRolled_Desc	Giữ vẻ lịch lãm với chiếc gi-lê cài nút... Nhưng xắn tay áo lên để sẵn sàng làm việc.
+Cosmetic_Outerwear_ZipHoodie	Áo hoodie khóa kéo
+Cosmetic_Outerwear_ZipHoodie_Desc	Món đồ tiện lợi có thể khoác lên bất cứ thứ gì.
+Cosmetic_Outerwear_PufferJacket	Áo phao
+Cosmetic_Outerwear_PufferJacket_Desc	Món đồ không thể thiếu mùa đông, vừa nhẹ vừa ấm.
+Cosmetic_Outerwear_PufferJacket_Patterned	Áo phao họa tiết
+Cosmetic_Outerwear_PufferJacket_Patterned_Desc	Dù được thiết kế cho thời tiết xám xịt, áo của bạn đâu cần phải xám xịt theo!
+Cosmetic_Jacket_Flannel	Áo sơ mi flannel
+Cosmetic_Jacket_Flannel_Desc	Áo flannel đáng tin cậy thì khó mà sai được.
+Cosmetic_Outerwear_Cardigan	Áo cardigan
+Cosmetic_Outerwear_Cardigan_Desc	Món đồ len mang tinh thần mùa thu.
+Cosmetic_Outerwear_Cardigan_Patterned	Áo cardigan họa tiết
+Cosmetic_Outerwear_Cardigan_Patterned_Desc	Sao phải chọn một màu khi bạn có thể có tới bốn?
+Cosmetic_Outerwear_HighVisJacket	Áo khoác phản quang
+Cosmetic_Outerwear_HighVisJacket_Desc	Dành cho lúc bạn muốn nổi bật giữa đám đông.
+Cosmetic_Jacket_Varsity	Áo khoác varsity
+Cosmetic_Jacket_Varsity_Desc	Tốt nghiệp từ trường điều tra siêu nhiên.
+Cosmetic_Outerwear_JeanJacketPatches	Áo khoác jean đính miếng vá
+Cosmetic_Outerwear_JeanJacketPatches_Desc	Còn gì gần ngầu bằng việc ở trong một ban nhạc? Có chiếc áo khoác đính miếng vá của chính những ban nhạc đó.
+Cosmetic_Outerwear_AviatorJacket	Áo khoác phi công
+Cosmetic_Outerwear_AviatorJacket_Desc	Dành cho lúc bạn thấy mình thật phong cách.
+Cosmetic_Legs_CargoPants	Quần túi hộp
+Cosmetic_Legs_CargoPants_Desc	Chiếc quần dám hỏi: "Nếu túi của chúng ta to hơn thì sao?"
+Cosmetic_Legs_Leggings	Quần legging
+Cosmetic_Legs_Leggings_Desc	Món đồ co giãn hơn cả Mimic... Đừng để nó ép bạn vào tư thế xác chết!
+Cosmetic_Legs_Leggings_Patterned	Quần legging họa tiết
+Cosmetic_Legs_Leggings_Patterned_Desc	Món đồ co giãn hơn cả Mimic... Giờ có thêm họa tiết in!
+Cosmetic_Legs_RippedJeans	Quần jean rách
+Cosmetic_Legs_RippedJeans_Desc	Chứa ít hơn 10% vải jean so với thông thường.
+Cosmetic_Legs_RolledIUpJeans	Quần jean xắn gấu
+Cosmetic_Legs_RolledIUpJeans_Desc	Chiếc quần jean đủ gan để hé lộ một chút con người bên trong.
+Cosmetic_Legs_FlaredJeans	Quần jean ống loe
+Cosmetic_Legs_FlaredJeans_Desc	Đưa phong cách thập niên 70 trở lại.
+Cosmetic_Legs_SkinnyJeans	Quần jean ôm
+Cosmetic_Legs_SkinnyJeans_Desc	Đừng lo, loại này có sợi co giãn.
+Cosmetic_SagaTrousers	Quần jean của Saga Anderson
+Cosmetic_SagaTrousers_Desc	Quần denim bền bỉ của một điều tra viên đồng điệu, nhìn thấu bề mặt sự vật.\n \n Mở khóa bằng cách hoàn thành Mục tiêu cá nhân #3 trong sự kiện 'Phasmophobia của Alan Wake'.
+Cosmetic_Shoes_SagaShoes	Giày bốt của Saga Anderson
+Cosmetic_Shoes_SagaShoes_Desc	Đôi bốt kín nước của một điều tra viên đồng điệu, sẵn sàng băng qua khu rừng ẩm ướt vì mưa.\n \n Mở khóa bằng cách hoàn thành Mục tiêu cá nhân #3 trong sự kiện 'Phasmophobia của Alan Wake'.
+Cosmetic_Shoes_AlanWakeShoes	Giày tây của Alan Wake
+Cosmetic_Shoes_AlanWakeShoes_Desc	Đôi giày mượn từ một nhà văn bí ẩn, đi đi lại lại trong căn phòng nơi ông viết.\n \n Mở khóa bằng cách hoàn thành Mục tiêu cá nhân #2 trong sự kiện 'Phasmophobia của Alan Wake'.
+Cosmetic_Shoes_DefaultBoots	Giày bốt
+Cosmetic_Shoes_DefaultBoots_Desc	Đôi bốt này sinh ra để đi bộ... Và tránh những cuộc săn của bóng ma.
+Cosmetic_Shoes_TennisShoes	Giày tennis
+Cosmetic_Shoes_TennisShoes_Desc	Đôi giày giữ bạn nhanh nhẹn, từ sân tennis đến Cuộc săn bị nguyền.
+Cosmetic_Shoes_LaceUpBoots	Giày bốt buộc dây
+Cosmetic_Shoes_LaceUpBoots_Desc	Không có đôi bốt nào chắc chắn hơn để giậm chân khắp nơi.
+Cosmetic_Shoes_Loafers	Giày lười
+Cosmetic_Shoes_Loafers_Desc	Nếu bạn ghét dây giày, bạn sẽ *lười* mê đôi giày này.
+Cosmetic_Shoes_CanvasSlipOnShoe	Giày lười vải canvas
+Cosmetic_Shoes_CanvasSlipOnShoe_Desc	Đôi giày cực kỳ thoải mái, chỉ đừng đi khi trời mưa.
+Cosmetic_Shoes_CanvasSlipOnShoe_Patterned	Giày lười caro
+Cosmetic_Shoes_CanvasSlipOnShoe_Patterned_Desc	Đôi giày cực kỳ thoải mái, chỉ đừng đi khi trời mưa. Giờ có họa tiết bàn cờ!
+Cosmetic_Shoes_CanvasSlipOnShoe_Denim	Giày lười denim
+Cosmetic_Shoes_CanvasSlipOnShoe_Denim_Desc	Đôi giày cực kỳ thoải mái, chỉ đừng đi khi trời mưa. Giờ bằng vải denim!
+Cosmetic_Shoes_OxfordShoes	Giày Oxford
+Cosmetic_Shoes_OxfordShoes_Desc	Dành cho lúc bạn muốn trang trọng.
+Cosmetic_Shoes_OxfordShoes_Patterned	Giày Brogue
+Cosmetic_Shoes_OxfordShoes_Patterned_Desc	Dành cho lúc bạn muốn trang trọng... Nhưng thêm chút trang trí.
+Cosmetic_Shoes_RunningShoes	Giày chạy bộ
+Cosmetic_Shoes_RunningShoes_Desc	Đôi giày tốt nhất để mang khi bạn đang bị săn đuổi.
+Cosmetic_Shoes_SkateShoes	Giày trượt ván
+Cosmetic_Shoes_SkateShoes_Desc	Đôi giày bạn muốn mang nếu cần kickflip thoát khỏi một địa điểm bị ám.
+Cosmetic_Shoes_SkateShoes_Patterned	Giày trượt ván caro
+Cosmetic_Shoes_SkateShoes_Patterned_Desc	Đôi giày bạn muốn mang nếu cần kickflip thoát khỏi một địa điểm bị ám... Giờ có họa tiết bàn cờ!
+Cosmetic_Shoes_HikingShoes	Giày leo núi
+Cosmetic_Shoes_HikingShoes_Desc	Đôi bốt được thiết kế để đi đường dài.
+Cosmetic_Shoes_HikingShoes_Patterned	Giày leo núi rằn ri
+Cosmetic_Shoes_HikingShoes_Patterned_Desc	Đôi bốt được thiết kế để đi đường dài... Bí mật.
+Cosmetic_Shoes_WorkBoots	Giày bảo hộ
+Cosmetic_Shoes_WorkBoots_Desc	Đối lập về tinh thần với một đôi dép xỏ ngón.
+Cosmetic_Shoes_WorkBoots_Muddy	Giày bảo hộ dính bùn
+Cosmetic_Shoes_WorkBoots_Muddy_Desc	Đôi bốt dành cho Thợ săn ma không ngại làm bẩn chân.
+Cosmetic_Shoes_HighTopSneakers	Giày thể thao cổ cao
+Cosmetic_Shoes_HighTopSneakers_Desc	Đôi giày thể thao vượt thời gian, hoàn thiện mọi bộ trang phục.
+Cosmetic_Shoes_ChelseaBoots	Giày bốt Chelsea
+Cosmetic_Shoes_ChelseaBoots_Desc	Đôi giày cổ điển mùa thu, hoàn hảo để mặc sang hay giản dị!
+Cosmetic_Shoes_ChelseaBoots_Shiny	Giày bốt Chelsea bóng
+Cosmetic_Shoes_ChelseaBoots_Shiny_Desc	Đôi giày cổ điển mùa thu vừa được nâng cấp lớp bóng.
+Cosmetic_Shoes_ChelseaBoots_Patterned	Giày bốt Chelsea cầu vồng
+Cosmetic_Shoes_ChelseaBoots_Patterned_Desc	Thêm chút sắc màu cho mỗi bước chân!
+Cosmetic_Hat_FlatCap	Mũ phẳng
+Cosmetic_Hat_FlatCap_Desc	Chiếc mũ tròn với phần trước thon dần.
+Cosmetic_Hat_FlatCap__Patterned	Mũ phẳng tweed
+Cosmetic_Hat_FlatCap_Patterned_Desc	Chiếc mũ tròn với phần trước thon dần. Giờ bằng vải tweed!
+Cosmetic_Hat_BoaterHat	Mũ boater
+Cosmetic_Hat_BoaterHat_Desc	Chiếc mũ cứng có vành nhô ra và dải ruy băng quanh giữa.
+Cosmetic_Hat_ClocheHat	Mũ cloche
+Cosmetic_Hat_ClocheHat_Desc	Chiếc mũ hình chuông toát lên phong cách sang trọng thập niên 20.
+Cosmetic_Hat_Bandana_Desc	Cách thời trang để giữ tóc khỏi vướng mặt.
+Cosmetic_Hat_Bandana_Patterned	Khăn bandana họa tiết
+Cosmetic_Hat_Bandana_Patterned_Desc	Cách thời trang để giữ tóc khỏi vướng mặt... Giờ có nhiều họa tiết!
+Cosmetic_Hat_Beret	Mũ beret
+Cosmetic_Hat_Beret_Desc	Chiếc mũ mềm, đỉnh phẳng sẽ khiến bạn trông thật magnifique.
+Cosmetic_Hat_Fedora	Mũ fedora
+Cosmetic_Hat_Fedora_Desc	Dành cho điều tra viên ước gì mình thực sự là thám tử phim đen.*\n \n *Lưu ý: nếu bạn quan tâm đến việc đổi nghề, vui lòng nói chuyện với Quản lý của bạn trước để thảo luận về các cơ hội hoặc ưu đãi có thể có trong GHD.
+Cosmetic_Hat_CowboyHat	Mũ cao bồi
+Cosmetic_Hat_CowboyHat_Desc	Chiếc mũ cong với vành rộng. Cho mọi người biết cảnh sát trưởng đã trở lại thị trấn.
+Cosmetic_Hat_MilitaryCap	Mũ quân đội
+Cosmetic_Hat_MilitaryCap_Desc	Chiếc mũ giúp bạn xử lý những sự cố rối tung hằng ngày khi săn ma.
+Cosmetic_Hat_MilitaryCap_Patterned	Mũ quân đội rằn ri
+Cosmetic_Hat_MilitaryCap_Patterned_Desc	Chiếc mũ giúp bạn xử lý những sự cố rối tung hằng ngày khi săn ma... Giờ có họa tiết rằn ri!
+Cosmetic_Hat_TrapperHat	Mũ trùm tai
+Cosmetic_Hat_TrapperHat_Desc	Chiếc mũ dày có tấm che tai, lót ấm để bảo vệ bạn khỏi nhiệt độ lạnh nhất.
+Cosmetic_Hat_KineticGamesBeanieTwitch	Mũ len Kinetic Games
+Cosmetic_Hat_KineticGamesBeanieTwitch_Desc	Tham gia một đợt Twitch Drop trong chương trình phát trực tiếp của Kinetic Game Devs.\n \n Lưu ý: GHD không có liên hệ chính thức nào với nhóm này.
+Cosmetic_Outerwear_KineticHoodieTwitch	Áo hoodie Kinetic Games
+Cosmetic_Outerwear_KineticHoodieTwitch_Desc	Tham gia chiến dịch Twitch Drops của Đối tác Kinetic Games.\n \n Lưu ý: GHD không có liên hệ chính thức nào với nhóm này.
+Custom_Slot_IDBadge_AHAAdvocate_Desc	Tham gia chiến dịch Twitch Drops trong các buổi phát trực tiếp từ thiện Ghost Hunts For Hearts.
+Custom_Slot_SpecialBadge_AHAAdvocate_Desc	Tham gia chiến dịch Twitch Drops trong các buổi phát trực tiếp từ thiện Ghost Hunts For Hearts.
+Lobby_ContractVote	Bỏ phiếu Hợp đồng
+Lobby_ContractVoteDesc	Bỏ phiếu cho một hoặc nhiều hợp đồng bằng bảng bên trái. Nếu số phiếu bằng nhau, hợp đồng sẽ được chọn ngẫu nhiên trong số những hợp đồng được bầu.
+Store_Customisation_Tutorial_1	Trong Menu tùy chỉnh, bạn có thể đổi nhân vật, trang phục, Thẻ ID và Huy hiệu, và (nếu đã mở khóa trước đó) Huy hiệu Legacy của bạn.
+Store_Customisation_Tutorial_2	Dùng mũi tên trái và phải ở hai bên thanh Danh mục để chọn danh mục trang phục bạn muốn.\n \n Trang phục có dấu tích là đồ bạn đã sở hữu và có thể trang bị ngay. Món có ký hiệu $ là đồ có thể mua. Món có ký hiệu ổ khóa là đồ bạn chưa mở khóa.
+Store_Customisation_Tutorial_3	Tùy chỉnh màu món đồ bằng cách chọn một ô màu ở cuối hộp mô tả. Một số món như khuyên hoặc nhẫn còn cho phép bạn chọn vị trí đeo.
+Store_Customisation_Tutorial_4	Sau khi chọn xong trang phục mong muốn, hãy nhấn nút 'lưu' để lưu bộ đồ. Nếu có biểu tượng cảnh báo trên nút, nghĩa là bạn đã trang bị món đồ mình chưa sở hữu (ví dụ chưa mua hoặc chưa mở khóa). Biểu tượng cảnh báo trên danh mục tương ứng và từng món trang phục cho biết món nào gây ra vấn đề.
+Custom_Necklace_Easter26_Desc	Hoàn thành Mục tiêu cá nhân #1 trong Trũng bị nguyền 2026.
+Cosmetic_Innerwear_Blouse	Áo cánh
+Cosmetic_Innerwear_Blouse_Desc	Chiếc áo phồng với cổ Peter Pan.
+Cosmetic_Innerwear_Blouse_Patterned	Áo cánh họa tiết
+Cosmetic_Innerwear_Blouse_Patterned_Desc	Chiếc áo phồng với cổ Peter Pan... Giờ có nhiều họa tiết!
+Cosmetic_Legs_CargoShorts	Quần short túi hộp
+Cosmetic_Legs_CargoShorts_Desc	Chiếc quần short hoàn hảo để phiêu lưu, hoặc chạy nước rút đến chỗ trốn gần nhất.
+Cosmetic_Legs_ChinoShorts	Quần short chino
+Cosmetic_Legs_ChinoShorts_Desc	Chiếc quần short cổ điển dài ngay trên đầu gối.
+Cosmetic_Legs_WorkPants	Quần lao động
+Cosmetic_Legs_WorkPants_Desc	Quần ống đứng, bền bỉ, sẵn sàng cho mọi địa hình, từ khu cắm trại hẻo lánh đến nhà nông bỏ hoang.
+ID_Edgefield	Nghệ sĩ vô danh
+Custom_Slot_IDBadge_Edgefield_Desc	Hoàn thành thử thách 'Edgefield Encore' trên Bảng sự kiện.
+Custom_Slot_SpecialBadge_Edgefield_Desc	Hoàn thành thử thách 'Edgefield Encore' trên Bảng sự kiện.
+Leaflet_Edgefield_Title	Edgefield Encore
+Leaflet_Edgefield_Desc	Tiếng vọng của điều gì đó chói tai lang thang trong các căn phòng ở số 42 đường Edgefield. Hãy lục tìm qua đống grunge, xem điều gì đang chờ đợi...
+Leaflet_Edgefield_Rewards	Thẻ ID và huy hiệu Nghệ sĩ vô danh
+Leaflet_Holiday_Title	Trò đùa mùa đông
+Leaflet_Holiday_Desc	Trò đùa mùa đông đã đến, và cái lạnh đang len vào... Hãy thực hiện điều ước của Krampus, và GHD có thể thực hiện điều ước của bạn.\n
+Leaflet_Holiday_Points_Desc	Mở các hộp Krampus và hoàn thành mục tiêu để kiếm điểm.\n\nGiúp Danh sách nghịch ngợm hay ngoan ngoãn bằng cách thả đúng món quà vào bao của Krampus. Nếu thành công, có thể bạn cũng sẽ nhận được một món quà…
+Leaflet_Holiday_Locations	Krampus sẽ đặt chân đến những địa điểm khác nhau mỗi ngày!
+Leaflet_Holiday26_Rewards1	Thẻ ID và huy hiệu Kẻ diệt xe trượt tuyết
+Leaflet_Holiday26_Rewards2	Bùa Trò đùa mùa đông 2026
+Leaflet_Holiday26_Rewards3	Thẻ ID và huy hiệu Kẻ diệt xe trượt tuyết phủ kim
+Leaflet_Holiday26_Rewards4	Trang phục Trò đùa mùa đông
+Custom_Slot_Charm_Holiday26	Trò đùa mùa đông 2026
+Custom_Slot_Charm_Holiday26_Desc	Giúp hoàn thành Mục tiêu cộng đồng #2 trong Trò đùa mùa đông 2026.
+Custom_Shirt_Holiday26	Áo thun Trò đùa mùa đông 2026
+Custom_Shirt_Holiday26_Desc	Hoàn thành Mục tiêu cá nhân #1 trong Trò đùa mùa đông 2026.
+ID_Holiday26	Kẻ diệt xe trượt tuyết
+Custom_Slot_IDBadge_Holiday26_Desc	Thẻ 1: Giúp hoàn thành Mục tiêu cộng đồng #1 trong Trò đùa mùa đông 2026.\n\nThẻ 2: Giúp hoàn thành Mục tiêu cộng đồng #2 trong Trò đùa mùa đông 2026.
+Custom_Slot_SpecialBadge_Holiday26_Desc	Huy hiệu 1: Giúp hoàn thành Mục tiêu cộng đồng #1 trong Trò đùa mùa đông 2026.\n\nHuy hiệu 2: Giúp hoàn thành Mục tiêu cộng đồng #2 trong Trò đùa mùa đông 2026.
+Cosmetic_Outerwear_Holiday26Twitch	Áo len lễ hội
+Cosmetic_Outerwear_Holiday26Twitch_Desc	Tham gia một đợt Twitch Drop cho Trò đùa mùa đông 2026.\n\nLưu ý: GHD không có liên hệ chính thức nào với nhóm này.
+Cosmetic_BuyMultiplePopup_Partial	Thao tác này chỉ mua các món đã chọn mà bạn đã mở khóa.
+Cosmetic_Buy Multiple_FullUnlock	Mua các món đã chọn?
+Menu_Tutorial	Huấn luyện
