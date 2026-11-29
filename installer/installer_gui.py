@@ -2,6 +2,7 @@ import os
 import shutil
 import sys
 import tempfile
+import traceback
 import threading
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
@@ -23,6 +24,19 @@ GAME_DATA_SUBDIR = os.path.join("Phasmophobia_Data")
 TARGET_NAME = "resources.assets"
 BACKUP_NAME = "resources.assets.orig"
 MARKER_NAME = "resources.assets.viethoa"  # size of the file we installed; detects game updates
+
+
+def write_error_log(text):
+    """Save the traceback next to the exe (or the temp folder if that is read-only)."""
+    for folder in (app_dir(), tempfile.gettempdir()):
+        try:
+            path = os.path.join(folder, "viethoa-loi.log")
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(text)
+            return path
+        except OSError:
+            continue
+    return None
 
 
 def app_dir():
@@ -162,6 +176,9 @@ class App(tk.Tk):
                 self.after(0, lambda: self._finish(done_text, None))
             except Exception as e:  # show any failure to the user
                 msg = f"{type(e).__name__}: {e}"
+                log = write_error_log(traceback.format_exc())
+                if log:
+                    msg += "\n\nChi tiết lỗi đã lưu tại:\n" + log
                 self.after(0, lambda: self._finish(None, msg))
 
         self._set_busy(True, "Đang xử lý, vui lòng chờ...")
