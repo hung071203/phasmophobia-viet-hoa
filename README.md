@@ -25,7 +25,7 @@ Trình cài đặt hiện hộp thoại báo lỗi và lưu chi tiết vào `vie
 
 ## Khôi phục bản gốc
 
-Mở trình cài đặt và bấm **Khôi phục bản gốc**. Trình cài đặt sẽ trả lại cả `resources.assets` và thư mục `Catalan` gốc.
+Mở trình cài đặt và bấm **Khôi phục bản gốc**. Trình cài đặt sẽ trả lại cả `resources.assets` và thư mục `Catalan` gốc. Các file sao lưu (`resources.assets.orig`, `Catalan.orig`) được dùng để khôi phục nên không còn lại trong thư mục game, không tốn thêm dung lượng.
 
 ## Lưu ý
 

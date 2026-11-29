@@ -252,7 +252,11 @@ class App(tk.Tk):
             backup = os.path.join(data, BACKUP_NAME)
             if not os.path.isfile(backup):
                 raise RuntimeError("Không có bản sao lưu để khôi phục.")
-            shutil.copy2(backup, target)
+            # Same folder, so this is a rename: instant, needs no extra space, and leaves no .orig behind.
+            os.replace(backup, target)
+            marker = os.path.join(data, MARKER_NAME)
+            if os.path.isfile(marker):
+                os.remove(marker)
             restore_speech(data)
 
         self._run_in_thread(work, "Đã khôi phục bản gốc.")
